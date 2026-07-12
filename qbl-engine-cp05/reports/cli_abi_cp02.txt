@@ -1,0 +1,4 @@
+abi_version=0x00010000
+pair_size=16 pair_align=8
+inspect_state_size=40 inspect_state_align=8
+inspection_size=96 inspection_align=8

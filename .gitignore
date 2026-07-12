@@ -1,0 +1,50 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.iml
+
+# Build output for qbl-engine-cp05
+/qbl-engine-cp05/build/
+/qbl-engine-cp05/target/
+/qbl-engine-cp05/**/*.o
+/qbl-engine-cp05/**/*.a
+/qbl-engine-cp05/**/*.rlib
+/qbl-engine-cp05/**/*.rmeta
+/qbl-engine-cp05/**/*.dSYM
+/qbl-engine-cp05/**/*.exe
+
+# Rust/Cargo build output anywhere in the repo
+**/target/
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Archive files
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tgz
+*.7z
