@@ -1,0 +1,6 @@
+CP9 pair no-work stability: PASS
+CP9 canonical two-cell commit with autonomous B/Q: PASS
+CP9 participant fault rolls back both cells: PASS
+CP9 stale-version rejection precedes local mutation: PASS
+CP9 participant-order invariance and scoped coordination IDs: PASS
+PASS CP9 hierarchical causal pair coordination

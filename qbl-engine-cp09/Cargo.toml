@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/qbl-abi",
+    "crates/qbl-kernel",
+    "crates/qbl-reference",
+    "crates/qbl-persistence",
+    "crates/world-core",
+    "crates/world-cli",
+    "crates/phase-world",
+    "crates/phase-world-cli",
+    "crates/phase-causal",
+    "crates/phase-causal-cli",
+    "crates/qbl-cli",
+]
+
+[workspace.package]
+edition = "2021"
+license = "Proprietary"
+rust-version = "1.77"

@@ -48,3 +48,6 @@ __pycache__/
 *.tar.xz
 *.tgz
 *.7z
+
+# Dev files
+cortex-dev/
