@@ -1,3 +1,5 @@
+![Cortex Banner](/assets/cortex-banner.png)
+
 # QBL Engine CP0–CP11
 
 This repository contains the accepted CP0–CP10 stack and CP11's fixed-width
