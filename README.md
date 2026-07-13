@@ -3,6 +3,8 @@
 This repository contains the accepted CP0–CP19 stack and CP20 bounded
 multi-traveler graph occupancy.
 
+[RETROSPECTIVE FOR CP0 -> CP20](/docs/orthad_qbl_cp0_cp20_retrospective_package/)
+
 ## Current architecture
 
 ```text
