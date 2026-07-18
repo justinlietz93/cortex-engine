@@ -14,7 +14,7 @@ The RST/live-word grammar has since been identified as an agent convenience rath
 
 Do not use the RST/live-word executable as world scheduling authority.
 
-Keep world execution and Xi execution separate until the true Xi contract is derived. The world core advances only from explicitly admitted domain causes. Host cadence remains non-authoritative. Xi integration returns `NotDerived` in the reference build.
+Keep world execution and Xi execution separate at the v4 baseline. The world core advances only from explicitly admitted domain causes and host cadence remains non-authoritative. The full lifted object and Orthad are now ready for integration; the reference build's `NotDerived` value remains only a legacy compatibility result until the versioned binding lands.
 
 ## Consequences
 
@@ -29,9 +29,9 @@ Keep world execution and Xi execution separate until the true Xi contract is der
 ### Costs
 
 - prior Xi timelines and generator fixtures are no longer acceptance criteria;
-- Xi-specific work suppression cannot yet be claimed;
+- Xi-specific work suppression requires evidence from the integrated artifact;
 - the first vertical slice must demonstrate the world core independently;
-- lawful Xi integration waits for the newer proof package.
+- lawful Xi integration is ready to proceed with the accepted completed artifact.
 
 ## Verification
 
@@ -39,4 +39,4 @@ Keep world execution and Xi execution separate until the true Xi contract is der
 - no authoritative transition is created solely because a host timer fired;
 - the legacy harness cannot mutate world state through production APIs;
 - replay remains identical across host render/service rates;
-- world-core benchmarks run with Xi disabled and report it as `not_yet_derived`.
+- v4 baseline world-core benchmarks run with Xi disabled and report the inert compatibility port explicitly.

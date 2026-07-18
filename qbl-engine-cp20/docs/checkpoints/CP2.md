@@ -109,7 +109,7 @@ The final `B` is the first state after `L`; CP2 does not yet execute the precedi
 - `quarter_turns` is carried in the ABI but is not a primitive selector;
 - history is not yet appended;
 - `Q`, `L`, and complete atomic stepping remain CP3 work;
-- Orthad recurrence remains not yet derived.
+- the complete Orthad recurrence was outside CP2 scope; the later completed artifact is ready for exact post-CP20 integration.
 
 ## Next checkpoint
 

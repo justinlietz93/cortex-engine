@@ -27,6 +27,7 @@ toolchain, so `cargo test --workspace` remains a target-machine acceptance step.
 
 ## Mathematical boundary
 
-The graph composes the recovered local active-axis Orthad kernel. Full primary
-pairing, opposed-chart matrices, and directed-transfer recurrences remain
-NOT YET DERIVED.
+The graph composes the recovered local active-axis Orthad kernel. The full lifted
+object, primary pairing, opposed-chart matrices, and directed-transfer recurrences
+are now complete and ready for exact post-CP20 integration. CP19 remains a
+historical pre-integration checkpoint.

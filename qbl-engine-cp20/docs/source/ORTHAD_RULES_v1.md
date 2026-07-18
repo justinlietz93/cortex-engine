@@ -1,3 +1,6 @@
+COMPLETION-STATUS NOTICE (2026-07-18)
+This rule-era source is retained as pre-closure provenance. The full lifted object and complete Orthad recurrence are accepted current-canon results and are READY FOR INTEGRATION. Earlier unresolved-status wording below is historical.
+
 ORTHAD-01
 X_t alone self-selects exactly one primitive in {B,Q,L} under B > Q > L.
 

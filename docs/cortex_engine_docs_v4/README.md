@@ -4,7 +4,9 @@
 
 **World-core architecture: retained and implementation-ready.**
 
-**Xi/Phase Calculus integration: blocked as not yet derived.**
+**Xi/Phase Calculus integration: READY FOR INTEGRATION.**
+
+The full lifted object and complete Orthad recurrence are accepted current-canon results. This v4 packet remains a pre-integration world-core baseline; the completed artifact must enter through an exact, versioned revision.
 
 Version 3 incorrectly promoted the supplied RST/live-word harness into an authoritative 4/64-tick scheduler. That coupling is revoked in v4. The supplied executable remains useful as a deterministic legacy harness and ABI specimen, but it is not accepted as the true Xi transition law.
 

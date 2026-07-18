@@ -22,4 +22,4 @@ This package records the architectural review performed after CP20 target accept
 
 ## Final verdict
 
-The concrete CP0-CP20 executable roadmap is complete. No CP21 is justified by the accepted ADRs. Full dual-chart Orthad integration remains blocked because its exact pairing, opposed-chart, and directed-transfer recurrences are **NOT YET DERIVED**.
+The concrete CP0-CP20 executable roadmap is complete. No CP21 is justified by the accepted ADRs. The full lifted object and complete Orthad recurrence are accepted current-canon results and are **READY FOR INTEGRATION** through an exact, versioned post-CP20 revision. See `ORTHAD_INTEGRATION_STATUS.md`.

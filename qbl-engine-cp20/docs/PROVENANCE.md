@@ -41,11 +41,11 @@ CP7 adds:
 - no-work host iterations that do not advance authoritative state;
 - an inert world-level Xi/QBL admission port.
 
-## Open surface
+## Post-CP20 integration surface
 
-The exact all-depth primary pairing, opposed chart/lens matrices, and bidirectional transfer recurrence remain **NOT YET DERIVED**.
+The exact all-depth primary pairing, opposed chart/lens matrices, and bidirectional transfer recurrence are complete current-canon results and are **READY FOR INTEGRATION**. They supersede the pre-closure status language in the copied source packet without rewriting its historical provenance.
 
-The exact world-level admission relation and mapping from Orthad mutation to domain-specific world intents are also **NOT YET DERIVED**. CP7 does not invent either one.
+The world-level admission relation and mapping from Orthad mutation to domain-specific world intents are explicit engine-integration contracts. CP7 did not supply them, and they must not be improvised from primitive letters or host cadence.
 
 ## Historical exclusions
 

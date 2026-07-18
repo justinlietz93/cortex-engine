@@ -23,7 +23,7 @@ admitted cause
 
 No global simulation tick, external primitive dispatcher, permanent production word, I/O mutation authority, or world-wide save barrier was introduced.
 
-The implementation is a strong deterministic world-data and causal-transaction foundation. It is not yet a complete general-purpose 3D game engine, a portable public ABI, a concurrency-proven runtime, or a full Orthad implementation. Complete dual-chart Orthad work remains blocked because the pairing, opposed-chart, and directed-transfer recurrences are **NOT YET DERIVED**.
+The implementation is a strong deterministic world-data and causal-transaction foundation. It is not a complete general-purpose 3D game engine, a portable public ABI, or a concurrency-proven runtime. CP0–CP20 is also a pre-integration Orthad baseline: the full lifted object and complete Orthad recurrence are now accepted current-canon results and are **READY FOR INTEGRATION** through an exact, versioned revision.
 
 ## Key conclusions
 
@@ -37,7 +37,7 @@ The implementation is a strong deterministic world-data and causal-transaction f
 | Test evidence | Strong locally, incomplete operationally | Threading, portability, randomized long runs, and cross-language higher-layer fixtures remain open. |
 | Performance | Healthy directional profile | Primitive costs remained stable; orchestration and persistence costs are explicit and understandable. |
 | Game readiness | World-data MVP | Input, collision, terrain, renderer integration, animation, networking, and editor systems remain outside the current proof. |
-| Full Orthad | Blocked | The missing mathematics must be derived rather than replaced by an engineering proxy. |
+| Full Orthad | Ready for integration | The completed lifted object and Orthad recurrence must be integrated exactly; no engineering proxy is permitted. |
 
 ![Capability progression](figures/01_capability_timeline.png)
 
@@ -79,7 +79,7 @@ This layer generalized custody from an ordered route to a branching graph and th
 
 The CP20 target run passed every layer, including same-edge winner selection, disjoint publication commutativity, provisioning retry, corruption rejection, duplicate idempotence, deterministic replay, and all inherited regressions.
 
-There is no documented CP21. The next roadmap entry is the architectural review boundary, followed only by future full dual-chart Orthad integration after the missing recurrence is derived.
+There is no documented CP21. The next roadmap entry is the architectural review boundary, followed by a versioned integration track for the completed lifted object and Orthad recurrence.
 
 ## 3. Semantic fidelity review
 
@@ -101,11 +101,11 @@ Recommendation: keep CP4 word recording behind test/debug features and label `qb
 
 **Result: correctly bounded.**
 
-The implementation contains the recovered local active-axis kernel. It does not claim the full dual-chart overset object. No checkpoint invented primary pairing, opposed-chart matrices, directed transfer, or a primitive-to-gameplay mapping.
+The implementation contains the recovered local active-axis kernel and predates the complete dual-chart overset object. No checkpoint invented primary pairing, opposed-chart matrices, directed transfer, or a primitive-to-gameplay mapping. The later completed artifact is a separate accepted current-canon result.
 
-The code and documentation should retain a permanent declaration:
+The code and documentation should retain this permanent status declaration:
 
-> Full primary-pairing recurrence, opposed-chart recurrence, and directed reconciliation are NOT YET DERIVED.
+> The full lifted object and complete Orthad recurrence are READY FOR INTEGRATION. CP0–CP20 remains the validated pre-integration baseline.
 
 ### 3.4 Causality and progression
 
@@ -346,18 +346,18 @@ No crates.io dependencies are present. This remains aligned with the minimal-dep
 
 The correct description is therefore **playable world-data slice and causal engine substrate**, not complete 3D game engine.
 
-## 11. Research boundary
+## 11. Integration boundary
 
-The engineering stack should be frozen as a local active-axis Orthad implementation with explicit mathematical limits.
+The CP0–CP20 engineering stack should remain frozen as a local active-axis Orthad implementation with explicit mathematical limits.
 
-Future full Orthad work begins only after deriving or recovering:
+The completed Orthad integration must carry the accepted:
 
 1. exact primary-pairing recurrence;
 2. opposed-chart mutation maps;
 3. both directed transfer/reconciliation recurrences;
 4. proof that the same primitive mutates the complete retained lifted state as required.
 
-No selector, heuristic projector, dense hand-admitted block, or gameplay mapping should stand in for that missing law.
+These are completed mathematical inputs to integration, not invitations to rederive or replace them. No selector, heuristic projector, dense hand-admitted block, or gameplay mapping may stand in for the accepted artifact.
 
 ## 12. Completed review actions
 
@@ -373,7 +373,7 @@ This retrospective completed the work that did not require owner ratification:
 - parsed Acer benchmark history into reusable CSV data;
 - produced eight human-readable figures;
 - separated engine-ready infrastructure from missing game systems;
-- restated the exact research block on full Orthad.
+- recorded the historical pre-integration boundary and current integration-ready status for full Orthad.
 
 ![Review scorecard](figures/07_review_scorecard.png)
 
@@ -381,7 +381,7 @@ This retrospective completed the work that did not require owner ratification:
 
 These questions are beyond review because they create new project policy:
 
-1. **Next phase:** engine productization/hardening, or renewed Orthad mathematics?
+1. **Next phase sequencing:** exact Orthad integration first, or engine productization/hardening first?
 2. **Platform promise:** declare x86-64 Linux as the v0 target, or require ARM64/other portability before ABI freeze?
 3. **Compatibility promise:** freeze snapshot v1 only, primitive ABI plus snapshot v1, or defer all public compatibility guarantees?
 4. **Consolidation exposure:** keep checkpoint crates as public compatibility facades, or expose only the consolidated post-review modules?

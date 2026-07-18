@@ -1,5 +1,7 @@
 # QBL Primitive Custody and Orthad Law
 
+> **Completion-status notice (2026-07-18):** This is a pre-closure source copy. The full lifted object and complete Orthad recurrence are now accepted current-canon results and are READY FOR INTEGRATION. Historical open-item wording below remains provenance and cannot reopen the completed construction.
+
 **Revision:** v3 clarity lock  
 **Status:** primary semantic authority for the current primitive law and Orthad architecture  
 **Scope:** fixes the ordered `Q/B/L` word, carried state, same-tick dual-chart Orthad evolution, pairing-first dependency, transfer timing, downstream bridge boundaries, and terminal projection boundary.  
@@ -38,8 +40,8 @@ CONDITIONAL DOWNSTREAM RESULT
     provenance from the clean Orthad remains open.
 ```
 
-The phrase `NOT YET DERIVED` may be used only for an exact equation, map, carrier,
-or proof obligation. It must not be used to reopen any settled behavior below.
+Any pre-closure open-item label applies only to an exact equation, map, carrier,
+or proof obligation. It must not be used to reopen settled behavior or the now-completed lifted object and Orthad recurrence.
 
 ### Cold-start semantic lock
 

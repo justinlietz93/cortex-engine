@@ -33,11 +33,11 @@ It must not:
 - supply generation lineage for canonical world content;
 - appear in durable world identity as if it were Xi truth.
 
-## Hard stop
+## Integration readiness
 
-The lawful Xi transition/admission rule is **not yet derived in this packet**. No substitute scheduler is introduced.
+The full lifted object and complete Orthad recurrence are accepted current-canon results and are **READY FOR INTEGRATION**. No substitute scheduler is introduced.
 
-Until the newer Phase Calculus/Xi proof is imported and translated into an executable contract, the world core must run without Xi mutation authority.
+The v4 world core remains a pre-integration baseline and continues without Xi mutation authority until the exact completed artifact is imported through a versioned executable contract. The historical inert port records implementation scope, not mathematical status.
 
 ## Retained independent architecture
 

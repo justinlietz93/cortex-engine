@@ -18,11 +18,13 @@
 | No global tick or external primitive dispatcher | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
 | Wide pair/product arithmetic | NO | NO | NO | NO | NO | PASS | persisted | unchanged | unchanged |
 | Combined local-cell crash persistence | NO | NO | NO | NO | NO | NO | PASS | unchanged | unchanged |
-| Full dual-chart Orthad recurrence | NOT YET DERIVED | NOT YET DERIVED | NOT YET DERIVED | NOT YET DERIVED | NOT YET DERIVED | NOT YET DERIVED | NOT YET DERIVED | NOT YET DERIVED | NOT YET DERIVED |
+| Full dual-chart Orthad recurrence | outside checkpoint scope | outside checkpoint scope | outside checkpoint scope | outside checkpoint scope | outside checkpoint scope | outside checkpoint scope | outside checkpoint scope | outside checkpoint scope | outside checkpoint scope |
 | Version-tagged render/audio/stream effects | N/A | N/A | N/A | N/A | N/A | N/A | N/A | PASS | consumed as request custody |
 | Stale presentation discard without simulation mutation | N/A | N/A | N/A | N/A | N/A | N/A | N/A | PASS | retained |
 | Deterministic impure completion replay | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | PASS |
 | Raw pointer/OS handle/completion time retained | N/A | N/A | N/A | N/A | N/A | N/A | N/A | N/A | NO |
+
+Current status overlay: the full lifted object and complete Orthad recurrence are **READY FOR INTEGRATION**. The row above preserves historical CP0–CP14 implementation scope and must not be read as current mathematical status.
 
 ## CP15 acceptance
 

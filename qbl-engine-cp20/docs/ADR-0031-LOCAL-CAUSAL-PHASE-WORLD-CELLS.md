@@ -43,4 +43,4 @@ Rejected because it invents meanings not supplied by Phase Calculus and narrows 
 - local cells require explicit boundary messaging;
 - coupled persistence remains to be added;
 - cell partitioning policy remains an engine design problem;
-- the full dual-chart Orthad can replace the local kernel through a canonical engine revision, not a plug-in mechanism.
+- the completed full dual-chart Orthad is ready to replace the local kernel through a canonical versioned engine revision, not a plug-in mechanism.

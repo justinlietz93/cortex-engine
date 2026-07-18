@@ -1,12 +1,12 @@
 profile = "xi-world-core-v0"
-status = "world_core_locked_xi_integration_not_yet_derived"
+status = "world_core_locked_xi_integration_ready"
 
 [versions]
 world_schema = 0
 mutation_protocol = 0
 persistence_format = 0
 world_execution = 1
-xi_integration = -1
+xi_integration = 0
 
 [execution]
 authoritative_mode = "admitted_causes"
@@ -19,7 +19,10 @@ service_rate_is_non_authoritative = true
 render_rate_is_non_authoritative = true
 
 [xi]
-status = "not_yet_derived"
+status = "ready_for_integration"
+completed_math = true
+engine_binding_installed = false
+baseline_port = "inert_cp7_compatibility"
 legacy_rst_harness_authoritative = false
 advance_per_world_transition = false
 periodic_kappa_scheduler = false

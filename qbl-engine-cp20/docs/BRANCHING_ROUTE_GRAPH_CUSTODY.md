@@ -38,5 +38,6 @@ the graph commit ID.
 ## Mathematical boundary
 
 CP19 continues to use the recovered local active-axis Orthad kernel. The full
-primary pairing, opposed-chart matrices, and directed-transfer recurrences
-remain NOT YET DERIVED.
+lifted object, primary pairing, opposed-chart matrices, and directed-transfer
+recurrences are now accepted current-canon results and are ready for exact
+integration. CP19 remains a historical pre-integration checkpoint.

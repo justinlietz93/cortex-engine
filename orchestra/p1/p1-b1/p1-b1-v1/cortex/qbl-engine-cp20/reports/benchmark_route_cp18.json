@@ -1,0 +1,9 @@
+{
+  "iterations": 50000,
+  "route_slots": 3,
+  "handoffs_per_iteration": 2,
+  "seconds": 2.011133799,
+  "nanoseconds_per_two_handoff_route": 40222.675980,
+  "complete_routes_per_second": 24861.598,
+  "sink": 0
+}

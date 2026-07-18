@@ -47,7 +47,7 @@ The caller may discard or overwrite `transition` immediately after observing it.
 
 ## Known limitations
 
-The exact local active-axis kernel is only one recovered descendant of the intended Orthad. It cannot yet stand in for the unresolved pairing-first, dual-chart, and directed-transfer construction.
+The exact local active-axis kernel is CP5's historical pre-integration descendant. The full lifted object and pairing-first, dual-chart, directed-transfer construction are now complete and ready for exact post-CP20 integration; CP5 itself does not implement that later artifact.
 
 ## Next refinement
 

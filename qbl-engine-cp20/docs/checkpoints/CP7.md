@@ -22,7 +22,7 @@ The world advances only from explicit admitted causes. If no cause is admitted, 
 - complete validation before commit;
 - explicit request rejection for object-capacity exhaustion;
 - no-work iterations that leave state and transition identity unchanged;
-- inert world-level Xi admission port returning `NotDerived`;
+- inert world-level Xi admission port returning the legacy CP7 compatibility status `NotDerived`;
 - independent C11 reference and native regression suite.
 
 ## Authoritative transition
@@ -51,7 +51,7 @@ The remaining mutation-protocol kinds are intentionally not stubbed. They enter 
 
 ## Hard semantic boundary
 
-The QBL/Orthad kernel exists and is executable, but the rule admitting a primitive transition as part of a world cause is not established by this checkpoint.
+The QBL/Orthad kernel exists and is executable, but the rule admitting a primitive transition as part of a world cause is not established by this checkpoint. The full lifted object and Orthad were completed later and are ready for integration; that current status does not retroactively add a world-admission contract to CP7.
 
 Therefore CP7 does not:
 
@@ -61,7 +61,7 @@ Therefore CP7 does not:
 - infer world work from a primitive receipt;
 - persist a primitive word in world state.
 
-The `InertXiPort` reports `NotDerived` and has no mutation method.
+The `InertXiPort` reports the legacy `NotDerived` compatibility value and has no mutation method. That enum records CP7 implementation scope; it is not the current mathematical status of the lifted object or Orthad.
 
 ## Exit gate
 

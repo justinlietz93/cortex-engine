@@ -120,6 +120,8 @@ Review the full CP0–CP20 stack, ADR numbering, duplicated or missing decisions
 performance trends, abstraction boundaries, and the next evidence-backed roadmap
 before adding another checkpoint.
 
-### Future: complete dual-chart Orthad integration
-Begins only after the exact pairing, opposed-chart, and directed-transfer
-recurrences are recovered or derived. These recurrences are **NOT YET DERIVED**.
+### Next: integrate the completed dual-chart Orthad
+The full lifted object and exact pairing, opposed-chart, and directed-transfer
+recurrences are complete and **READY FOR INTEGRATION**. Carry them into an exact,
+versioned post-CP20 revision while preserving CP0–CP20 as immutable provenance.
+This integration track does not authorize an invented CP21 or a proxy recurrence.

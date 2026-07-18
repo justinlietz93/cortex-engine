@@ -64,4 +64,4 @@ This equals uninterrupted execution through transition 64.
 
 ## Boundary
 
-CP6 does not provide wide-limb pair arithmetic or the complete dual-chart Orthad. The full primary-pairing, lens-matrix, and directed-transfer recurrence is **NOT YET DERIVED**.
+CP6 does not provide wide-limb pair arithmetic or the complete dual-chart Orthad. The later full lifted object, primary-pairing, lens-matrix, and directed-transfer recurrence are complete and ready for exact post-CP20 integration. CP6 remains a historical pre-integration checkpoint.

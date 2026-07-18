@@ -92,4 +92,4 @@ The v0 architecture specifies BLAKE3-256 for the final canonical world hash. Tha
 
 The primitive kernel and wordless Orthad state do not automatically advance with a world transition.
 
-The world-level admission relation and mapping from a primitive/Orthad mutation to world intents remain **NOT YET DERIVED**. CP7 keeps an inert port and prevents accidental scheduler coupling.
+The completed lifted object and Orthad are ready for integration, but CP7 does not define the separate world-level admission relation or the mapping from an Orthad mutation to domain-specific world intents. The historical inert port prevents accidental scheduler coupling until an explicit versioned integration contract is installed.

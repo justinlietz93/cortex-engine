@@ -39,3 +39,7 @@ For v4:
 4. `spec/world_core_v0.toml`
 5. retained world-core ADRs
 6. all v3 material, which is provenance only
+
+## Current completion overlay
+
+The full lifted object and complete Orthad recurrence are accepted current-canon results and are **READY FOR INTEGRATION**. The v4 rejection of RST scheduling remains binding; completion does not restore any 4/64 cadence or give the Orthad primitive-selection authority.

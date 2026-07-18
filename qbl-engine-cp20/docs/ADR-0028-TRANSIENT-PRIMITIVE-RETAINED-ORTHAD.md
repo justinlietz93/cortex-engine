@@ -25,4 +25,4 @@ CP5 can implement only the recovered active-axis recurrence. It represents each 
 - snapshots resume from retained state alone;
 - structural memory may grow by axes and later pairing/chart/transfer state;
 - CP4 stays available for verification;
-- no completeness claim is made until the full Orthad recurrence is recovered or derived.
+- CP5 makes no completeness claim; the later completed Orthad recurrence is ready for exact post-CP20 integration.

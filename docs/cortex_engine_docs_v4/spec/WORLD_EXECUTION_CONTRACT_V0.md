@@ -23,7 +23,7 @@ An authoritative transition occurs from an explicit admitted cause:
 - a bounded boundary message;
 - unfinished authoritative work with a retained cursor;
 - a lawful subsystem event;
-- a future Xi event only after the Xi admission law is derived and versioned.
+- a Xi event admitted only through the completed, versioned lifted-object/Orthad integration contract.
 
 A transition may include several causes in one atomic commit. Cause order is canonical and recorded.
 

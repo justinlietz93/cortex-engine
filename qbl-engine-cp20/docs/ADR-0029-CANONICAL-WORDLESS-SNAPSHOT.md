@@ -50,4 +50,4 @@ Rejected because pointers, padding, endianness, and allocator capacity are not c
 
 ### Add placeholder full lens matrices
 
-Rejected. Their exact recurrence is **NOT YET DERIVED**.
+Rejected. CP6 predates the completed lifted-object/Orthad recurrence, and placeholder matrices would still be false state. The post-CP20 integration revision must serialize the exact accepted representation.

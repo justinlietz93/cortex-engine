@@ -1,0 +1,10 @@
+{
+  "computed_verdict": "PASS",
+  "errors": [],
+  "negative_controls": {
+    "first_Q_demotion_rejected": true,
+    "post_L_promotion_rejected": true,
+    "rule_demotion_rejected": true
+  },
+  "registered_claims": 14
+}

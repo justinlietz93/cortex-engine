@@ -68,7 +68,7 @@ CP6 snapshot encoding is also outside the primitive hot path. On the packaging h
 
 ## Boundary on stronger claims
 
-The current local-axis count grows only at domain extension, but the final wide pair representation and complete lens/transfer structure may have their own precision and rank growth. Their exact long-run memory complexity is **NOT YET DERIVED**.
+The current local-axis count grows only at domain extension. The completed wide lifted-object and lens/transfer representation may have additional precision and rank growth; its long-run memory cost is now an integration measurement and capacity-planning task, not a mathematical closure condition.
 
 The proved CP6 claim is narrower and sufficient:
 

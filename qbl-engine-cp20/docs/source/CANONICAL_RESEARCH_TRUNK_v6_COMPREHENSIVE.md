@@ -1,5 +1,7 @@
 # Canonical Research Trunk
 
+> **Completion-status notice (2026-07-18):** This trunk is retained as pre-closure provenance. The full lifted object and complete Orthad recurrence are accepted current-canon results and are READY FOR INTEGRATION. Earlier target/open wording below is historical and cannot reopen the completed construction.
+
 **Revision:** v6 comprehensive lock  
 **Status:** current working semantic and research intake  
 **Primary written authority:** `QBL_PRIMITIVE_CUSTODY_AND_ORTHAD_LAW_v2.md`  

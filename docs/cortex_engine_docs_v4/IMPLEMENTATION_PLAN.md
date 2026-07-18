@@ -5,7 +5,7 @@
 - implement IDs, coordinates, fixed-point types, capacities, and error enums;
 - implement fixed-capacity struct-of-arrays zone and object stores;
 - implement typed intents, validation, atomic commit, and state hashing;
-- implement `XiPort` with production result `NotDerived`;
+- retain the v4 `XiPort` with its legacy `NotDerived` compatibility result until the versioned Orthad integration revision lands;
 - prevent the legacy RST harness from linking into world mutation APIs.
 
 **Exit gate:** deterministic one-zone transitions and replay with Xi disabled.
@@ -40,13 +40,13 @@
 
 ## Phase 4: True Xi integration
 
-Blocked until `spec/XI_INTEGRATION_BLOCKER.md` is closed by the newer proof package.
+**READY FOR INTEGRATION.** The full lifted object and complete Orthad recurrence are accepted current-canon results. `spec/XI_INTEGRATION_BLOCKER.md` now records the compatibility path and exact integration contract.
 
-When closed:
+Integration work:
 
 - implement the exact state and transition/admission law;
 - add negative controls against the legacy RST scheduler;
 - map lawful Xi outputs to typed world intents without importing time;
 - version persistence and replay;
-- add Lean 4 and notebook companions;
+- carry the accepted Lean 4 and notebook companions;
 - benchmark actual Xi contribution separately from world-core performance.

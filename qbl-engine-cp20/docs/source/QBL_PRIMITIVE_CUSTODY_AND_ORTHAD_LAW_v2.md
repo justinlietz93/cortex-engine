@@ -1,5 +1,7 @@
 # QBL Primitive Custody and Orthad Law
 
+> **Completion-status notice (2026-07-18):** This is a pre-closure source copy. The full lifted object and complete Orthad recurrence are now accepted current-canon results and are READY FOR INTEGRATION. Historical open-item wording below remains provenance and cannot reopen the completed construction.
+
 **Status:** clean working lock of the primitive custody law and the attached Orthad architecture understood in this session  
 **Scope:** determines the ordered `Q/B/L` word, carried state, tick-by-tick dual-chart Orthad evolution, gauge/FQM bridge, and terminal projection boundary.  
 **Primitive authority:** `{B, Q, L}` only. The Orthad observes and mutates with the primitive word; it never selects the word.  
@@ -967,7 +969,7 @@ Terminal projection is not state-complete. Two distinct retained histories may s
 - field-valued MHD overlap and component transformations;
 - arbitrary cusp-path Follow maps.
 
-An open item must remain `NOT YET DERIVED`. It may not be filled with a scheduler, a constant matrix, a guessed label, or a candidate search.
+A genuinely open downstream item must be named by its exact missing formula or proof. It may not be filled with a scheduler, a constant matrix, a guessed label, or a candidate search. This pre-closure rule does not apply to the now-completed lifted object and Orthad recurrence.
 
 ---
 

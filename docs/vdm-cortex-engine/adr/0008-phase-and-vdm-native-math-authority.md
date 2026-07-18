@@ -19,9 +19,11 @@ The purpose of the VDM Cortex engine is to bridge Phase Calculus and VDM, not to
 wrap VDM in a conventional ML runtime or reinterpret transient Phase primitives
 as hand-authored operation labels.
 
-The CP12 implementation contains a recovered local active-axis Orthad kernel. It
-explicitly does not claim the still-underived complete pairing, opposed charts,
-or directed transfer recurrences.
+The CP12 implementation contains a recovered local active-axis Orthad kernel and
+therefore remains a historical pre-integration baseline. The full lifted object,
+complete pairing, opposed charts, and directed transfer recurrences are now
+accepted current-canon results and are ready for exact integration. That status
+does not by itself supply the separate Phase-to-VDM coupling relation.
 
 ## Decision
 
@@ -59,4 +61,3 @@ No production coupling is admitted without executable positive fixtures,
 negative controls against scheduler and semantic shortcuts, and a portable
 reference implementation. Load-bearing algebraic reductions require a formal or
 symbolically reproducible companion appropriate to the claim.
-

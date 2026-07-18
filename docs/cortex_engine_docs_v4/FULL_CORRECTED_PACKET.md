@@ -4,7 +4,9 @@
 
 **World-core architecture: retained and implementation-ready.**
 
-**Xi/Phase Calculus integration: blocked as not yet derived.**
+**Xi/Phase Calculus integration: READY FOR INTEGRATION.**
+
+The full lifted object and complete Orthad recurrence are accepted current-canon results. This v4 packet remains the pre-integration world-core baseline; the exact completed artifact must enter through a versioned executable binding without restoring the rejected RST scheduler.
 
 Version 3 incorrectly promoted the supplied RST/live-word harness into an authoritative 4/64-tick scheduler. That coupling is revoked in v4. The supplied executable remains useful as a deterministic legacy harness and ABI specimen, but it is not accepted as the true Xi transition law.
 
@@ -59,11 +61,11 @@ It must not:
 - supply generation lineage for canonical world content;
 - appear in durable world identity as if it were Xi truth.
 
-## Hard stop
+## Integration readiness
 
-The lawful Xi transition/admission rule is **not yet derived in this packet**. No substitute scheduler is introduced.
+The full lifted object and complete Orthad recurrence are accepted current-canon results and are **READY FOR INTEGRATION**. No substitute scheduler is introduced.
 
-Until the newer Phase Calculus/Xi proof is imported and translated into an executable contract, the world core must run without Xi mutation authority.
+The v4 world core remains a pre-integration baseline and continues without Xi mutation authority until the exact completed artifact is imported through a versioned executable contract. The historical inert port records implementation scope, not mathematical status.
 
 ## Retained independent architecture
 
@@ -129,6 +131,10 @@ For v4:
 5. retained world-core ADRs
 6. all v3 material, which is provenance only
 
+## Current completion overlay
+
+The full lifted object and complete Orthad recurrence are accepted current-canon results and are **READY FOR INTEGRATION**. The v4 rejection of RST scheduling remains binding; completion does not restore any 4/64 cadence or give the Orthad primitive-selection authority.
+
 
 ---
 
@@ -159,7 +165,7 @@ An authoritative transition occurs from an explicit admitted cause:
 - a bounded boundary message;
 - unfinished authoritative work with a retained cursor;
 - a lawful subsystem event;
-- a future Xi event only after the Xi admission law is derived and versioned.
+- a Xi event admitted only through the completed, versioned lifted-object/Orthad integration contract.
 
 A transition may include several causes in one atomic commit. Cause order is canonical and recorded.
 
@@ -193,51 +199,38 @@ No continuous process is silently reduced to a legacy Xi boundary.
 
 ## File: `spec/XI_INTEGRATION_BLOCKER.md`
 
-# Xi Integration Blocker
+# Xi Integration Readiness
+
+> The filename is retained for compatibility with the v4 packet manifest and historical references. Its former project-status meaning is superseded.
 
 ## Status
 
-**NOT YET DERIVED.**
+**READY FOR INTEGRATION.**
 
-## Missing executable contract
+The full lifted object and complete Orthad recurrence are accepted current-canon results. The completed construction includes the internally generated primary relation, both counter-oriented chart presentations, both directed transfer blocks, and lawful `L` extension under the exact self-selected `B/Q/L` word and ORTHAD-013.
 
-The packet does not currently contain a verified rule for:
+## Integration contract
 
-- when a true Xi transition is admitted;
-- what retained state the transition consumes;
-- what exact state it produces;
-- whether and how Q, B, L, R, S, or T participate;
-- how an Orthad or lens custody changes the transition;
-- which outputs are causal state versus projection;
-- whether Xi may open world work;
-- how Xi identity is persisted and replayed.
+The versioned engine integration must carry, without reconstruction or proxy substitution:
 
-## Required evidence before integration
+1. the precise retained lifted-state type;
+2. the deterministic Orthad transition relation;
+3. executable positive fixtures and negative controls;
+4. the portable reference implementation;
+5. the Lean 4 and notebook companions for load-bearing claims;
+6. the exact persistence and replay representation;
+7. the separation between causal state, receipts, and projection;
+8. an explicit world-intent admission mapping that adds no hidden clock, scheduler, or primitive-to-gameplay alphabet.
 
-Xi may become authoritative only when the replacement package provides:
+The world-intent mapping is an engine-integration contract, not missing Orthad mathematics.
 
-1. a precise state type;
-2. a deterministic transition or admission relation;
-3. executable positive fixtures;
-4. negative controls that distinguish it from the RST convenience grammar;
-5. a portable reference implementation;
-6. a Lean 4 companion for load-bearing algebraic claims;
-7. a notebook that reproduces the executable fixtures without importing expected outputs as literals;
-8. an explicit mapping from Xi outputs to world intents that adds no hidden clock or scheduler.
+## Baseline compatibility
 
-## Permitted work before closure
+The v4/CP7 baseline may retain its inert `XiPort` and historical `NotDerived` enum value until the versioned integration revision lands. That enum records old implementation scope; it is not the current mathematical status of the lifted object or Orthad.
 
-The engine may build:
+World stores, mutation/commit machinery, persistence, replay, zone transfer, sparse kernels, and packed connectome storage remain valid integration substrate.
 
-- the world state stores;
-- mutation and commit machinery;
-- persistence and replay;
-- zone transfer;
-- sparse environmental kernels;
-- packed connectome storage;
-- an inert `XiPort` interface whose only implementation returns `NotDerived`.
-
-The legacy RST executable may remain in test tooling under a name that identifies it as a legacy harness rather than Xi authority.
+The legacy RST executable may remain in test tooling only as a named legacy harness. It must never regain scheduling or mutation authority.
 
 
 ---
@@ -322,7 +315,7 @@ The current architecture is likely to be substantially faster and smaller than a
 - implement IDs, coordinates, fixed-point types, capacities, and error enums;
 - implement fixed-capacity struct-of-arrays zone and object stores;
 - implement typed intents, validation, atomic commit, and state hashing;
-- implement `XiPort` with production result `NotDerived`;
+- retain the v4 `XiPort` with its legacy `NotDerived` compatibility result until the versioned Orthad integration revision lands;
 - prevent the legacy RST harness from linking into world mutation APIs.
 
 **Exit gate:** deterministic one-zone transitions and replay with Xi disabled.
@@ -357,15 +350,15 @@ The current architecture is likely to be substantially faster and smaller than a
 
 ## Phase 4: True Xi integration
 
-Blocked until `spec/XI_INTEGRATION_BLOCKER.md` is closed by the newer proof package.
+**READY FOR INTEGRATION.** The full lifted object and complete Orthad recurrence are accepted current-canon results. `spec/XI_INTEGRATION_BLOCKER.md` now records the compatibility path and exact integration contract.
 
-When closed:
+Integration work:
 
 - implement the exact state and transition/admission law;
 - add negative controls against the legacy RST scheduler;
 - map lawful Xi outputs to typed world intents without importing time;
 - version persistence and replay;
-- add Lean 4 and notebook companions;
+- carry the accepted Lean 4 and notebook companions;
 - benchmark actual Xi contribution separately from world-core performance.
 
 
@@ -389,7 +382,7 @@ The RST/live-word grammar has since been identified as an agent convenience rath
 
 Do not use the RST/live-word executable as world scheduling authority.
 
-Keep world execution and Xi execution separate until the true Xi contract is derived. The world core advances only from explicitly admitted domain causes. Host cadence remains non-authoritative. Xi integration returns `NotDerived` in the reference build.
+Keep world execution and Xi execution separate at the v4 baseline. The world core advances only from explicitly admitted domain causes and host cadence remains non-authoritative. The full lifted object and Orthad are now ready for integration; the reference build's `NotDerived` value remains only a legacy compatibility result until the versioned binding lands.
 
 ## Consequences
 
@@ -404,9 +397,9 @@ Keep world execution and Xi execution separate until the true Xi contract is der
 ### Costs
 
 - prior Xi timelines and generator fixtures are no longer acceptance criteria;
-- Xi-specific work suppression cannot yet be claimed;
+- Xi-specific work suppression requires evidence from the integrated artifact;
 - the first vertical slice must demonstrate the world core independently;
-- lawful Xi integration waits for the newer proof package.
+- lawful Xi integration is ready to proceed with the accepted completed artifact.
 
 ## Verification
 
@@ -414,4 +407,4 @@ Keep world execution and Xi execution separate until the true Xi contract is der
 - no authoritative transition is created solely because a host timer fired;
 - the legacy harness cannot mutate world state through production APIs;
 - replay remains identical across host render/service rates;
-- world-core benchmarks run with Xi disabled and report it as `not_yet_derived`.
+- v4 baseline world-core benchmarks run with Xi disabled and report the inert compatibility port explicitly.

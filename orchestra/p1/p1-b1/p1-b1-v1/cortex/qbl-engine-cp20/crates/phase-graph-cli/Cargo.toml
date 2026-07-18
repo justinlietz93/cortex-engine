@@ -1,0 +1,11 @@
+[package]
+name = "phase-graph-cli"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+phase-graph = { path = "../phase-graph" }
+phase-wide = { path = "../phase-wide" }
+world-core = { path = "../world-core" }

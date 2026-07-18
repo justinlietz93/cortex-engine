@@ -1,0 +1,12 @@
+{
+  "coordination_commit_id": 1,
+  "participant_count": 4,
+  "participants": [
+    {"slot": 0, "primitive": "B", "after_local_commit_id": 1, "health": 61},
+    {"slot": 1, "primitive": "Q", "after_local_commit_id": 2, "health": 62},
+    {"slot": 2, "primitive": "B", "after_local_commit_id": 4, "health": 63},
+    {"slot": 3, "primitive": "L", "after_local_commit_id": 15, "health": 64}
+  ],
+  "global_tick_present": false,
+  "external_primitive_dispatch": false
+}

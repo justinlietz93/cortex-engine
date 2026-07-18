@@ -1,0 +1,7 @@
+CP10 regional no-work stability: PASS
+CP10 four-cell autonomous B/Q/B/L frontier: PASS
+CP10 canonical participant ordering: PASS
+CP10 stale/fault rollback across entire frontier: PASS
+CP10 disjoint frontier commutativity: PASS
+CP10 inactive-cell isolation and duplicate rejection: PASS
+PASS CP10 bounded regional active-frontier transaction

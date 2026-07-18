@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "event_id": "bca4b9ddce444f83b987554c4e7e6c0c",
+  "event_type": "current_version_append",
+  "recorded_at": "2026-07-18T06:47:05-05:00",
+  "coordinate": {
+    "phase": 1,
+    "branch": 1,
+    "version": 1,
+    "phase_dir": "p1"
+  },
+  "coordinate_authority": null,
+  "archive_action": "continue",
+  "placement": ".",
+  "source_agent": "Guardian",
+  "guardian_subject": "Operator",
+  "auditor_revision": false,
+  "result": "Pass",
+  "next_agent": "Auditor",
+  "next_guardian_subject": null,
+  "next_auditor_revision": false,
+  "project_status": "in_progress",
+  "next_state": {
+    "active_agent": "Auditor",
+    "guardian_subject": null,
+    "auditor_revision": false,
+    "status": "in_progress",
+    "last_coordinate": {
+      "phase": 1,
+      "branch": 1,
+      "version": 1,
+      "phase_dir": "p1"
+    },
+    "last_event_id": "bca4b9ddce444f83b987554c4e7e6c0c",
+    "last_manifest": "p1/p1-b1/p1-b1-v1/p1-b1-v1-event-20260718T064705-bca4b9dd-archive.json"
+  },
+  "handoff": "Send the Guardian ratification, Operator package, and Operator response to Auditor",
+  "operator_note": null,
+  "files": [
+    {
+      "path": "p1-b1-v1-guardian-response.md",
+      "type": "file",
+      "size": 4433,
+      "sha256": "4bf26d42a79c00e6e77616cd0096a4f2759d901e3e88f5d6e804357b7c00f77d"
+    }
+  ]
+}

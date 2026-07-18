@@ -11,7 +11,7 @@ CP7 does not establish:
 - what world cause requests or admits a primitive transition;
 - whether every admitted world transition contains a primitive transition;
 - which Orthad changes open which world intents;
-- how the eventual full opposed lens matrices and directed transfers project into world storage.
+- how the completed opposed lens matrices and directed transfers enter world storage through the versioned integration contract.
 
 ## Enforcement
 
@@ -22,4 +22,4 @@ WorldCore -> no QBL selection authority
 QBL kernel -> no direct WorldCore mutation authority
 ```
 
-The future coupling must be an explicit atomic transaction that either commits both complete states or neither. It may not be driven by frame rate, service rate, an arbitrary counter, or a fixed 4/64 cadence.
+The integration coupling must be an explicit atomic transaction that either commits both complete states or neither. It may not be driven by frame rate, service rate, an arbitrary counter, or a fixed 4/64 cadence.
