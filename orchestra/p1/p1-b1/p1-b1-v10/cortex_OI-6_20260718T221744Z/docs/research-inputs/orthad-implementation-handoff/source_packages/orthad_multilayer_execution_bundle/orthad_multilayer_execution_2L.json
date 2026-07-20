@@ -1,0 +1,732 @@
+{
+  "L_events": [
+    {
+      "completed_axis_name": "domain_0",
+      "completed_edge_count": 55,
+      "completed_point_count": 11,
+      "embedding_residual": 0,
+      "event": 1,
+      "post_L_summary": {
+        "active_layer": "domain_1",
+        "chart_count_residual": 0,
+        "completed_layers": 1,
+        "diagonal_edge_counts": [
+          55,
+          1
+        ],
+        "layer_names": [
+          "domain_0",
+          "domain_1"
+        ],
+        "point_counts": [
+          11,
+          2
+        ],
+        "total_relation_entries": 100,
+        "transfer_inverse_residual": 0,
+        "transfer_naturality_residual": 0
+      },
+      "pre_L_A": 0,
+      "pre_L_j": 6,
+      "pre_L_k": 5,
+      "pre_L_q": [
+        55,
+        89
+      ],
+      "step": 15,
+      "word_after_L": "BQQBBBQBQBBQBBL"
+    },
+    {
+      "completed_axis_name": "domain_1",
+      "completed_edge_count": 190,
+      "completed_point_count": 20,
+      "embedding_residual": 0,
+      "event": 2,
+      "post_L_summary": {
+        "active_layer": "domain_2",
+        "chart_count_residual": 0,
+        "completed_layers": 2,
+        "diagonal_edge_counts": [
+          55,
+          190,
+          1
+        ],
+        "layer_names": [
+          "domain_0",
+          "domain_1",
+          "domain_2"
+        ],
+        "point_counts": [
+          11,
+          20,
+          2
+        ],
+        "total_relation_entries": 810,
+        "transfer_inverse_residual": 0,
+        "transfer_naturality_residual": 0
+      },
+      "pre_L_A": 1,
+      "pre_L_j": 18,
+      "pre_L_k": 11,
+      "pre_L_q": [
+        317811,
+        514229
+      ],
+      "step": 45,
+      "word_after_L": "BQQBBBQBQBBQBBLBQBQBBQBQBBQBQBQBBQBQBBQBQBBBL"
+    }
+  ],
+  "checks_passed": 222,
+  "checks_total": 222,
+  "computed_verdict": "PASS",
+  "engine": "generic finite-depth Orthad hierarchy execution from accepted v21 laws",
+  "failed_checks": [],
+  "final_hierarchy": {
+    "active_layer": "domain_2",
+    "chart_count_residual": 0,
+    "completed_layers": 2,
+    "diagonal_edge_counts": [
+      55,
+      190,
+      1
+    ],
+    "layer_names": [
+      "domain_0",
+      "domain_1",
+      "domain_2"
+    ],
+    "point_counts": [
+      11,
+      20,
+      2
+    ],
+    "total_relation_entries": 810,
+    "transfer_inverse_residual": 0,
+    "transfer_naturality_residual": 0
+  },
+  "final_state": {
+    "A": 2,
+    "capacity": 274877906944,
+    "j": 19,
+    "k": 0,
+    "next_pair": [
+      514229,
+      832040
+    ],
+    "phase_positions": 24,
+    "q": [
+      317811,
+      514229
+    ],
+    "quarter_turns": 16,
+    "selected": "Q",
+    "theta": "theta_0+16*pi/2",
+    "word": "BQQBBBQBQBBQBBLBQBQBBQBQBBQBQBQBBQBQBBQBQBBBL"
+  },
+  "requested_L_events": 2,
+  "step_trace": [
+    {
+      "A_after": 0,
+      "active_points_after": 3,
+      "completed_layers_after": 0,
+      "j_after": 3,
+      "k_after": 2,
+      "primitive": "Q",
+      "q_after": [
+        1,
+        2
+      ],
+      "step": 3,
+      "word_length_after": 3
+    },
+    {
+      "A_after": 0,
+      "active_points_after": 4,
+      "completed_layers_after": 0,
+      "j_after": 3,
+      "k_after": 2,
+      "primitive": "B",
+      "q_after": [
+        2,
+        3
+      ],
+      "step": 4,
+      "word_length_after": 4
+    },
+    {
+      "A_after": 0,
+      "active_points_after": 5,
+      "completed_layers_after": 0,
+      "j_after": 3,
+      "k_after": 2,
+      "primitive": "B",
+      "q_after": [
+        3,
+        5
+      ],
+      "step": 5,
+      "word_length_after": 5
+    },
+    {
+      "A_after": 0,
+      "active_points_after": 6,
+      "completed_layers_after": 0,
+      "j_after": 3,
+      "k_after": 2,
+      "primitive": "B",
+      "q_after": [
+        5,
+        8
+      ],
+      "step": 6,
+      "word_length_after": 6
+    },
+    {
+      "A_after": 0,
+      "active_points_after": 6,
+      "completed_layers_after": 0,
+      "j_after": 4,
+      "k_after": 3,
+      "primitive": "Q",
+      "q_after": [
+        5,
+        8
+      ],
+      "step": 7,
+      "word_length_after": 7
+    },
+    {
+      "A_after": 0,
+      "active_points_after": 7,
+      "completed_layers_after": 0,
+      "j_after": 4,
+      "k_after": 3,
+      "primitive": "B",
+      "q_after": [
+        8,
+        13
+      ],
+      "step": 8,
+      "word_length_after": 8
+    },
+    {
+      "A_after": 0,
+      "active_points_after": 7,
+      "completed_layers_after": 0,
+      "j_after": 5,
+      "k_after": 4,
+      "primitive": "Q",
+      "q_after": [
+        8,
+        13
+      ],
+      "step": 9,
+      "word_length_after": 9
+    },
+    {
+      "A_after": 0,
+      "active_points_after": 8,
+      "completed_layers_after": 0,
+      "j_after": 5,
+      "k_after": 4,
+      "primitive": "B",
+      "q_after": [
+        13,
+        21
+      ],
+      "step": 10,
+      "word_length_after": 10
+    },
+    {
+      "A_after": 0,
+      "active_points_after": 9,
+      "completed_layers_after": 0,
+      "j_after": 5,
+      "k_after": 4,
+      "primitive": "B",
+      "q_after": [
+        21,
+        34
+      ],
+      "step": 11,
+      "word_length_after": 11
+    },
+    {
+      "A_after": 0,
+      "active_points_after": 9,
+      "completed_layers_after": 0,
+      "j_after": 6,
+      "k_after": 5,
+      "primitive": "Q",
+      "q_after": [
+        21,
+        34
+      ],
+      "step": 12,
+      "word_length_after": 12
+    },
+    {
+      "A_after": 0,
+      "active_points_after": 10,
+      "completed_layers_after": 0,
+      "j_after": 6,
+      "k_after": 5,
+      "primitive": "B",
+      "q_after": [
+        34,
+        55
+      ],
+      "step": 13,
+      "word_length_after": 13
+    },
+    {
+      "A_after": 0,
+      "active_points_after": 11,
+      "completed_layers_after": 0,
+      "j_after": 6,
+      "k_after": 5,
+      "primitive": "B",
+      "q_after": [
+        55,
+        89
+      ],
+      "step": 14,
+      "word_length_after": 14
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 2,
+      "completed_layers_after": 1,
+      "j_after": 7,
+      "k_after": 0,
+      "primitive": "L",
+      "q_after": [
+        55,
+        89
+      ],
+      "step": 15,
+      "word_length_after": 15
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 3,
+      "completed_layers_after": 1,
+      "j_after": 7,
+      "k_after": 0,
+      "primitive": "B",
+      "q_after": [
+        89,
+        144
+      ],
+      "step": 16,
+      "word_length_after": 16
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 3,
+      "completed_layers_after": 1,
+      "j_after": 8,
+      "k_after": 1,
+      "primitive": "Q",
+      "q_after": [
+        89,
+        144
+      ],
+      "step": 17,
+      "word_length_after": 17
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 4,
+      "completed_layers_after": 1,
+      "j_after": 8,
+      "k_after": 1,
+      "primitive": "B",
+      "q_after": [
+        144,
+        233
+      ],
+      "step": 18,
+      "word_length_after": 18
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 4,
+      "completed_layers_after": 1,
+      "j_after": 9,
+      "k_after": 2,
+      "primitive": "Q",
+      "q_after": [
+        144,
+        233
+      ],
+      "step": 19,
+      "word_length_after": 19
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 5,
+      "completed_layers_after": 1,
+      "j_after": 9,
+      "k_after": 2,
+      "primitive": "B",
+      "q_after": [
+        233,
+        377
+      ],
+      "step": 20,
+      "word_length_after": 20
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 6,
+      "completed_layers_after": 1,
+      "j_after": 9,
+      "k_after": 2,
+      "primitive": "B",
+      "q_after": [
+        377,
+        610
+      ],
+      "step": 21,
+      "word_length_after": 21
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 6,
+      "completed_layers_after": 1,
+      "j_after": 10,
+      "k_after": 3,
+      "primitive": "Q",
+      "q_after": [
+        377,
+        610
+      ],
+      "step": 22,
+      "word_length_after": 22
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 7,
+      "completed_layers_after": 1,
+      "j_after": 10,
+      "k_after": 3,
+      "primitive": "B",
+      "q_after": [
+        610,
+        987
+      ],
+      "step": 23,
+      "word_length_after": 23
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 7,
+      "completed_layers_after": 1,
+      "j_after": 11,
+      "k_after": 4,
+      "primitive": "Q",
+      "q_after": [
+        610,
+        987
+      ],
+      "step": 24,
+      "word_length_after": 24
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 8,
+      "completed_layers_after": 1,
+      "j_after": 11,
+      "k_after": 4,
+      "primitive": "B",
+      "q_after": [
+        987,
+        1597
+      ],
+      "step": 25,
+      "word_length_after": 25
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 9,
+      "completed_layers_after": 1,
+      "j_after": 11,
+      "k_after": 4,
+      "primitive": "B",
+      "q_after": [
+        1597,
+        2584
+      ],
+      "step": 26,
+      "word_length_after": 26
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 9,
+      "completed_layers_after": 1,
+      "j_after": 12,
+      "k_after": 5,
+      "primitive": "Q",
+      "q_after": [
+        1597,
+        2584
+      ],
+      "step": 27,
+      "word_length_after": 27
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 10,
+      "completed_layers_after": 1,
+      "j_after": 12,
+      "k_after": 5,
+      "primitive": "B",
+      "q_after": [
+        2584,
+        4181
+      ],
+      "step": 28,
+      "word_length_after": 28
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 10,
+      "completed_layers_after": 1,
+      "j_after": 13,
+      "k_after": 6,
+      "primitive": "Q",
+      "q_after": [
+        2584,
+        4181
+      ],
+      "step": 29,
+      "word_length_after": 29
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 11,
+      "completed_layers_after": 1,
+      "j_after": 13,
+      "k_after": 6,
+      "primitive": "B",
+      "q_after": [
+        4181,
+        6765
+      ],
+      "step": 30,
+      "word_length_after": 30
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 11,
+      "completed_layers_after": 1,
+      "j_after": 14,
+      "k_after": 7,
+      "primitive": "Q",
+      "q_after": [
+        4181,
+        6765
+      ],
+      "step": 31,
+      "word_length_after": 31
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 12,
+      "completed_layers_after": 1,
+      "j_after": 14,
+      "k_after": 7,
+      "primitive": "B",
+      "q_after": [
+        6765,
+        10946
+      ],
+      "step": 32,
+      "word_length_after": 32
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 13,
+      "completed_layers_after": 1,
+      "j_after": 14,
+      "k_after": 7,
+      "primitive": "B",
+      "q_after": [
+        10946,
+        17711
+      ],
+      "step": 33,
+      "word_length_after": 33
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 13,
+      "completed_layers_after": 1,
+      "j_after": 15,
+      "k_after": 8,
+      "primitive": "Q",
+      "q_after": [
+        10946,
+        17711
+      ],
+      "step": 34,
+      "word_length_after": 34
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 14,
+      "completed_layers_after": 1,
+      "j_after": 15,
+      "k_after": 8,
+      "primitive": "B",
+      "q_after": [
+        17711,
+        28657
+      ],
+      "step": 35,
+      "word_length_after": 35
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 14,
+      "completed_layers_after": 1,
+      "j_after": 16,
+      "k_after": 9,
+      "primitive": "Q",
+      "q_after": [
+        17711,
+        28657
+      ],
+      "step": 36,
+      "word_length_after": 36
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 15,
+      "completed_layers_after": 1,
+      "j_after": 16,
+      "k_after": 9,
+      "primitive": "B",
+      "q_after": [
+        28657,
+        46368
+      ],
+      "step": 37,
+      "word_length_after": 37
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 16,
+      "completed_layers_after": 1,
+      "j_after": 16,
+      "k_after": 9,
+      "primitive": "B",
+      "q_after": [
+        46368,
+        75025
+      ],
+      "step": 38,
+      "word_length_after": 38
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 16,
+      "completed_layers_after": 1,
+      "j_after": 17,
+      "k_after": 10,
+      "primitive": "Q",
+      "q_after": [
+        46368,
+        75025
+      ],
+      "step": 39,
+      "word_length_after": 39
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 17,
+      "completed_layers_after": 1,
+      "j_after": 17,
+      "k_after": 10,
+      "primitive": "B",
+      "q_after": [
+        75025,
+        121393
+      ],
+      "step": 40,
+      "word_length_after": 40
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 17,
+      "completed_layers_after": 1,
+      "j_after": 18,
+      "k_after": 11,
+      "primitive": "Q",
+      "q_after": [
+        75025,
+        121393
+      ],
+      "step": 41,
+      "word_length_after": 41
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 18,
+      "completed_layers_after": 1,
+      "j_after": 18,
+      "k_after": 11,
+      "primitive": "B",
+      "q_after": [
+        121393,
+        196418
+      ],
+      "step": 42,
+      "word_length_after": 42
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 19,
+      "completed_layers_after": 1,
+      "j_after": 18,
+      "k_after": 11,
+      "primitive": "B",
+      "q_after": [
+        196418,
+        317811
+      ],
+      "step": 43,
+      "word_length_after": 43
+    },
+    {
+      "A_after": 1,
+      "active_points_after": 20,
+      "completed_layers_after": 1,
+      "j_after": 18,
+      "k_after": 11,
+      "primitive": "B",
+      "q_after": [
+        317811,
+        514229
+      ],
+      "step": 44,
+      "word_length_after": 44
+    },
+    {
+      "A_after": 2,
+      "active_points_after": 2,
+      "completed_layers_after": 2,
+      "j_after": 19,
+      "k_after": 0,
+      "primitive": "L",
+      "q_after": [
+        317811,
+        514229
+      ],
+      "step": 45,
+      "word_length_after": 45
+    }
+  ],
+  "steps_executed_from_Xi2": 43
+}

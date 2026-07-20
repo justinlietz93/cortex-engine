@@ -1,0 +1,47 @@
+{
+  "schema_version": 3,
+  "event_id": "a62adbba515b431fb6d02a86510162f9",
+  "event_type": "coordinate_created",
+  "recorded_at": "2026-07-18T14:08:41-05:00",
+  "coordinate": {
+    "phase": 1,
+    "branch": 1,
+    "version": 8,
+    "phase_dir": "p1"
+  },
+  "coordinate_authority": "AUDITOR RESULT",
+  "archive_action": "continue",
+  "placement": ".",
+  "source_agent": "Auditor",
+  "guardian_subject": null,
+  "auditor_revision": false,
+  "result": "Pass",
+  "next_agent": "Guardian",
+  "next_guardian_subject": "Auditor",
+  "next_auditor_revision": false,
+  "project_status": "in_progress",
+  "next_state": {
+    "active_agent": "Guardian",
+    "guardian_subject": "Auditor",
+    "auditor_revision": false,
+    "status": "in_progress",
+    "last_coordinate": {
+      "phase": 1,
+      "branch": 1,
+      "version": 8,
+      "phase_dir": "p1"
+    },
+    "last_event_id": "a62adbba515b431fb6d02a86510162f9",
+    "last_manifest": "p1/p1-b1/p1-b1-v8/p1-b1-v8-archive.json"
+  },
+  "handoff": "Send the Auditor package and response to Guardian",
+  "operator_note": null,
+  "files": [
+    {
+      "path": "p1-b1-v8-auditor-response.md",
+      "type": "file",
+      "size": 7251,
+      "sha256": "ade2031a2fa5e57d17d7122df107e9f1a88bfc6a8f31c7b5648851f8b0fb041b"
+    }
+  ]
+}

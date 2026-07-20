@@ -1,0 +1,3 @@
+The complete inherited benchmark suite exceeded the packaging-session execution window.
+The CP18-specific route benchmark completed successfully; see benchmark_route_cp18.json.
+The target validation script runs the complete benchmark suite on the Acer machine.

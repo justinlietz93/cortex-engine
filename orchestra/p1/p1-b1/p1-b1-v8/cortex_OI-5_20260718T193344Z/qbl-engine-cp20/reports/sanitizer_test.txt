@@ -1,0 +1,3 @@
+exhaustive ordered-pair cases: 524800
+u64 corridor successful steps before overflow: 91
+PASS CP0 ABI + CP1 balanced-refinement kernel

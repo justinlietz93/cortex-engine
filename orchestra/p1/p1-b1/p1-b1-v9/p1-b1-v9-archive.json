@@ -1,0 +1,53 @@
+{
+  "schema_version": 3,
+  "event_id": "60f96c394c874ec5bddabe8adeb02661",
+  "event_type": "coordinate_created",
+  "recorded_at": "2026-07-18T17:01:21-05:00",
+  "coordinate": {
+    "phase": 1,
+    "branch": 1,
+    "version": 9,
+    "phase_dir": "p1"
+  },
+  "coordinate_authority": "AUDITOR RESULT",
+  "archive_action": "continue",
+  "placement": ".",
+  "source_agent": "Auditor",
+  "guardian_subject": null,
+  "auditor_revision": false,
+  "result": "Pass",
+  "next_agent": "Guardian",
+  "next_guardian_subject": "Auditor",
+  "next_auditor_revision": false,
+  "project_status": "in_progress",
+  "next_state": {
+    "active_agent": "Guardian",
+    "guardian_subject": "Auditor",
+    "auditor_revision": false,
+    "status": "in_progress",
+    "last_coordinate": {
+      "phase": 1,
+      "branch": 1,
+      "version": 9,
+      "phase_dir": "p1"
+    },
+    "last_event_id": "60f96c394c874ec5bddabe8adeb02661",
+    "last_manifest": "p1/p1-b1/p1-b1-v9/p1-b1-v9-archive.json"
+  },
+  "handoff": "Send the Auditor package and response to Guardian",
+  "operator_note": null,
+  "files": [
+    {
+      "path": "cortex_OI-6_20260718T213229Z.zip",
+      "type": "file",
+      "size": 263541826,
+      "sha256": "08b72f8dc2686d7ac755504bec5baa7b3efcb28956cedc65897499067d34295b"
+    },
+    {
+      "path": "p1-b1-v9-auditor-response.md",
+      "type": "file",
+      "size": 700,
+      "sha256": "ba134c2dca042992e8518d4247eefb1a84a89b6974799b3d72154372cbcf635f"
+    }
+  ]
+}

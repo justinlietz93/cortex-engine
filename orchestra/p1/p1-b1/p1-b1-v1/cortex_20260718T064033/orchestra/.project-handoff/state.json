@@ -1,0 +1,14 @@
+{
+  "active_agent": "Guardian",
+  "guardian_subject": "Operator",
+  "auditor_revision": false,
+  "status": "in_progress",
+  "last_coordinate": {
+    "phase": 1,
+    "branch": 1,
+    "version": 1,
+    "phase_dir": "p1"
+  },
+  "last_event_id": "9a601f1e06e9426b938ce47c200800fd",
+  "last_manifest": "p1/p1-b1/p1-b1-v1/p1-b1-v1-archive.json"
+}

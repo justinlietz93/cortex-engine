@@ -1,0 +1,2 @@
+PASS: no undefined symbols, calls, or syscalls
+symbols: qbl_b_u64 qbl_kernel_abi_version qbl_kernel_pair_align qbl_kernel_pair_size qbl_kernel_pair_u_offset qbl_kernel_pair_v_offset 

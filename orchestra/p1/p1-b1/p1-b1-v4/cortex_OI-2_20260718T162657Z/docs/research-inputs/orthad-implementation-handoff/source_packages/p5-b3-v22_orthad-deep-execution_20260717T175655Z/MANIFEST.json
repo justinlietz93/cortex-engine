@@ -1,0 +1,349 @@
+{
+  "file_count": 57,
+  "files": [
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 1511,
+      "path": "EXACT_RECURRENCE.md",
+      "sha256": "bfb98450112d6635604c90b257596b0b9a46bf18bcc0a0859a76061c8d0af707"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 526,
+      "path": "EXECUTION_INSTRUCTIONS.md",
+      "sha256": "6d58426dc3ab97bdf5e8c9afa7786ff15981b85fdc841a3b04f098f33e48c416"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 2320,
+      "path": "FINDINGS.md",
+      "sha256": "dadc0e4c922e144f3c7776b2644f71ae59e025bfc9d1f5fa7c7b9331f2426809"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 1438,
+      "path": "ORTHAD_013_PROVENANCE.md",
+      "sha256": "e922fd8e852f3771e109a7a58f95a146554d9c8250114071e98bfd311332a447"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 2223,
+      "path": "README.md",
+      "sha256": "f0acbfb94431907a6c283d2a659cad325569fd4f7f495c9768ffc588d61d1df7"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 26716,
+      "path": "figures/V22D003_first64.png",
+      "sha256": "bc1ebc686c1020bf161169d96f1e396a64d09d7660344d194124557119be579c"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 56195,
+      "path": "figures/V22D004_layer_growth.png",
+      "sha256": "84617a677598dc92818352c5a9edf9dcfe192c706d7d06f05cc54909cf960740"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 37224,
+      "path": "figures/V22D004_relation_composition.png",
+      "sha256": "8b429c01b6ca5dca4f037c6b5ca0a7226defbebcf97ccfbf7ff24215dd3a19a3"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 29127,
+      "path": "figures/V22D005_carry_frequencies.png",
+      "sha256": "1330f61ea7b587b77a2289f0dd99b18feda6839a985097824c4619737595a43b"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 30356,
+      "path": "figures/V22D005_carry_prefix.png",
+      "sha256": "1f3fbdbb2f3d82a8908357166253e3215efcc17c42fc32f43c84395ccf38c827"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 53739,
+      "path": "figures/V22D006_subword_complexity.png",
+      "sha256": "31eb5e3d995e5572257935a059b44e29aff5dfda03f7e0abfe125feee23e906a"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 56098,
+      "path": "figures/V22D007_completed_custody.png",
+      "sha256": "1157280e2a35012f585eab34a05104544ac584ca4a34e88e6be6e73467cd6033"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 28531,
+      "path": "figures/V22D008_prime_events.png",
+      "sha256": "bb888ab889e916c268570badcfcac8fddb93227069cc808c0e7ee0f80e06adce"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 68804,
+      "path": "figures/V22D009_negative_controls.png",
+      "sha256": "b79ae59afc50e0b07f95ed316373d7aa90f4b18df7601d2b94f45bd33423df5c"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 3620,
+      "path": "inputs/AUDITOR_AUDIT_RESULTS.md",
+      "sha256": "d7e435956cd7324dbab123f41dd1a1247c5aaaa7719815aaf8404d7e88139d90"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 1671,
+      "path": "inputs/AUDITOR_OUTGOING_INSTRUCTIONS.md",
+      "sha256": "dc06caa6de48c6053cef6e9479cd02b4da4931c0908e50829d1561ea2822c694"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 992,
+      "path": "inputs/INPUT_SHA256.json",
+      "sha256": "179f6fc0bc1c955372aa97097c0526c60ef02fa5f941162fd445a816e9f6ab8e"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 13414,
+      "path": "inputs/ORTHAD_RATIFIED_RULES_v1.2.md",
+      "sha256": "b0a6a4a389c9a90f335c6da90e2b7314773c78b7d85c5f48e7a603d4255bf1d1"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 21667,
+      "path": "inputs/QBL_CARRY_AFFINE_FOLLOWER_STRUCTURE_v5.md",
+      "sha256": "46996ac568f205d6a7cbb200a2c4108e77cec2b3e3b8e13a8aa5ffb854cba8ed"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 15506,
+      "path": "inputs/QBL_HIERARCHICAL_GRAMMAR_FACTOR_SCOPE_v2.md",
+      "sha256": "63a522df4882409f7147ea96db128554b9a87530d880780cb8ffbda8025f31fd"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 36048,
+      "path": "inputs/QBL_PRIMITIVE_CUSTODY_AND_ORTHAD_LAW_v2.3_RULE_LOCKED.md",
+      "sha256": "bfd968234d3df406556019ab5602dabb0f59fd85b212c58250fef3e956a6359f"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 23609,
+      "path": "inputs/first_l_hierarchical_relation_grid.py",
+      "sha256": "0ef7c40ee86dfbaba2562014a20a935423d5a6a043fc392497ef0863a79db614"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 5285,
+      "path": "inputs/p5-b3-v21_GAURDIAN_RATIFICATION.md",
+      "sha256": "b2d0d34b9b99a06908a1c5859f9f48205562c3af7c48c57916835a4989ef5645"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 2763,
+      "path": "inputs/v21_FINAL_VERIFICATION.json",
+      "sha256": "941b0b42815c35c470fdc1707167090ab89ba765cabd9cbeb203a14f4768e1e4"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 1654,
+      "path": "lean/OrthadDeepExecution.lean",
+      "sha256": "dd86d96fc5d3872be5065337e5d704f0505fe9560398598db29335c014b42293"
+    },
+    {
+      "authority": "authoritative",
+      "bytes": 4816,
+      "path": "native/orthad_deep_runner.c",
+      "sha256": "c1f9d0db39f7ef3bf5b83dd33695f4667be31edb7d6e71c188e6a06b6395b83e"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 16480,
+      "path": "native/orthad_deep_runner_clang",
+      "sha256": "e8b2cc35096ff484e239725108c756a70491443a35e550e220eab9721e245f2d"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 16512,
+      "path": "native/orthad_deep_runner_gcc",
+      "sha256": "7404d0d84a08733a015f2339f77b3efe57edd3d2f4200d548086c307a95639e6"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 264205,
+      "path": "notebooks/20260717T175655Z_Orthad_Deep_Execution_executed.ipynb",
+      "sha256": "7eb9af90e3b7ba1119195fde5b277d71a3fdff7f64df431f080af3fbc416685b"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 36030,
+      "path": "notebooks/20260717T175655Z_Orthad_Deep_Execution_source.ipynb",
+      "sha256": "f5bd1bef912ba5c5938469262455c3ab9afda59c7e41635462b00edf36a1aa99"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 52055,
+      "path": "outputs/BOUNDARY_SELECTED_CHECKPOINTS.csv",
+      "sha256": "5a326cdce1dea4de7321a6112d0a2f7243fd21c2471de7c4fd89ebc2ebdce3b3"
+    },
+    {
+      "authority": "authoritative",
+      "bytes": 10001,
+      "path": "outputs/CANONICAL_CARRY_10000.txt",
+      "sha256": "a70f216ffa4a5a038ee1cb1394722220595367d9f729466ade9a5ba10ff9eb4e"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 1281,
+      "path": "outputs/CLAIM_REGISTER.csv",
+      "sha256": "2592147ceb21fcc27e023fba39b6d8e442be311ddc4db8faf04512a788f90240"
+    },
+    {
+      "authority": "authoritative",
+      "bytes": 11748,
+      "path": "outputs/CLAIM_REGISTER.json",
+      "sha256": "3203805141d6a4574543e638f35b7637bc250518e32169076307845034d247c7"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 686,
+      "path": "outputs/DEEP_RUN_1B_clang.json",
+      "sha256": "a765a7c1015eba2ba4df4e1eefc0e9be86af8df5488e8c620a1cbbaa9ba9b694"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 74,
+      "path": "outputs/DEEP_RUN_1B_clang_PERFORMANCE.json",
+      "sha256": "0664777ec6964c27448f4e61b2aaa8c98d9f90aedaea84f9c5442a3cead6e1fb"
+    },
+    {
+      "authority": "authoritative",
+      "bytes": 686,
+      "path": "outputs/DEEP_RUN_1B_gcc.json",
+      "sha256": "a765a7c1015eba2ba4df4e1eefc0e9be86af8df5488e8c620a1cbbaa9ba9b694"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 74,
+      "path": "outputs/DEEP_RUN_1B_gcc_PERFORMANCE.json",
+      "sha256": "935b492869ef2ba7df34acaf295a0f3d1dcc155da2b1a4c5aa6f5b91405085ff"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 8765,
+      "path": "outputs/FINAL_VERIFICATION.json",
+      "sha256": "1ded5c4806110426a53b7e5cb0b2c09ed26a71ed03cd138779d65c09580fe17c"
+    },
+    {
+      "authority": "authoritative",
+      "bytes": 3260,
+      "path": "outputs/GRAMMAR_10000_SUMMARY.json",
+      "sha256": "e0c009af590203cbb90ab57a95252a46bbaa04e48d25ca240e997a3a054a2381"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 554,
+      "path": "outputs/GRAMMAR_COMPLEXITY.csv",
+      "sha256": "6ba48655bdbd32e8f4e158f4925ecbbbbc37d09ee934628424671bb67d8f54a6"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 238,
+      "path": "outputs/LEAN_STATUS.json",
+      "sha256": "ebab2008179b786b3fa2df610f91044f6c2f8773f01686f68d1bdffce61ccaba"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 3669,
+      "path": "outputs/L_CHECKPOINTS_clang.csv",
+      "sha256": "928adb2b58014ddab0e4c788e4b815ae06fc5d4ae6db6d8e594be23760cecbbd"
+    },
+    {
+      "authority": "authoritative",
+      "bytes": 3669,
+      "path": "outputs/L_CHECKPOINTS_gcc.csv",
+      "sha256": "928adb2b58014ddab0e4c788e4b815ae06fc5d4ae6db6d8e594be23760cecbbd"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 2440,
+      "path": "outputs/MULTILAYER_FIRST_TWO_L.json",
+      "sha256": "0d68286f56d5ad49800adf671bba712d0160dfc79850545f02d8b2e7c4322a97"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 780,
+      "path": "outputs/NEGATIVE_CONTROLS.json",
+      "sha256": "fc05c0890f67019aa5eb862148ce5392d533851bf8ab67b4501b226f099fbc33"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 188,
+      "path": "outputs/NOTEBOOK_QUALITY.json",
+      "sha256": "183c2a42a4712baf3d807f8521511e6b39566b8e5d3409d7a56bd53f71427343"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 4576,
+      "path": "outputs/PRIME_EVENTS_A0_A1000.csv",
+      "sha256": "c2d632956f97f0b424574e6238849fefb56f3ae72a4d9a1688f44a17e4ea4bad"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 254,
+      "path": "outputs/PRIME_EVENTS_SUMMARY.json",
+      "sha256": "748963c995379e96e29c731bd9f0ee54dd12718dab070cbe6cd690aa546296b2"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 316,
+      "path": "outputs/SLOW_FAST_CROSSCHECK.json",
+      "sha256": "8b90f9db2f8bf731deb7c2b5f70157b60c33481f10b559103c89d51d5ff140d7"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 81,
+      "path": "requirements.txt",
+      "sha256": "511bf4e6793a065bec42d0d5ac6f28a4e2fe2862546df99f5a9243638edecec3"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 510,
+      "path": "scripts/build_deterministic_zip.py",
+      "sha256": "a63a427ea57b5226ce964901d905363b0be0b1239696cad3e25de768453fce79"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 856,
+      "path": "scripts/verify_package.py",
+      "sha256": "00dc3d4c15e4c7cc64532232ea84cbc293fe4e0db557d5e1f3f9eaa4e598e121"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 38136,
+      "path": "src/__pycache__/first_l_hierarchical_relation_grid.cpython-313.pyc",
+      "sha256": "7bf0a9d0a6b3377a2fecfc4264aa86c52784112ef9d3566d72bb071e45375df3"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 6076,
+      "path": "src/__pycache__/orthad_multilayer_exact.cpython-313.pyc",
+      "sha256": "2e8e654794b6840318151b30353329d1b27030a0cb6cefe7fa3027bfffc12412"
+    },
+    {
+      "authority": "supporting-or-generated",
+      "bytes": 23609,
+      "path": "src/first_l_hierarchical_relation_grid.py",
+      "sha256": "0ef7c40ee86dfbaba2562014a20a935423d5a6a043fc392497ef0863a79db614"
+    },
+    {
+      "authority": "authoritative",
+      "bytes": 3142,
+      "path": "src/orthad_multilayer_exact.py",
+      "sha256": "a9cf46a25fd3a590ad3fdcfc951b8d2b7164473786e2d26347d593e02ddd52dd"
+    }
+  ],
+  "manifest_scope": "all package files except MANIFEST.json itself",
+  "package": "p5-b3-v22_orthad-deep-execution_20260717T175655Z"
+}

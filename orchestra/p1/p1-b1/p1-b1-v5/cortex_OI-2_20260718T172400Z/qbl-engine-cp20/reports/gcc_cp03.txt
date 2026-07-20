@@ -1,0 +1,96 @@
+rm -rf build
+mkdir -p build
+cc -c -fPIC asm/x86_64/qbl_b_u64.S -o build/qbl_b_u64.o
+cc -c -fPIC asm/x86_64/qbl_inspect_u64.S -o build/qbl_inspect_u64.o
+cc -c -fPIC asm/x86_64/qbl_step_u64.S -o build/qbl_step_u64.o
+./scripts/audit_kernel_object.sh build/qbl_b_u64.o
+PASS: no undefined symbols, calls, or syscalls
+symbols: qbl_b_u64 qbl_kernel_abi_version qbl_kernel_pair_align qbl_kernel_pair_size qbl_kernel_pair_u_offset qbl_kernel_pair_v_offset 
+./scripts/audit_kernel_object.sh build/qbl_inspect_u64.o
+PASS: no undefined symbols, calls, or syscalls
+symbols: qbl_inspect_u64 qbl_kernel_inspect_state_align qbl_kernel_inspect_state_domain_offset qbl_kernel_inspect_state_local_position_offset qbl_kernel_inspect_state_quarter_turns_offset qbl_kernel_inspect_state_size qbl_kernel_inspect_state_u_offset qbl_kernel_inspect_state_v_offset qbl_kernel_inspection_align qbl_kernel_inspection_can_b_offset qbl_kernel_inspection_can_q_offset qbl_kernel_inspection_candidate_product_hi_offset qbl_kernel_inspection_candidate_product_lo_offset qbl_kernel_inspection_capacity_exponent_offset qbl_kernel_inspection_current_product_hi_offset qbl_kernel_inspection_current_product_lo_offset qbl_kernel_inspection_global_position_offset qbl_kernel_inspection_next_u_offset qbl_kernel_inspection_next_v_offset qbl_kernel_inspection_phase_positions_offset qbl_kernel_inspection_primitive_offset qbl_kernel_inspection_reason_offset qbl_kernel_inspection_size qbl_kernel_inspection_terminal_position_offset 
+./scripts/audit_kernel_object.sh build/qbl_step_u64.o
+PASS: no undefined symbols, calls, or syscalls
+symbols: qbl_kernel_transition_after_capacity_exponent_offset qbl_kernel_transition_after_global_position_offset qbl_kernel_transition_after_phase_positions_offset qbl_kernel_transition_after_product_hi_offset qbl_kernel_transition_after_product_lo_offset qbl_kernel_transition_align qbl_kernel_transition_before_capacity_exponent_offset qbl_kernel_transition_before_global_position_offset qbl_kernel_transition_before_phase_positions_offset qbl_kernel_transition_before_product_hi_offset qbl_kernel_transition_before_product_lo_offset qbl_kernel_transition_primitive_offset qbl_kernel_transition_reason_offset qbl_kernel_transition_size qbl_kernel_transition_state_changed_offset qbl_step_u64 
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/reference/qbl_reference.c -o build/qbl_reference.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp0_cp1.c build/qbl_b_u64.o build/qbl_reference.o -o build/test_cp0_cp1
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp2.c build/qbl_inspect_u64.o build/qbl_reference.o -o build/test_cp2
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp3.c build/qbl_inspect_u64.o build/qbl_step_u64.o build/qbl_reference.o -o build/test_cp3
+build/test_cp0_cp1
+exhaustive ordered-pair cases: 524800
+u64 corridor successful steps before overflow: 91
+PASS CP0 ABI + CP1 balanced-refinement kernel
+build/test_cp2
+inspection boundary trace: BQQBBBQBQBBQBBLB
+exhaustive CP2 inspection cases: 786240
+deterministic generated CP2 cases: 250000
+PASS CP2 primitive admission inspection
+build/test_cp3
+CP3 exhaustive differential states: 386880
+CP3 generated differential states: 250000
+CP3 canonical trace: BQQBBBQBQBBQBBL then B -> (89,144)
+CP3 no-cadence control: transition 64 is B; L occurs at 15 and 45
+PASS CP3 atomic primitive custody transition
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_cli.c build/qbl_b_u64.o build/qbl_inspect_u64.o build/qbl_step_u64.o build/qbl_reference.o -o build/qbl-cli
+ar rcs build/libqbl_kernel.a build/qbl_b_u64.o build/qbl_inspect_u64.o build/qbl_step_u64.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_benchmark.c build/qbl_b_u64.o build/qbl_reference.o -o build/qbl-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_inspect_benchmark.c build/qbl_inspect_u64.o build/qbl_reference.o -o build/qbl-inspect-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_step_benchmark.c build/qbl_step_u64.o build/qbl_reference.o -o build/qbl-step-benchmark
+build/qbl-benchmark
+{
+  "iterations": 20000000,
+  "assembly_seconds": 0.029249446,
+  "assembly_ns_per_call": 1.462472,
+  "assembly_calls_per_second": 683773634.550,
+  "reference_seconds": 0.030342362,
+  "reference_ns_per_call": 1.517118,
+  "kernel_checksum": 12960659502553441152,
+  "reference_checksum": 12960659502553441152
+}
+build/qbl-inspect-benchmark
+{
+  "iterations": 20000000,
+  "assembly_seconds": 0.245567677,
+  "assembly_ns_per_inspection": 12.278384,
+  "assembly_inspections_per_second": 81443943.455,
+  "reference_seconds": 0.338496329,
+  "reference_ns_per_inspection": 16.924816,
+  "assembly_checksum": 5254850253418383808,
+  "reference_checksum": 5254850253418383808
+}
+build/qbl-step-benchmark
+{
+  "iterations_per_primitive": 20000000,
+  "b_nanoseconds_per_step": 40.669646,
+  "q_nanoseconds_per_step": 40.884585,
+  "l_nanoseconds_per_step": 40.757756,
+  "b_steps_per_second": 24588362.655,
+  "q_steps_per_second": 24459096.288,
+  "l_steps_per_second": 24535207.332,
+  "sink": 20000000
+}
+cc -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp0_cp1.c \
+	build/qbl_b_u64.o build/qbl_reference.o -o build/test_cp0_cp1_sanitized
+cc -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp2.c \
+	build/qbl_inspect_u64.o build/qbl_reference.o -o build/test_cp2_sanitized
+cc -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp3.c \
+	build/qbl_inspect_u64.o build/qbl_step_u64.o build/qbl_reference.o \
+	-o build/test_cp3_sanitized
+ASAN_OPTIONS=detect_leaks=1 build/test_cp0_cp1_sanitized
+exhaustive ordered-pair cases: 524800
+u64 corridor successful steps before overflow: 91
+PASS CP0 ABI + CP1 balanced-refinement kernel
+ASAN_OPTIONS=detect_leaks=1 build/test_cp2_sanitized
+inspection boundary trace: BQQBBBQBQBBQBBLB
+exhaustive CP2 inspection cases: 786240
+deterministic generated CP2 cases: 250000
+PASS CP2 primitive admission inspection
+ASAN_OPTIONS=detect_leaks=1 build/test_cp3_sanitized
+CP3 exhaustive differential states: 386880
+CP3 generated differential states: 250000
+CP3 canonical trace: BQQBBBQBQBBQBBL then B -> (89,144)
+CP3 no-cadence control: transition 64 is B; L occurs at 15 and 45
+PASS CP3 atomic primitive custody transition

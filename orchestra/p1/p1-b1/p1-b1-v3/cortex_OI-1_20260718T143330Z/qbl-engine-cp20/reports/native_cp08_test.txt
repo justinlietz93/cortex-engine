@@ -1,0 +1,6 @@
+CP8 no-work local cell stability: PASS
+CP8 joint Phase+world commit: PASS
+CP8 world-fault and phase-fault rollback: PASS
+CP8 independent local progression depths: PASS
+CP8 primitive receipt has no gameplay interpretation: PASS
+PASS CP8 local-causal Phase world transaction

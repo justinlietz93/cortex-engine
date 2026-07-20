@@ -1,0 +1,270 @@
+path,extension,category,lines
+Cargo.toml,.toml,Build/other,42
+CHANGELOG.md,.md,Documentation,212
+README.md,.md,Documentation,147
+include/qbl_abi.h,.h,Headers,523
+include/world_core_v0.h,.h,Headers,132
+include/phase_world_cell_v0.h,.h,Headers,65
+include/phase_causal_pair_v0.h,.h,Headers,68
+include/phase_causal_region_v0.h,.h,Headers,75
+include/qbl_wide_v0.h,.h,Headers,77
+include/phase_wide_v0.h,.h,Headers,106
+include/phase_cell_snapshot_v1.h,.h,Headers,48
+include/phase_effect_pipeline_v0.h,.h,Headers,89
+include/phase_completion_stream_v0.h,.h,Headers,101
+include/phase_streamed_slice_v0.h,.h,Headers,91
+include/phase_zone_traversal_v0.h,.h,Headers,124
+include/phase_return_journey_v0.h,.h,Headers,96
+include/phase_route_custody_v0.h,.h,Headers,120
+include/phase_graph_custody_v0.h,.h,Headers,140
+include/phase_multi_graph_v0.h,.h,Headers,194
+docs/ADR-0025-ASSEMBLY-PRIMITIVE-CUSTODY-KERNEL.md,.md,Documentation,86
+docs/TEST_STRATEGY.md,.md,Documentation,179
+docs/ACCEPTANCE_MATRIX.md,.md,Documentation,105
+docs/PROVENANCE.md,.md,Documentation,64
+docs/PRIMITIVE_ADMISSION_CONTRACT.md,.md,Documentation,122
+docs/PRIMITIVE_TRANSITION_CONTRACT.md,.md,Documentation,93
+docs/NO_FIXED_CADENCE_LOCK.md,.md,Documentation,62
+docs/ADR-0026-ITERATIVE-EXECUTABLE-CHECKPOINTS.md,.md,Documentation,43
+docs/PACKED_WORD_CUSTODY_CONTRACT.md,.md,Documentation,150
+docs/ADR-0027-EXACT-PACKED-WORD-CUSTODY.md,.md,Documentation,61
+docs/TRANSIENT_PRIMITIVE_ORTHAD_CONTRACT.md,.md,Documentation,75
+docs/ADR-0028-TRANSIENT-PRIMITIVE-RETAINED-ORTHAD.md,.md,Documentation,28
+docs/WORDLESS_SNAPSHOT_CONTRACT.md,.md,Documentation,100
+docs/MEMORY_EFFICIENCY_OF_WORDLESS_RETENTION.md,.md,Documentation,75
+docs/ADR-0029-CANONICAL-WORDLESS-SNAPSHOT.md,.md,Documentation,53
+docs/CP6_1_HOTFIX.md,.md,Documentation,33
+docs/WORLD_CORE_SKELETON_CONTRACT.md,.md,Documentation,95
+docs/ADR-0030-ADMITTED-CAUSE-WORLD-CORE.md,.md,Documentation,40
+docs/XI_WORLD_ADMISSION_BOUNDARY.md,.md,Documentation,25
+docs/LOCAL_CAUSAL_PHASE_WORLD_TRANSACTION.md,.md,Documentation,98
+docs/EMERGENT_LOCAL_PROGRESSION.md,.md,Documentation,42
+docs/ADR-0031-LOCAL-CAUSAL-PHASE-WORLD-CELLS.md,.md,Documentation,46
+docs/ROADMAP.md,.md,Documentation,125
+docs/FRACTAL_QBL_CAUSAL_ARCHITECTURE.md,.md,Documentation,141
+docs/HIERARCHICAL_CAUSAL_PAIR_TRANSACTION.md,.md,Documentation,63
+docs/ADR-0032-HIERARCHICAL-CAUSAL-GRAPH.md,.md,Documentation,59
+docs/REGIONAL_ACTIVE_FRONTIER_TRANSACTION.md,.md,Documentation,78
+docs/ADR-0033-BOUNDED-REGIONAL-ACTIVE-FRONTIER.md,.md,Documentation,54
+docs/WIDE_RETAINED_STORAGE_CONTRACT.md,.md,Documentation,29
+docs/ADR-0033-CALLER-PROVISIONED-WIDE-PHASE-STATE.md,.md,Documentation,21
+docs/COMBINED_LOCAL_CELL_PERSISTENCE.md,.md,Documentation,44
+docs/ADR-0035-COMBINED-LOCAL-CELL-SNAPSHOTS.md,.md,Documentation,23
+docs/VERSION_TAGGED_EFFECT_PIPELINE.md,.md,Documentation,24
+docs/ADR-0036-VERSION-TAGGED-PRESENTATION-EFFECTS.md,.md,Documentation,24
+docs/IMPURE_COMPLETION_ADMISSION_STREAM.md,.md,Documentation,67
+docs/ADR-0037-DETERMINISTIC-IMPURE-COMPLETION-ADMISSION.md,.md,Documentation,35
+docs/STREAMED_WORLD_SLICE.md,.md,Documentation,74
+docs/ADR-0038-NARROW-PLAYABLE-STREAMED-WORLD-SLICE.md,.md,Documentation,48
+docs/TWO_ZONE_STREAMED_TRAVERSAL.md,.md,Documentation,23
+docs/EVICTABLE_ORIGIN_RETURN_JOURNEY.md,.md,Documentation,35
+docs/ADR-0039-EVICTABLE-ORIGIN-RETURN-JOURNEY.md,.md,Documentation,31
+docs/CP17_1_HOTFIX.md,.md,Documentation,19
+docs/ADR-0040-RETAINED-MULTI-ZONE-ROUTE-CUSTODY.md,.md,Documentation,41
+docs/RETAINED_MULTI_ZONE_ROUTE_CUSTODY.md,.md,Documentation,51
+docs/ADR-0041-BRANCHING-ROUTE-GRAPH-CUSTODY.md,.md,Documentation,44
+docs/BRANCHING_ROUTE_GRAPH_CUSTODY.md,.md,Documentation,42
+docs/ADR-0042-BOUNDED-MULTI-TRAVELER-GRAPH-OCCUPANCY.md,.md,Documentation,47
+docs/BOUNDED_MULTI_TRAVELER_GRAPH_OCCUPANCY.md,.md,Documentation,55
+scripts/audit_kernel_object.sh,.sh,Build/other,26
+scripts/audit_snapshot_schema.sh,.sh,Build/other,21
+scripts/verify_manifest.sh,.sh,Build/other,4
+scripts/audit_world_authority.sh,.sh,Build/other,38
+scripts/audit_local_causality.sh,.sh,Build/other,34
+scripts/audit_hierarchical_causality.sh,.sh,Build/other,30
+scripts/audit_active_frontier.sh,.sh,Build/other,30
+scripts/validate_cp10_target.sh,.sh,Build/other,10
+scripts/audit_wide_storage.sh,.sh,Build/other,22
+scripts/validate_cp11_target.sh,.sh,Build/other,8
+scripts/audit_cell_persistence.sh,.sh,Build/other,23
+scripts/validate_cp12_target.sh,.sh,Build/other,13
+scripts/audit_effect_pipeline.sh,.sh,Build/other,26
+scripts/validate_cp13_target.sh,.sh,Build/other,10
+scripts/audit_completion_stream.sh,.sh,Build/other,30
+scripts/validate_cp14_target.sh,.sh,Build/other,10
+scripts/audit_streamed_slice.sh,.sh,Build/other,23
+scripts/validate_cp15_target.sh,.sh,Build/other,10
+scripts/audit_zone_traversal.sh,.sh,Build/other,24
+scripts/validate_cp16_target.sh,.sh,Build/other,10
+scripts/audit_return_journey.sh,.sh,Build/other,27
+scripts/validate_cp17_target.sh,.sh,Build/other,10
+scripts/validate_cp17_1_target.sh,.sh,Build/other,10
+scripts/audit_route_custody.sh,.sh,Build/other,25
+scripts/validate_cp18_target.sh,.sh,Build/other,10
+scripts/audit_graph_custody.sh,.sh,Build/other,27
+scripts/validate_cp19_target.sh,.sh,Build/other,11
+scripts/audit_multi_graph_occupancy.sh,.sh,Build/other,28
+scripts/validate_cp20_target.sh,.sh,Build/other,10
+reports/CP6_1_HOTFIX_REPORT.md,.md,Documentation,41
+reports/CHECKPOINT_REPORT.md,.md,Documentation,34
+reports/CHECKPOINT_REPORT_CP13.md,.md,Documentation,11
+reports/CHECKPOINT_REPORT_CP14.md,.md,Documentation,23
+reports/CHECKPOINT_REPORT_CP15.md,.md,Documentation,26
+reports/CHECKPOINT_REPORT_CP16.md,.md,Documentation,33
+reports/CHECKPOINT_REPORT_CP17.md,.md,Documentation,34
+reports/CP17_1_HOTFIX_REPORT.md,.md,Documentation,22
+reports/CHECKPOINT_REPORT_CP18.md,.md,Documentation,30
+reports/CHECKPOINT_REPORT_CP19.md,.md,Documentation,32
+reports/CHECKPOINT_REPORT_CP20.md,.md,Documentation,34
+tools/qbl_step_wide_v0_kernel.c,.c,Build/other,235
+docs/checkpoints/CP0.md,.md,Documentation,38
+docs/checkpoints/CP1.md,.md,Documentation,46
+docs/checkpoints/CP2.md,.md,Documentation,116
+docs/checkpoints/CP3.md,.md,Documentation,141
+docs/checkpoints/CP4.md,.md,Documentation,99
+docs/checkpoints/CP5.md,.md,Documentation,54
+docs/checkpoints/CP6.md,.md,Documentation,67
+docs/checkpoints/CP7.md,.md,Documentation,78
+docs/checkpoints/CP8.md,.md,Documentation,64
+docs/checkpoints/CP9.md,.md,Documentation,40
+docs/checkpoints/CP10.md,.md,Documentation,42
+docs/checkpoints/CP11.md,.md,Documentation,37
+docs/checkpoints/CP12.md,.md,Documentation,44
+docs/checkpoints/CP13.md,.md,Documentation,54
+docs/checkpoints/CP14.md,.md,Documentation,65
+docs/checkpoints/CP15.md,.md,Documentation,39
+docs/checkpoints/CP16.md,.md,Documentation,52
+docs/checkpoints/CP17.md,.md,Documentation,52
+docs/checkpoints/CP19.md,.md,Documentation,20
+docs/checkpoints/CP20.md,.md,Documentation,31
+docs/source/QBL_PRIMITIVE_CUSTODY_AND_ORTHAD_LAW_v2.md,.md,Documentation,1027
+docs/source/QBL_PRIMITIVE_CUSTODY_AND_ORTHAD_LAW_v3_CLARITY_LOCK.md,.md,Documentation,1215
+docs/source/CANONICAL_RESEARCH_TRUNK_v6_COMPREHENSIVE.md,.md,Documentation,1442
+docs/source/ORTHAD_RULES_v1.md,.md,Documentation,38
+docs/source/QBL_PRIMITIVE_CUSTODY_AND_ORTHAD_LAW_v3.md,.md,Documentation,1215
+docs/source/world_engine_v4/WORLD_EXECUTION_CONTRACT_V0.md,.md,Documentation,53
+docs/source/world_engine_v4/XI_INTEGRATION_BLOCKER.md,.md,Documentation,45
+docs/source/world_engine_v4/world_core_v0.toml,.toml,Documentation,84
+docs/source/world_engine_v4/WORLD_SCHEMA_V0.md,.md,Documentation,267
+docs/source/world_engine_v4/MUTATION_PROTOCOL_V0.md,.md,Documentation,208
+docs/source/world_engine_v4/CAPACITY_BUDGET_V0.md,.md,Documentation,107
+crates/qbl-abi/Cargo.toml,.toml,Build/other,9
+crates/qbl-kernel/Cargo.toml,.toml,Build/other,16
+crates/qbl-kernel/build.rs,.rs,Build/other,86
+crates/qbl-reference/Cargo.toml,.toml,Build/other,12
+crates/qbl-cli/Cargo.toml,.toml,Build/other,16
+crates/qbl-persistence/Cargo.toml,.toml,Build/other,15
+crates/world-core/Cargo.toml,.toml,Build/other,11
+crates/world-cli/Cargo.toml,.toml,Build/other,13
+crates/phase-world/Cargo.toml,.toml,Build/other,14
+crates/phase-world-cli/Cargo.toml,.toml,Build/other,15
+crates/phase-causal/Cargo.toml,.toml,Build/other,14
+crates/phase-causal-cli/Cargo.toml,.toml,Build/other,16
+crates/phase-region/Cargo.toml,.toml,Build/other,11
+crates/phase-region-cli/Cargo.toml,.toml,Build/other,12
+crates/phase-wide/Cargo.toml,.toml,Build/other,14
+crates/phase-wide-cli/Cargo.toml,.toml,Build/other,14
+crates/phase-cell-persistence/Cargo.toml,.toml,Build/other,14
+crates/phase-cell-cli/Cargo.toml,.toml,Build/other,15
+crates/phase-effects/Cargo.toml,.toml,Build/other,9
+crates/phase-effects-cli/Cargo.toml,.toml,Build/other,9
+crates/phase-completions/Cargo.toml,.toml,Build/other,9
+crates/phase-completions-cli/Cargo.toml,.toml,Build/other,10
+crates/phase-slice/Cargo.toml,.toml,Build/other,16
+crates/phase-slice-cli/Cargo.toml,.toml,Build/other,15
+crates/phase-traversal/Cargo.toml,.toml,Build/other,13
+crates/phase-traversal-cli/Cargo.toml,.toml,Build/other,12
+crates/phase-return/Cargo.toml,.toml,Build/other,16
+crates/phase-return-cli/Cargo.toml,.toml,Build/other,13
+crates/phase-route/Cargo.toml,.toml,Build/other,12
+crates/phase-route-cli/Cargo.toml,.toml,Build/other,11
+crates/phase-graph/Cargo.toml,.toml,Build/other,12
+crates/phase-graph-cli/Cargo.toml,.toml,Build/other,11
+crates/phase-multigraph/Cargo.toml,.toml,Build/other,12
+crates/phase-multigraph-cli/Cargo.toml,.toml,Build/other,11
+crates/phase-multigraph-cli/src/main.rs,.rs,CLI,131
+crates/phase-multigraph/src/lib.rs,.rs,Rust libraries,823
+crates/phase-graph-cli/src/main.rs,.rs,CLI,153
+crates/phase-graph/src/lib.rs,.rs,Rust libraries,660
+crates/phase-route-cli/src/main.rs,.rs,CLI,128
+crates/phase-route/src/lib.rs,.rs,Rust libraries,652
+crates/phase-return-cli/src/main.rs,.rs,CLI,139
+crates/phase-return/src/lib.rs,.rs,Rust libraries,530
+crates/phase-traversal-cli/src/main.rs,.rs,CLI,111
+crates/phase-traversal/src/lib.rs,.rs,Rust libraries,626
+crates/phase-slice-cli/src/main.rs,.rs,CLI,102
+crates/phase-slice/src/lib.rs,.rs,Rust libraries,495
+crates/phase-completions-cli/src/main.rs,.rs,CLI,129
+crates/phase-completions/src/lib.rs,.rs,Rust libraries,520
+crates/phase-effects-cli/src/main.rs,.rs,CLI,80
+crates/phase-effects/src/lib.rs,.rs,Rust libraries,421
+crates/phase-cell-cli/src/main.rs,.rs,CLI,92
+crates/phase-cell-persistence/src/lib.rs,.rs,Rust libraries,495
+crates/phase-wide-cli/src/main.rs,.rs,CLI,36
+crates/phase-wide/src/lib.rs,.rs,Rust libraries,488
+crates/phase-region-cli/src/main.rs,.rs,CLI,167
+crates/phase-region/src/lib.rs,.rs,Rust libraries,564
+crates/phase-causal-cli/src/main.rs,.rs,CLI,169
+crates/phase-causal/src/lib.rs,.rs,Rust libraries,546
+crates/phase-world-cli/src/main.rs,.rs,CLI,139
+crates/phase-world/src/lib.rs,.rs,Rust libraries,398
+crates/world-cli/src/main.rs,.rs,CLI,124
+crates/world-core/src/lib.rs,.rs,Rust libraries,1543
+crates/qbl-persistence/src/lib.rs,.rs,Rust libraries,593
+crates/qbl-cli/src/main.rs,.rs,CLI,581
+crates/qbl-reference/src/lib.rs,.rs,Rust libraries,387
+crates/qbl-kernel/src/lib.rs,.rs,Rust libraries,381
+crates/qbl-abi/src/lib.rs,.rs,Rust libraries,489
+native/reference/qbl_reference.c,.c,Native libraries,483
+native/reference/qbl_wide_reference.c,.c,Native libraries,21
+native/tests/test_cp0_cp1.c,.c,Tests,170
+native/tests/test_cp2.c,.c,Tests,444
+native/tests/test_cp3.c,.c,Tests,450
+native/tests/test_cp4.c,.c,Tests,368
+native/tests/test_cp5.c,.c,Tests,293
+native/tests/test_cp6.c,.c,Tests,323
+native/tests/test_cp7.c,.c,Tests,131
+native/tests/test_cp8.c,.c,Tests,132
+native/tests/test_cp9.c,.c,Tests,209
+native/tests/test_cp10.c,.c,Tests,208
+native/tests/test_cp11.c,.c,Tests,181
+native/tests/test_cp12.c,.c,Tests,130
+native/tests/test_cp13.c,.c,Tests,157
+native/tests/test_cp14.c,.c,Tests,165
+native/tests/test_cp15.c,.c,Tests,173
+native/tests/test_cp16.c,.c,Tests,167
+native/tests/test_cp17.c,.c,Tests,192
+native/tests/test_cp18.c,.c,Tests,202
+native/tests/test_cp19.c,.c,Tests,233
+native/tests/test_cp20.c,.c,Tests,255
+native/tools/qbl_cli.c,.c,Bench tools,499
+native/tools/qbl_benchmark.c,.c,Bench tools,72
+native/tools/qbl_inspect_benchmark.c,.c,Bench tools,64
+native/tools/qbl_step_benchmark.c,.c,Bench tools,60
+native/tools/qbl_record_benchmark.c,.c,Bench tools,67
+native/tools/qbl_orthad_benchmark.c,.c,Bench tools,72
+native/tools/qbl_snapshot_benchmark.c,.c,Bench tools,89
+native/tools/qbl_snapshot_fixture.c,.c,Bench tools,75
+native/tools/phase_world_benchmark.c,.c,Bench tools,50
+native/tools/phase_causal_benchmark.c,.c,Bench tools,81
+native/tools/phase_region_benchmark.c,.c,Bench tools,77
+native/tools/phase_wide_benchmark.c,.c,Bench tools,37
+native/tools/phase_cell_fixture.c,.c,Bench tools,36
+native/tools/phase_cell_snapshot_benchmark.c,.c,Bench tools,49
+native/tools/phase_effect_benchmark.c,.c,Bench tools,58
+native/tools/phase_completion_benchmark.c,.c,Bench tools,83
+native/tools/phase_slice_benchmark.c,.c,Bench tools,59
+native/tools/phase_traversal_benchmark.c,.c,Bench tools,61
+native/tools/phase_return_benchmark.c,.c,Bench tools,69
+native/tools/phase_route_benchmark.c,.c,Bench tools,64
+native/tools/phase_graph_benchmark.c,.c,Bench tools,66
+native/tools/phase_multi_graph_benchmark.c,.c,Bench tools,71
+native/persistence/qbl_snapshot.c,.c,Native libraries,322
+native/persistence/phase_cell_snapshot_v1.c,.c,Native libraries,376
+native/world/world_core_v0.c,.c,Native libraries,408
+native/world/phase_world_cell_v0.c,.c,Native libraries,149
+native/world/phase_causal_pair_v0.c,.c,Native libraries,184
+native/world/phase_causal_region_v0.c,.c,Native libraries,227
+native/world/phase_wide_v0.c,.c,Native libraries,286
+native/world/phase_effect_pipeline_v0.c,.c,Native libraries,196
+native/world/phase_completion_stream_v0.c,.c,Native libraries,326
+native/world/phase_streamed_slice_v0.c,.c,Native libraries,315
+native/world/phase_zone_traversal_v0.c,.c,Native libraries,470
+native/world/phase_return_journey_v0.c,.c,Native libraries,355
+native/world/phase_route_custody_v0.c,.c,Native libraries,463
+native/world/phase_graph_custody_v0.c,.c,Native libraries,570
+native/world/phase_multi_graph_v0.c,.c,Native libraries,788
+asm/x86_64/qbl_inspect_u64.S,.S,Assembly,411
+asm/x86_64/qbl_step_u64.S,.S,Assembly,916
+asm/x86_64/qbl_b_u64.S,.S,Assembly,91
+asm/x86_64/qbl_step_wide_v0.S,.S,Assembly,899

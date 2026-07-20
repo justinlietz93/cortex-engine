@@ -1,0 +1,9 @@
+{
+  "cells_with_figure": 9,
+  "cells_with_numeric_result": 9,
+  "cells_with_pass": 9,
+  "cells_with_threshold": 9,
+  "claim_cells": 9,
+  "computed_verdict": "PASS",
+  "error_outputs": 0
+}

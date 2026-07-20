@@ -1,0 +1,3 @@
+Packaging host: Rust toolchain unavailable.
+Status: Rust workspace sources and tests included; target-machine validation required.
+Required target command: cargo test --workspace

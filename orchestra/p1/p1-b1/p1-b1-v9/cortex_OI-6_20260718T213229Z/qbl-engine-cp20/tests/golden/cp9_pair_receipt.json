@@ -1,0 +1,19 @@
+{
+  "coordination_commit_id": 1,
+  "first": {
+    "zone_key": 10,
+    "before_local_commit_id": 0,
+    "after_local_commit_id": 1,
+    "primitive": "B",
+    "actor_health": 91
+  },
+  "second": {
+    "zone_key": 20,
+    "before_local_commit_id": 1,
+    "after_local_commit_id": 2,
+    "primitive": "Q",
+    "actor_health": 73
+  },
+  "global_tick_present": false,
+  "external_primitive_dispatch": false
+}

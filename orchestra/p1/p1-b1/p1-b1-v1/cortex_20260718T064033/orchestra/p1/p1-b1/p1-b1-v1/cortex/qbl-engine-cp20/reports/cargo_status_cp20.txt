@@ -1,0 +1,2 @@
+Cargo and rustc were unavailable on the packaging host.
+Rust workspace sources and tests are included for target validation with scripts/validate_cp20_target.sh.

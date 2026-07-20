@@ -1,0 +1,5 @@
+CP6 deterministic native snapshot prefixes: 81
+CP6 canonical sizes: transition15=176 transition45=216 bytes
+CP6 destroy/load continuation: transition45 + 19 == transition64
+CP6 corruption/truncation/failure atomicity: PASS
+PASS CP6 canonical wordless snapshot and restoration

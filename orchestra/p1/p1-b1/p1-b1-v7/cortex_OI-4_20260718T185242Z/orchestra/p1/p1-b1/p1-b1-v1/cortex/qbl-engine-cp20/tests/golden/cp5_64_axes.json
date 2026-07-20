@@ -1,0 +1,17 @@
+{
+  "transitions": 64,
+  "L_positions": [15, 45],
+  "transition_64": "B",
+  "custody": {
+    "A": 2,
+    "k": 8,
+    "quarter_turns": 24,
+    "u": 63245986,
+    "v": 102334155
+  },
+  "axes": [
+    {"index": 0, "flags": "latched", "phase_quadrant": 1, "origin_product": 1, "current_product": 4895},
+    {"index": 1, "flags": "latched", "phase_quadrant": 3, "origin_product": 4895, "current_product": 163427632719},
+    {"index": 2, "flags": "active", "phase_quadrant": 0, "origin_product": 163427632719, "current_product": 6472224534451830}
+  ]
+}

@@ -1,0 +1,2 @@
+CP12 native optimized, sanitizer, static-analysis, and Clang regressions passed.
+See CHECKPOINT_REPORT.md for the acceptance surface.

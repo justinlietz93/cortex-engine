@@ -1,0 +1,212 @@
+{
+  "generated_at": "2026-07-18T10:47:17Z",
+  "active_rule_file": "source_material/controls/ORTHAD_RATIFIED_RULES_v1.2.md",
+  "active_rule_sha256": "b0a6a4a389c9a90f335c6da90e2b7314773c78b7d85c5f48e7a603d4255bf1d1",
+  "entries": [
+    {
+      "path": "source_material/controls/CANONICAL_RESEARCH_TRUNK_v6.3_RULE_LOCKED.md",
+      "category": "control",
+      "bytes": 41305,
+      "sha256": "98a233347a515b846875898229c653ff5c403118fc66448ea10eedad3abea7c0",
+      "authority": "supporting"
+    },
+    {
+      "path": "source_material/controls/COMPLETION_STATUS_OVERRIDE_20260718.md",
+      "category": "status_override",
+      "bytes": 1017,
+      "sha256": "957147d581dac4967dda970d6051ee25986c46cdbb0c4945fbb25ad7c2b0623b",
+      "authority": "current_canon"
+    },
+    {
+      "path": "source_material/controls/FQM_PROVENANCE_AND_SCOPE_v1.md",
+      "category": "control",
+      "bytes": 4585,
+      "sha256": "52d108a81fa41c102982b75f5a06c945d3e6674e2c7b90d9bc450748569011ee",
+      "authority": "supporting"
+    },
+    {
+      "path": "source_material/controls/ORTHAD_RATIFIED_RULES_v1.2.md",
+      "category": "control",
+      "bytes": 13414,
+      "sha256": "b0a6a4a389c9a90f335c6da90e2b7314773c78b7d85c5f48e7a603d4255bf1d1",
+      "authority": "active"
+    },
+    {
+      "path": "source_material/controls/ORTHAD_RATIFIED_RULES_v1.2.yaml",
+      "category": "control",
+      "bytes": 5297,
+      "sha256": "4a17d0f53fa1da9964be87a37e40fae893cfe275fd823790b0046192c0ae3d2f",
+      "authority": "supporting"
+    },
+    {
+      "path": "source_material/controls/ORTHAD_RESEARCH_AGENT_COMPLIANCE_v1.2.md",
+      "category": "control",
+      "bytes": 5084,
+      "sha256": "27c629baa61c474b671690ebce337840ee5c5b2073bcc1f65897749ed176e9f0",
+      "authority": "supporting"
+    },
+    {
+      "path": "source_material/controls/ORTHAD_RULE_CHANGELOG_v1.2.md",
+      "category": "control",
+      "bytes": 3172,
+      "sha256": "dc3ffdf3b335c19873e39d941def55008eae77c4e6636f7c0d32e869c77139c9",
+      "authority": "supporting"
+    },
+    {
+      "path": "source_material/controls/ORTHAD_RULE_CHANGE_PROTOCOL_v1.2.md",
+      "category": "control",
+      "bytes": 2305,
+      "sha256": "f0d5d032b1da6b847a23aef56d6468c4a5f15528030321a0316a88c314818ecf",
+      "authority": "supporting"
+    },
+    {
+      "path": "source_material/controls/ORTHAD_SYNTAX.txt",
+      "category": "control",
+      "bytes": 1411,
+      "sha256": "4300798b0ff2985330c6327df29edd307de3586d76602b86738b7097234b7328",
+      "authority": "supporting"
+    },
+    {
+      "path": "source_material/controls/QBL_PRIMITIVE_CUSTODY_AND_ORTHAD_LAW_v2.3_RULE_LOCKED.md",
+      "category": "control",
+      "bytes": 36048,
+      "sha256": "bfd968234d3df406556019ab5602dabb0f59fd85b212c58250fef3e956a6359f",
+      "authority": "supporting"
+    },
+    {
+      "path": "source_material/papers/CF000_Primitive_Distinguishability.pdf",
+      "category": "paper",
+      "bytes": 284505,
+      "sha256": "b98ecb0e947750eb8c3069d5ac67d8d397f54c2b61b5d34770f65349b5a54b6f",
+      "authority": "evidence"
+    },
+    {
+      "path": "source_material/papers/CF00_Induced_Geometry.pdf",
+      "category": "paper",
+      "bytes": 70614,
+      "sha256": "a6ba70c98d8a0550b91a5b25ae878211434d1a3403739b569fd259f1d6ec48dd",
+      "authority": "evidence"
+    },
+    {
+      "path": "source_material/papers/CF19_The_Full_Lifted_Object.pdf",
+      "category": "paper",
+      "bytes": 588440,
+      "sha256": "5910b0f4dad39ee53246a0bdb66b344fab265c5daabac1c4de43e5c8d143b95c",
+      "authority": "evidence"
+    },
+    {
+      "path": "source_material/papers/Domesticating_Chaos_Projection_Loss_Accounting_in_Phase_Calculus.pdf",
+      "category": "paper",
+      "bytes": 1121425,
+      "sha256": "9e6af39b44d51cc656aa1982d90b7cdb71e0c30da8af5555015a64aafdfecfe5",
+      "authority": "evidence"
+    },
+    {
+      "path": "source_material/papers/Farey_Remainder_Recursion_and_Orthogonality.pdf",
+      "category": "paper",
+      "bytes": 300918,
+      "sha256": "d2ba78832e87294e52a895b0980425b3a07a576b062b1817c52ec54c01f366c1",
+      "authority": "evidence"
+    },
+    {
+      "path": "source_material/papers/Operation_Descent_in_Phase_Calculus.pdf",
+      "category": "paper",
+      "bytes": 324908,
+      "sha256": "104fdecb58b64f3a7c2013220ea63d9d017a9f94e69b4593da516b0ec39b1b5a",
+      "authority": "evidence"
+    },
+    {
+      "path": "source_material/papers/Operational_Utility_and_Multiscale_Invariance_of_Phase_Calculus.pdf",
+      "category": "paper",
+      "bytes": 1043063,
+      "sha256": "db0cc2fe0f5c84db1d5abec63ea534ea273418865090b79e4edb86fb3a17779a",
+      "authority": "evidence"
+    },
+    {
+      "path": "source_material/papers/Phase_Calculus_Complete_Formalisation.pdf",
+      "category": "paper",
+      "bytes": 604996,
+      "sha256": "7402c2e8e21263edc0b79ac423a4d9625a5c0ac7db73323851f0b5078987cece",
+      "authority": "evidence"
+    },
+    {
+      "path": "source_material/papers/Primitive_Origin_and_Dependency_Chain.pdf",
+      "category": "paper",
+      "bytes": 200082,
+      "sha256": "5065bcc208835c6c822bf9c02b371dd534c567df58f411f2f69ff5e47be0f86a",
+      "authority": "evidence"
+    },
+    {
+      "path": "source_material/papers/Quotient_Descent.pdf",
+      "category": "paper",
+      "bytes": 459171,
+      "sha256": "fc3b9e1cfa6eb5cef2d3c8e5b8895f68fade45cf2945148e521e56a3b425085f",
+      "authority": "evidence"
+    },
+    {
+      "path": "source_material/papers/TDAHE_Phase_Calculus_with_Experimental_Consequences.pdf",
+      "category": "paper",
+      "bytes": 581061,
+      "sha256": "05b3f22290754c8d0f2792021ecece3fe891af6e7c4edc9084baf9f9f3da3fd6",
+      "authority": "evidence"
+    },
+    {
+      "path": "source_material/papers/Unified_Quintic.pdf",
+      "category": "paper",
+      "bytes": 691276,
+      "sha256": "bbd6ca63519764e690d1e7595b1c0ee76c4a976aff3829b07336344bfd47522c",
+      "authority": "evidence"
+    },
+    {
+      "path": "source_material/papers/orthad-diagram-v5(2).png",
+      "category": "paper",
+      "bytes": 1998671,
+      "sha256": "2880cd7c9d228a2739637990e8c7ff2322bb840f3da14f51f472d2689d6ed2e6",
+      "authority": "evidence"
+    },
+    {
+      "path": "source_material/papers/phase_calculus_demonstration_paper_v2.pdf",
+      "category": "paper",
+      "bytes": 697692,
+      "sha256": "f7b0381d5e7ff24c92e77bc35713cf424cedab78d50ce37d02fb674164eb2089",
+      "authority": "evidence"
+    },
+    {
+      "path": "source_material/validated_packages/Pasted text(19).txt",
+      "category": "validated_package",
+      "bytes": 63343,
+      "sha256": "0845f81491df374e2787d9b564b3eec7d36958b66a09325cbb446fd65efe55a1",
+      "authority": "evidence"
+    },
+    {
+      "path": "source_material/validated_packages/orthad_qbl_cp0_cp20_retrospective_package.zip",
+      "category": "validated_package",
+      "bytes": 4368041,
+      "sha256": "93529af83b9e6624e865f265e343868a32503763052491db68b6c63a24a01c31",
+      "authority": "evidence"
+    },
+    {
+      "path": "source_material/validated_packages/orthad_qbl_cp0_cp20_retrospective_package.zip.sha256",
+      "category": "validated_package",
+      "bytes": 112,
+      "sha256": "176a33117999e7a0d6a24e52f7c25f8edf9b0bfe7c4ffe86aa90a30e3b24aa58",
+      "authority": "evidence"
+    },
+    {
+      "path": "source_material/validated_packages/qbl-engine-cp20.zip",
+      "category": "validated_package",
+      "bytes": 2895510,
+      "sha256": "eff652e892534a628c31b22bfc3bd060d3994bc224e1dcd18b724d00b90df9d2",
+      "authority": "evidence"
+    },
+    {
+      "path": "source_material/validated_packages/qbl-engine-cp20.zip.sha256",
+      "category": "validated_package",
+      "bytes": 86,
+      "sha256": "4c3033c340b978c086fad74fe4a4ef81fe7a9a0f747664a7ac18a2d110cbfa2b",
+      "authority": "evidence"
+    }
+  ],
+  "completion_status": "ready_for_integration",
+  "completion_status_file": "source_material/controls/COMPLETION_STATUS_OVERRIDE_20260718.md"
+}

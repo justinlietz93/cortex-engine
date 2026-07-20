@@ -1,0 +1,7 @@
+{
+  "iterations": 100000,
+  "seconds": 3.435103099,
+  "nanoseconds_per_complete_traversal": 34351.030990,
+  "complete_traversals_per_second": 29111.208,
+  "sink": 1037791511680307657
+}

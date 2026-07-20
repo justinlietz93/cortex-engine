@@ -1,0 +1,15 @@
+cc -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp0_cp1.c \
+	build/qbl_b_u64.o build/qbl_reference.o -o build/test_cp0_cp1_sanitized
+cc -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp2.c \
+	build/qbl_inspect_u64.o build/qbl_reference.o -o build/test_cp2_sanitized
+ASAN_OPTIONS=detect_leaks=1 build/test_cp0_cp1_sanitized
+exhaustive ordered-pair cases: 524800
+u64 corridor successful steps before overflow: 91
+PASS CP0 ABI + CP1 balanced-refinement kernel
+ASAN_OPTIONS=detect_leaks=1 build/test_cp2_sanitized
+inspection boundary trace: BQQBBBQBQBBQBBLB
+exhaustive CP2 inspection cases: 786240
+deterministic generated CP2 cases: 250000
+PASS CP2 primitive admission inspection

@@ -1,0 +1,10 @@
+{
+  "iterations": 20000000,
+  "assembly_seconds": 0.241047352,
+  "assembly_ns_per_inspection": 12.052368,
+  "assembly_inspections_per_second": 82971249.566,
+  "reference_seconds": 0.444152999,
+  "reference_ns_per_inspection": 22.207650,
+  "assembly_checksum": 5254850253418383808,
+  "reference_checksum": 5254850253418383808
+}

@@ -1,0 +1,196 @@
+{
+  "files": [
+    {
+      "bytes": 2269,
+      "path": "ACCEPTED_RESULTS.md",
+      "sha256": "cdef1403826889da67f9cad0837750ecd7d227bce7fe5c4e0b947fa5ed60bbcb"
+    },
+    {
+      "bytes": 1241,
+      "path": "AGENT_TASK.txt",
+      "sha256": "5d33016d2f481a4ef61e1e1f9e06a96a9ccac80cecdda8aeaf5aa07034a46439"
+    },
+    {
+      "bytes": 4714,
+      "path": "IMPLEMENTATION_CONTRACT.md",
+      "sha256": "62bbda09ba7e0a1a52541455905795debc0b3927e231c1ed2409187fd9f33a2e"
+    },
+    {
+      "bytes": 2328,
+      "path": "README_FIRST.md",
+      "sha256": "d059e8fcfa0170988213f247f13452098a579e1143bd94e61e02a15035a0c177"
+    },
+    {
+      "bytes": 1111,
+      "path": "SCOPE_BOUNDARY.md",
+      "sha256": "53be75eab6218d683df2e6e252e6627746a8ca9c05a8eeb23f57a34cc2b2a6c5"
+    },
+    {
+      "bytes": 1553,
+      "path": "SOURCE_INDEX.md",
+      "sha256": "bfb8dc8a3f2d4d464f3b2ae91b6d04d68140a60c2a7c02b81b0573187478af5d"
+    },
+    {
+      "bytes": 2209,
+      "path": "VALIDATION_ORACLES.md",
+      "sha256": "6feb58bfc53ae3eaa8354b69f35a380c46239c9a7a62d66bba48377fbb51636b"
+    },
+    {
+      "bytes": 3344,
+      "path": "authority/Interim-Orthad-Governance-Patch.txt",
+      "sha256": "3ca03de3d4836e52d687f760061a515c4aa8a553abcbe8803921e14bd9f15628"
+    },
+    {
+      "bytes": 13414,
+      "path": "authority/ORTHAD_RATIFIED_RULES_v1.2.md",
+      "sha256": "b0a6a4a389c9a90f335c6da90e2b7314773c78b7d85c5f48e7a603d4255bf1d1"
+    },
+    {
+      "bytes": 36048,
+      "path": "authority/QBL_PRIMITIVE_CUSTODY_AND_ORTHAD_LAW_v2.3_RULE_LOCKED.md",
+      "sha256": "bfd968234d3df406556019ab5602dabb0f59fd85b212c58250fef3e956a6359f"
+    },
+    {
+      "bytes": 1848,
+      "path": "derivations/FIRST_B_RELATIONAL_ORTHAD.md",
+      "sha256": "3d5986a6c5c551b9cf8cf477aec8e81bba38e2dd2df5268696eda3809579a223"
+    },
+    {
+      "bytes": 16581,
+      "path": "derivations/FIRST_L_HIERARCHICAL_RELATION_GRID_DERIVATION.md",
+      "sha256": "4abf47fc70b23e46076e6f9128da14a8e4670154a702fdf687fff5ccf23c43f6"
+    },
+    {
+      "bytes": 5238,
+      "path": "derivations/FIRST_Q_RELATIONAL_ORTHAD_DERIVATION.md",
+      "sha256": "6a02b979fa109c688b9f124d885f514c647e6300f8828d48227d60b803cbad90"
+    },
+    {
+      "bytes": 1511,
+      "path": "derivations/V22_EXACT_RECURRENCE.md",
+      "sha256": "bfb98450112d6635604c90b257596b0b9a46bf18bcc0a0859a76061c8d0af707"
+    },
+    {
+      "bytes": 4906,
+      "path": "reference_code/first_b_relational_orthad.py",
+      "sha256": "323862f6e18c7f1b99093157578776ec81b609a18b158085089bcd2deb279981"
+    },
+    {
+      "bytes": 23609,
+      "path": "reference_code/first_l_hierarchical_relation_grid.py",
+      "sha256": "0ef7c40ee86dfbaba2562014a20a935423d5a6a043fc392497ef0863a79db614"
+    },
+    {
+      "bytes": 10076,
+      "path": "reference_code/first_q_relational_orthad.py",
+      "sha256": "8c0021e98ae104752185b063f6e5acf342caeacd1253a1d2807ec91a9122d2ca"
+    },
+    {
+      "bytes": 3142,
+      "path": "reference_code/orthad_multilayer_exact.py",
+      "sha256": "a9cf46a25fd3a590ad3fdcfc951b8d2b7164473786e2d26347d593e02ddd52dd"
+    },
+    {
+      "bytes": 10946,
+      "path": "reference_code/orthad_multilayer_execution.py",
+      "sha256": "f0fa4deba5037dc7e877d7ffa1a8d73430be1b6ca74c31a971054ab5816b4ead"
+    },
+    {
+      "bytes": 686,
+      "path": "reference_outputs/DEEP_RUN_1B_gcc.json",
+      "sha256": "a765a7c1015eba2ba4df4e1eefc0e9be86af8df5488e8c620a1cbbaa9ba9b694"
+    },
+    {
+      "bytes": 1604,
+      "path": "reference_outputs/FIRST_B_RELATIONAL_RESULT.json",
+      "sha256": "347f278b70a4f1646bb3895ee02f6200c5a9f41d768898afed8c52c77a4f61ee"
+    },
+    {
+      "bytes": 11038,
+      "path": "reference_outputs/FIRST_L_GRID.json",
+      "sha256": "cf294f7e2d667c803e4897a5d4e36e5b66cf84c26b56ff0e0629394f6294597c"
+    },
+    {
+      "bytes": 65161,
+      "path": "reference_outputs/FIRST_L_RELATIONAL_RESULT.json",
+      "sha256": "3ac1ad72614d5a8fb1fd8e38295692593a0446dfdd283a1f46cad978298b9acc"
+    },
+    {
+      "bytes": 4236,
+      "path": "reference_outputs/FIRST_Q_RELATIONAL_RESULT.json",
+      "sha256": "7d0e26e13408ec58f566c6d40fc184860f0158cade8a74ef08d1728fae63c83e"
+    },
+    {
+      "bytes": 4114,
+      "path": "reference_outputs/FIRST_Q_STEP_TRACE.json",
+      "sha256": "7cdf1a9b9335b448c2566adb4b52d6d200ae236c9be8722948c9d0735bb35031"
+    },
+    {
+      "bytes": 14260,
+      "path": "reference_outputs/GENERIC_MULTILAYER_2L.json",
+      "sha256": "376037d5fcf0704e924cde7b0277133bddf5b6dc21beadd62efc29dc5114ddb1"
+    },
+    {
+      "bytes": 3260,
+      "path": "reference_outputs/GRAMMAR_10000_SUMMARY.json",
+      "sha256": "e0c009af590203cbb90ab57a95252a46bbaa04e48d25ca240e997a3a054a2381"
+    },
+    {
+      "bytes": 3669,
+      "path": "reference_outputs/L_CHECKPOINTS_gcc.csv",
+      "sha256": "928adb2b58014ddab0e4c788e4b815ae06fc5d4ae6db6d8e594be23760cecbbd"
+    },
+    {
+      "bytes": 2440,
+      "path": "reference_outputs/MULTILAYER_FIRST_TWO_L.json",
+      "sha256": "0d68286f56d5ad49800adf671bba712d0160dfc79850545f02d8b2e7c4322a97"
+    },
+    {
+      "bytes": 780,
+      "path": "reference_outputs/NEGATIVE_CONTROLS.json",
+      "sha256": "fc05c0890f67019aa5eb862148ce5392d533851bf8ab67b4501b226f099fbc33"
+    },
+    {
+      "bytes": 14725,
+      "path": "reference_outputs/POST_L_B.json",
+      "sha256": "e538cf326b7d0b1c17a1ae4ebb0aaeba3eaeaea0116abef782b0ddfb9b0dc1b4"
+    },
+    {
+      "bytes": 14804,
+      "path": "reference_outputs/POST_L_Q.json",
+      "sha256": "1a8d556b09721d0e1e351674edbd709c2d65a3cb4d1d713f7fab0ed09b1f932c"
+    },
+    {
+      "bytes": 316,
+      "path": "reference_outputs/SLOW_FAST_CROSSCHECK.json",
+      "sha256": "8b90f9db2f8bf731deb7c2b5f70157b60c33481f10b559103c89d51d5ff140d7"
+    },
+    {
+      "bytes": 11110,
+      "path": "source_packages/orthad_multilayer_execution_bundle.zip",
+      "sha256": "b284e5c0a30fb57b771b14cc85441a11b02ea8466dca752b7c351358eddcf49f"
+    },
+    {
+      "bytes": 222822,
+      "path": "source_packages/p5-b3-v19_first-b-relational-orthad.zip",
+      "sha256": "4037c8e961631ca4941401438f55d643f30976710d548d41db8e2b86a27b4b4a"
+    },
+    {
+      "bytes": 576943,
+      "path": "source_packages/p5-b3-v20_first-q-relational-orthad-corrected.zip",
+      "sha256": "73fc706f20a5c4a189f7c3ac0b72ef131a8a6f4d72a7c42544096928a6ad30bc"
+    },
+    {
+      "bytes": 3101130,
+      "path": "source_packages/p5-b3-v21_first-l-hierarchical-relation-grid.zip",
+      "sha256": "f8724e35e531e70f5ea1b178a21ca4850819135dbe5bbcd3952fd86a05bf51ae"
+    },
+    {
+      "bytes": 646582,
+      "path": "source_packages/p5-b3-v22_orthad-deep-execution.zip",
+      "sha256": "c3f5b81e93cc63766ce720f48b7e7e72cf3074cfbdcac5d07b25d17db740ef6a"
+    }
+  ],
+  "name": "orthad_implementation_handoff_20260717",
+  "status": "unversioned implementation handoff"
+}

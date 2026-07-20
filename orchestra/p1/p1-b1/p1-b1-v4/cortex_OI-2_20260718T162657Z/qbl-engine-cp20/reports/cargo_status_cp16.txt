@@ -1,0 +1,1 @@
+Rust toolchain is unavailable on the packaging host. Target validation is required through scripts/validate_cp16_target.sh.

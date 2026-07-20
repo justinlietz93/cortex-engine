@@ -1,0 +1,53 @@
+{
+  "schema_version": 3,
+  "event_id": "9b547d54aed04ad892b625d7013d0d92",
+  "event_type": "current_version_append",
+  "recorded_at": "2026-07-18T07:25:46-05:00",
+  "coordinate": {
+    "phase": 1,
+    "branch": 1,
+    "version": 1,
+    "phase_dir": "p1"
+  },
+  "coordinate_authority": null,
+  "archive_action": "continue",
+  "placement": ".",
+  "source_agent": "Operator",
+  "guardian_subject": null,
+  "auditor_revision": false,
+  "result": "Package produced",
+  "next_agent": "Guardian",
+  "next_guardian_subject": "Operator",
+  "next_auditor_revision": false,
+  "project_status": "in_progress",
+  "next_state": {
+    "active_agent": "Guardian",
+    "guardian_subject": "Operator",
+    "auditor_revision": false,
+    "status": "in_progress",
+    "last_coordinate": {
+      "phase": 1,
+      "branch": 1,
+      "version": 1,
+      "phase_dir": "p1"
+    },
+    "last_event_id": "9b547d54aed04ad892b625d7013d0d92",
+    "last_manifest": "p1/p1-b1/p1-b1-v1/p1-b1-v1-event-20260718T072546-9b547d54-archive.json"
+  },
+  "handoff": "Send the Operator package and response to Guardian",
+  "operator_note": null,
+  "files": [
+    {
+      "path": "cortex_20260718T064033.zip",
+      "type": "file",
+      "size": 263046494,
+      "sha256": "8edf60b95e8b587842f9454afc8040cb2be85e02424550f720d1cbe39c9b5a02"
+    },
+    {
+      "path": "p1-b1-v1-operator-response-2.md",
+      "type": "file",
+      "size": 821,
+      "sha256": "85a9d801f4e491ec705a4cc141cdd81d013dad086042ea0dcb2841abf6f4be1e"
+    }
+  ]
+}

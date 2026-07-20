@@ -1,0 +1,95 @@
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_benchmark.c build/qbl_b_u64.o build/qbl_reference.o -o build/qbl-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_inspect_benchmark.c build/qbl_inspect_u64.o build/qbl_reference.o -o build/qbl-inspect-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_step_benchmark.c build/qbl_step_u64.o build/qbl_reference.o -o build/qbl-step-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_record_benchmark.c build/qbl_step_u64.o build/qbl_reference.o -o build/qbl-record-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_orthad_benchmark.c build/qbl_step_u64.o build/qbl_reference.o -o build/qbl-orthad-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_snapshot_benchmark.c build/qbl_step_u64.o build/qbl_snapshot.o -o build/qbl-snapshot-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_world_benchmark.c build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o -o build/phase-world-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_causal_benchmark.c build/phase_causal_pair_v0.o build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o -o build/phase-causal-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_region_benchmark.c build/phase_causal_region_v0.o build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o -o build/phase-region-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_wide_benchmark.c build/phase_wide_v0.o build/qbl_step_wide_v0.o build/world_core_v0.o -o build/phase-wide-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_cell_snapshot_benchmark.c build/phase_cell_snapshot_v1.o build/phase_wide_v0.o build/qbl_step_wide_v0.o build/world_core_v0.o -o build/phase-cell-snapshot-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_effect_benchmark.c build/phase_effect_pipeline_v0.o -o build/phase-effect-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_completion_benchmark.c build/phase_completion_stream_v0.o -o build/phase-completion-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_slice_benchmark.c build/phase_streamed_slice_v0.o build/phase_completion_stream_v0.o build/phase_effect_pipeline_v0.o build/phase_wide_v0.o build/qbl_step_wide_v0.o build/world_core_v0.o -o build/phase-slice-benchmark
+build/qbl-benchmark
+{
+  "iterations": 20000000,
+  "assembly_seconds": 0.027831471,
+  "assembly_ns_per_call": 1.391574,
+  "assembly_calls_per_second": 718610956.640,
+  "reference_seconds": 0.042907797,
+  "reference_ns_per_call": 2.145390,
+  "kernel_checksum": 12960659502553441152,
+  "reference_checksum": 12960659502553441152
+}
+build/qbl-inspect-benchmark
+{
+  "iterations": 20000000,
+  "assembly_seconds": 0.235386462,
+  "assembly_ns_per_inspection": 11.769323,
+  "assembly_inspections_per_second": 84966653.690,
+  "reference_seconds": 0.318651019,
+  "reference_ns_per_inspection": 15.932551,
+  "assembly_checksum": 5254850253418383808,
+  "reference_checksum": 5254850253418383808
+}
+build/qbl-step-benchmark
+{
+  "iterations_per_primitive": 20000000,
+  "b_nanoseconds_per_step": 26.710290,
+  "q_nanoseconds_per_step": 28.113668,
+  "l_nanoseconds_per_step": 26.737663,
+  "b_steps_per_second": 37438754.316,
+  "q_steps_per_second": 35569887.596,
+  "l_steps_per_second": 37400426.647,
+  "sink": 20000000
+}
+build/qbl-record-benchmark
+{
+  "iterations_per_primitive": 10000000,
+  "b_nanoseconds_per_recorded_step": 35.983709,
+  "q_nanoseconds_per_recorded_step": 35.870828,
+  "l_nanoseconds_per_recorded_step": 36.402153,
+  "b_recorded_steps_per_second": 27790353.762,
+  "q_recorded_steps_per_second": 27877806.756,
+  "l_recorded_steps_per_second": 27470902.916,
+  "sink": 0
+}
+build/qbl-orthad-benchmark
+{
+  "iterations_per_primitive": 10000000,
+  "b_nanoseconds_per_orthad_step": 64.524555,
+  "q_nanoseconds_per_orthad_step": 63.073322,
+  "l_nanoseconds_per_orthad_step": 71.762375,
+  "b_steps_per_second": 15497975.854,
+  "q_steps_per_second": 15854563.577,
+  "l_steps_per_second": 13934878.730,
+  "sink": 0
+}
+build/qbl-snapshot-benchmark
+{
+  "iterations": 200000,
+  "snapshot_bytes": 216,
+  "encode_ns": 1513.717,
+  "decode_ns": 1567.066,
+  "sink": 0
+}
+build/phase-world-benchmark
+{
+  "iterations": 6400000,
+  "seconds": 8.163451860,
+  "nanoseconds_per_local_commit": 1275.539353,
+  "local_commits_per_second": 783982.084,
+  "sink": 13534934130637520768
+}
+build/phase-causal-benchmark
+{
+  "iterations": 640000,
+  "seconds": 3.222896319,
+  "nanoseconds_per_pair_commit": 5035.775498,
+  "pair_commits_per_second": 198579.146,
+  "sink": 0
+}
+build/phase-region-benchmark
+make: *** [Makefile:286: benchmark] Terminated

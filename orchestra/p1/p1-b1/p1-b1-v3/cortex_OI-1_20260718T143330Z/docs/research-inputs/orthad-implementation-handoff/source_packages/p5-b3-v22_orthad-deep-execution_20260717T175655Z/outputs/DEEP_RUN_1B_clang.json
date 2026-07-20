@@ -1,0 +1,23 @@
+{
+  "A": 26,
+  "B": 590234483,
+  "L": 26,
+  "Q": 409765491,
+  "active_points": 10244757,
+  "chart_point_entries": 590234537,
+  "completed_layer_mutation_residual": "0",
+  "completed_points": 579989780,
+  "directed_cross_placements": "236142486697290608",
+  "first64": "BQQBBBQBQBBQBBLBQBQBBQBQBBQBQBQBBQBQBBQBQBBBLQBQBBQBQBBQBQBBQBQB",
+  "j": 409765518,
+  "k": 7112339,
+  "primitive64": "B",
+  "threshold_ambiguities": 0,
+  "ticks": 1000000000,
+  "total_points": 590234537,
+  "total_relation_entries": "292259647387330220",
+  "transfer_entries_each_direction": 590234537,
+  "within_edges": "56117160690039612",
+  "word_hash_a": "8edf5369b510d266",
+  "word_hash_b": "d3859d4775f7288a"
+}

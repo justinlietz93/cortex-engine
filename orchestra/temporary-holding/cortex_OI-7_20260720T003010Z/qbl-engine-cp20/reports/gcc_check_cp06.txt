@@ -1,0 +1,57 @@
+mkdir -p build
+cc -c -fPIC asm/x86_64/qbl_b_u64.S -o build/qbl_b_u64.o
+cc -c -fPIC asm/x86_64/qbl_inspect_u64.S -o build/qbl_inspect_u64.o
+cc -c -fPIC asm/x86_64/qbl_step_u64.S -o build/qbl_step_u64.o
+./scripts/audit_kernel_object.sh build/qbl_b_u64.o
+PASS: no undefined symbols, external calls, or syscalls
+symbols: qbl_b_u64 qbl_kernel_abi_version qbl_kernel_pair_align qbl_kernel_pair_size qbl_kernel_pair_u_offset qbl_kernel_pair_v_offset 
+./scripts/audit_kernel_object.sh build/qbl_inspect_u64.o
+PASS: no undefined symbols, external calls, or syscalls
+symbols: qbl_inspect_u64 qbl_kernel_inspect_state_align qbl_kernel_inspect_state_domain_offset qbl_kernel_inspect_state_local_position_offset qbl_kernel_inspect_state_quarter_turns_offset qbl_kernel_inspect_state_size qbl_kernel_inspect_state_u_offset qbl_kernel_inspect_state_v_offset qbl_kernel_inspection_align qbl_kernel_inspection_can_b_offset qbl_kernel_inspection_can_q_offset qbl_kernel_inspection_candidate_product_hi_offset qbl_kernel_inspection_candidate_product_lo_offset qbl_kernel_inspection_capacity_exponent_offset qbl_kernel_inspection_current_product_hi_offset qbl_kernel_inspection_current_product_lo_offset qbl_kernel_inspection_global_position_offset qbl_kernel_inspection_next_u_offset qbl_kernel_inspection_next_v_offset qbl_kernel_inspection_phase_positions_offset qbl_kernel_inspection_primitive_offset qbl_kernel_inspection_reason_offset qbl_kernel_inspection_size qbl_kernel_inspection_terminal_position_offset 
+./scripts/audit_kernel_object.sh build/qbl_step_u64.o
+PASS: no undefined symbols, external calls, or syscalls
+internal assembly calls: 7
+symbols: qbl_kernel_orthad_axis_align qbl_kernel_orthad_axis_current_product_hi_offset qbl_kernel_orthad_axis_current_product_lo_offset qbl_kernel_orthad_axis_flags_offset qbl_kernel_orthad_axis_origin_product_hi_offset qbl_kernel_orthad_axis_origin_product_lo_offset qbl_kernel_orthad_axis_phase_quadrant_offset qbl_kernel_orthad_axis_size qbl_kernel_orthad_local_state_align qbl_kernel_orthad_local_state_axes_offset qbl_kernel_orthad_local_state_axis_capacity_offset qbl_kernel_orthad_local_state_axis_count_offset qbl_kernel_orthad_local_state_domain_offset qbl_kernel_orthad_local_state_local_position_offset qbl_kernel_orthad_local_state_quarter_turns_offset qbl_kernel_orthad_local_state_size qbl_kernel_orthad_local_state_u_offset qbl_kernel_orthad_local_state_v_offset qbl_kernel_retained_state_align qbl_kernel_retained_state_domain_offset qbl_kernel_retained_state_local_position_offset qbl_kernel_retained_state_quarter_turns_offset qbl_kernel_retained_state_size qbl_kernel_retained_state_u_offset qbl_kernel_retained_state_v_offset qbl_kernel_retained_state_word_bytes_offset qbl_kernel_retained_state_word_capacity_offset qbl_kernel_retained_state_word_length_offset qbl_kernel_transition_after_capacity_exponent_offset qbl_kernel_transition_after_global_position_offset qbl_kernel_transition_after_phase_positions_offset qbl_kernel_transition_after_product_hi_offset qbl_kernel_transition_after_product_lo_offset qbl_kernel_transition_align qbl_kernel_transition_before_capacity_exponent_offset qbl_kernel_transition_before_global_position_offset qbl_kernel_transition_before_phase_positions_offset qbl_kernel_transition_before_product_hi_offset qbl_kernel_transition_before_product_lo_offset qbl_kernel_transition_primitive_offset qbl_kernel_transition_reason_offset qbl_kernel_transition_size qbl_kernel_transition_state_changed_offset qbl_ranges_overlap_internal qbl_step_orthad_local_u64 qbl_step_record_u64 qbl_step_u64 
+./scripts/audit_snapshot_schema.sh
+PASS: snapshot schema contains custody + retained Orthad only
+forbidden persistent history fields: absent
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/reference/qbl_reference.c -o build/qbl_reference.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp0_cp1.c build/qbl_b_u64.o build/qbl_reference.o -o build/test_cp0_cp1
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp2.c build/qbl_inspect_u64.o build/qbl_reference.o -o build/test_cp2
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp3.c build/qbl_inspect_u64.o build/qbl_step_u64.o build/qbl_reference.o -o build/test_cp3
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp4.c build/qbl_step_u64.o build/qbl_reference.o -o build/test_cp4
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp5.c build/qbl_step_u64.o build/qbl_reference.o -o build/test_cp5
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -fPIC -c native/persistence/qbl_snapshot.c -o build/qbl_snapshot.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp6.c build/qbl_step_u64.o build/qbl_snapshot.o -o build/test_cp6
+build/test_cp0_cp1
+exhaustive ordered-pair cases: 524800
+u64 corridor successful steps before overflow: 91
+PASS CP0 ABI + CP1 balanced-refinement kernel
+build/test_cp2
+inspection boundary trace: BQQBBBQBQBBQBBLB
+exhaustive CP2 inspection cases: 786240
+deterministic generated CP2 cases: 250000
+PASS CP2 primitive admission inspection
+build/test_cp3
+CP3 exhaustive differential states: 386880
+CP3 generated differential states: 250000
+CP3 canonical trace: BQQBBBQBQBBQBBL then B -> (89,144)
+CP3 no-cadence control: transition 64 is B; L occurs at 15 and 45
+PASS CP3 atomic primitive custody transition
+build/test_cp4
+CP4 canonical packed word: 69 65 96 35 (15 primitives)
+CP4 generated differential states: 300000
+CP4 64-prefix replay: PASS; transition 64 remains B
+PASS: CP4 exact packed primitive-word custody
+build/test_cp5
+CP5 differential local-Orthad states: 55800
+CP5 canonical local Orthad: first axis latches i/4895
+CP5 trace independence: PASS
+CP5 wordless snapshot continuation: PASS
+PASS CP5 transient primitive -> retained local Orthad mutation
+build/test_cp6
+CP6 deterministic native snapshot prefixes: 81
+CP6 canonical sizes: transition15=176 transition45=216 bytes
+CP6 destroy/load continuation: transition45 + 19 == transition64
+CP6 corruption/truncation/failure atomicity: PASS
+PASS CP6 canonical wordless snapshot and restoration

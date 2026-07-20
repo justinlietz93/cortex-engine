@@ -1,0 +1,33 @@
+CP5 PACKAGE QA
+--- golden hashes ---
+/mnt/data/qbl-engine-cp05/tests/golden/cp5_first_l_axes.json: OK
+/mnt/data/qbl-engine-cp05/tests/golden/cp5_64_axes.json: OK
+--- orthad ABI ---
+abi_version=0x00010003
+pair_size=16 pair_align=8
+inspect_state_size=40 inspect_state_align=8
+inspection_size=96 inspection_align=8
+transition_size=96 transition_align=8
+retained_state_size=64 retained_state_align=8
+orthad_axis_size=40 orthad_axis_align=8
+orthad_state_size=64 orthad_state_align=8
+--- first L ---
+observed_prefix=BQQBBBQBQBBQBBL
+final A=1 k=0 quarter_turns=5 q=(55,89) axis_count=2
+axis=0 kind=latched phase=1 origin_hi=0x0000000000000000 origin_lo=0x0000000000000001 current_hi=0x0000000000000000 current_lo=0x000000000000131f
+axis=1 kind=active phase=0 origin_hi=0x0000000000000000 origin_lo=0x000000000000131f current_hi=0x0000000000000000 current_lo=0x000000000000131f
+--- object undefined symbols ---
+--- no production word fields in CP5 state ---
+typedef struct qbl_orthad_local_state_u64 {
+    uint64_t u;
+    uint64_t v;
+    uint64_t domain;
+    uint64_t local_position;
+    uint64_t quarter_turns;
+    qbl_orthad_axis_u128 *axes;
+    uint64_t axis_capacity;
+    uint64_t axis_count;
+} qbl_orthad_local_state_u64;
+
+enum qbl_status {
+    QBL_STATUS_OK = 0,

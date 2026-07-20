@@ -1,0 +1,384 @@
+[
+  {
+    "active_evidence_class": "RULE",
+    "claim": "The run uses only the accepted B/Q/L selector and generic completed-stack-plus-active-layer recurrence.",
+    "claim_id": "V22D001",
+    "result": {
+      "rule_sha256": "b0a6a4a389c9a90f335c6da90e2b7314773c78b7d85c5f48e7a603d4255bf1d1"
+    }
+  },
+  {
+    "active_evidence_class": "CURRENT-CANON RESULT",
+    "claim": "The exact runner executed 1,000,000,000 self-selected primitive ticks with no threshold interval ambiguity.",
+    "claim_id": "V22D002",
+    "result": {
+      "A": 26,
+      "B": 590234483,
+      "L": 26,
+      "Q": 409765491,
+      "active_points": 10244757,
+      "chart_point_entries": 590234537,
+      "completed_layer_mutation_residual": "0",
+      "completed_points": 579989780,
+      "directed_cross_placements": "236142486697290608",
+      "first64": "BQQBBBQBQBBQBBLBQBQBBQBQBBQBQBQBBQBQBBQBQBBBLQBQBBQBQBBQBQBBQBQB",
+      "j": 409765518,
+      "k": 7112339,
+      "primitive64": "B",
+      "threshold_ambiguities": 0,
+      "ticks": 1000000000,
+      "total_points": 590234537,
+      "total_relation_entries": "292259647387330220",
+      "transfer_entries_each_direction": 590234537,
+      "within_edges": "56117160690039612",
+      "word_hash_a": "8edf5369b510d266",
+      "word_hash_b": "d3859d4775f7288a"
+    }
+  },
+  {
+    "active_evidence_class": "CURRENT-CANON RESULT",
+    "claim": "The accepted source and compact runner agree for 10,000 primitive ticks and reproduce L at ticks 15 and 45.",
+    "claim_id": "V22D003",
+    "result": {
+      "compact_word_sha256": "4c2b050028237179f126f2e03504e7a3384daa7d9343bd81a80732a504cd132e",
+      "first_mismatch": null,
+      "primitive_mismatches": 0,
+      "source_word_sha256": "4c2b050028237179f126f2e03504e7a3384daa7d9343bd81a80732a504cd132e",
+      "state_mismatches": 0,
+      "ticks_compared": 10000,
+      "verdict": "PASS"
+    }
+  },
+  {
+    "active_evidence_class": "CURRENT-CANON RESULT",
+    "claim": "The billion-tick retained state contains the reported point, relation, chart, and transfer cardinalities.",
+    "claim_id": "V22D004",
+    "result": {
+      "chart_point_entries": 590234537,
+      "directed_cross_placements": "236142486697290608",
+      "total_points": 590234537,
+      "total_relation_entries": "292259647387330220",
+      "transfer_entries_each_direction": 590234537,
+      "within_edges": "56117160690039612"
+    }
+  },
+  {
+    "active_evidence_class": "CURRENT-CANON RESULT",
+    "claim": "The first 10,000 internally generated boundary carries lie exactly in {7,8,9} with the reported word hash and frequencies.",
+    "claim_id": "V22D005",
+    "result": {
+      "T_10000_digits": 3012,
+      "carry_alphabet": [
+        7,
+        8,
+        9
+      ],
+      "carry_frequency": {
+        "7": 2637,
+        "8": 5042,
+        "9": 2321
+      },
+      "carry_letters": 10000,
+      "carry_word_sha256": "fc5513fc2a00f50e6862b16ed8f628d4c2a2723f85116181ee5161cc1070b46a",
+      "completed_domains": 10001,
+      "complexity": [
+        {
+          "affine_language_count": 3,
+          "canonical_observed": 3,
+          "coverage": 1.0,
+          "finite_prefix_complete": true,
+          "n": 1
+        },
+        {
+          "affine_language_count": 7,
+          "canonical_observed": 7,
+          "coverage": 1.0,
+          "finite_prefix_complete": true,
+          "n": 2
+        },
+        {
+          "affine_language_count": 15,
+          "canonical_observed": 15,
+          "coverage": 1.0,
+          "finite_prefix_complete": true,
+          "n": 3
+        },
+        {
+          "affine_language_count": 31,
+          "canonical_observed": 31,
+          "coverage": 1.0,
+          "finite_prefix_complete": true,
+          "n": 4
+        },
+        {
+          "affine_language_count": 63,
+          "canonical_observed": 63,
+          "coverage": 1.0,
+          "finite_prefix_complete": true,
+          "n": 5
+        },
+        {
+          "affine_language_count": 127,
+          "canonical_observed": 127,
+          "coverage": 1.0,
+          "finite_prefix_complete": true,
+          "n": 6
+        },
+        {
+          "affine_language_count": 255,
+          "canonical_observed": 255,
+          "coverage": 1.0,
+          "finite_prefix_complete": true,
+          "n": 7
+        },
+        {
+          "affine_language_count": 511,
+          "canonical_observed": 507,
+          "coverage": 0.9921722113502935,
+          "finite_prefix_complete": false,
+          "n": 8
+        },
+        {
+          "affine_language_count": 1023,
+          "canonical_observed": 1003,
+          "coverage": 0.9804496578690127,
+          "finite_prefix_complete": false,
+          "n": 9
+        },
+        {
+          "affine_language_count": 2047,
+          "canonical_observed": 1952,
+          "coverage": 0.953590620420127,
+          "finite_prefix_complete": false,
+          "n": 10
+        },
+        {
+          "affine_language_count": 4095,
+          "canonical_observed": 3529,
+          "coverage": 0.8617826617826618,
+          "finite_prefix_complete": false,
+          "n": 11
+        },
+        {
+          "affine_language_count": 8191,
+          "canonical_observed": 5462,
+          "coverage": 0.6668294469539738,
+          "finite_prefix_complete": false,
+          "n": 12
+        },
+        {
+          "affine_language_count": 16383,
+          "canonical_observed": 7179,
+          "coverage": 0.4381981322102179,
+          "finite_prefix_complete": false,
+          "n": 13
+        },
+        {
+          "affine_language_count": 32767,
+          "canonical_observed": 8412,
+          "coverage": 0.25672170171208836,
+          "finite_prefix_complete": false,
+          "n": 14
+        },
+        {
+          "affine_language_count": 65535,
+          "canonical_observed": 9142,
+          "coverage": 0.1394979781795987,
+          "finite_prefix_complete": false,
+          "n": 15
+        },
+        {
+          "affine_language_count": 131071,
+          "canonical_observed": 9548,
+          "coverage": 0.0728460147553616,
+          "finite_prefix_complete": false,
+          "n": 16
+        }
+      ],
+      "finite_prefix_realizes_full_affine_counts_through_n": 7,
+      "interval_ambiguities": 0,
+      "interval_precision_decimal_digits": 3500,
+      "minimum_boundary_margin": "0.00019457731565301189272276750182523211879459612513914504448381041669763112452465241",
+      "minimum_boundary_margin_A": 1417
+    }
+  },
+  {
+    "active_evidence_class": "CURRENT-CANON RESULT",
+    "claim": "This finite canonical carry prefix realizes every affine-language word through length 7; no infinite-language equality is claimed.",
+    "claim_id": "V22D006",
+    "result": [
+      {
+        "affine_language_count": 3,
+        "canonical_observed": 3,
+        "coverage": 1.0,
+        "finite_prefix_complete": true,
+        "n": 1
+      },
+      {
+        "affine_language_count": 7,
+        "canonical_observed": 7,
+        "coverage": 1.0,
+        "finite_prefix_complete": true,
+        "n": 2
+      },
+      {
+        "affine_language_count": 15,
+        "canonical_observed": 15,
+        "coverage": 1.0,
+        "finite_prefix_complete": true,
+        "n": 3
+      },
+      {
+        "affine_language_count": 31,
+        "canonical_observed": 31,
+        "coverage": 1.0,
+        "finite_prefix_complete": true,
+        "n": 4
+      },
+      {
+        "affine_language_count": 63,
+        "canonical_observed": 63,
+        "coverage": 1.0,
+        "finite_prefix_complete": true,
+        "n": 5
+      },
+      {
+        "affine_language_count": 127,
+        "canonical_observed": 127,
+        "coverage": 1.0,
+        "finite_prefix_complete": true,
+        "n": 6
+      },
+      {
+        "affine_language_count": 255,
+        "canonical_observed": 255,
+        "coverage": 1.0,
+        "finite_prefix_complete": true,
+        "n": 7
+      },
+      {
+        "affine_language_count": 511,
+        "canonical_observed": 507,
+        "coverage": 0.9921722113502935,
+        "finite_prefix_complete": false,
+        "n": 8
+      },
+      {
+        "affine_language_count": 1023,
+        "canonical_observed": 1003,
+        "coverage": 0.9804496578690127,
+        "finite_prefix_complete": false,
+        "n": 9
+      },
+      {
+        "affine_language_count": 2047,
+        "canonical_observed": 1952,
+        "coverage": 0.953590620420127,
+        "finite_prefix_complete": false,
+        "n": 10
+      },
+      {
+        "affine_language_count": 4095,
+        "canonical_observed": 3529,
+        "coverage": 0.8617826617826618,
+        "finite_prefix_complete": false,
+        "n": 11
+      },
+      {
+        "affine_language_count": 8191,
+        "canonical_observed": 5462,
+        "coverage": 0.6668294469539738,
+        "finite_prefix_complete": false,
+        "n": 12
+      }
+    ]
+  },
+  {
+    "active_evidence_class": "CURRENT-CANON RESULT",
+    "claim": "Completed layer descriptors remain unchanged under every later active B/Q update; computed mutation residual is zero.",
+    "claim_id": "V22D007",
+    "result": {
+      "completed_layer_mutation_residual": 0,
+      "ticks_checked_by_transition_invariant": 1000000000
+    }
+  },
+  {
+    "active_evidence_class": "CONDITIONAL DOWNSTREAM",
+    "claim": "External primality testing through A=1000 finds one simultaneous generated Q_A/B_A prime event, at A=17.",
+    "claim_id": "V22D008",
+    "result": {
+      "B_prime_events": 10,
+      "Q_prime_events": 25,
+      "range": "A=0..1000",
+      "simultaneous_events": [
+        {
+          "A": 17,
+          "B_A": "1132793",
+          "B_prime": true,
+          "Q_A": "786431",
+          "Q_prime": true,
+          "simultaneous": true
+        }
+      ]
+    }
+  },
+  {
+    "active_evidence_class": "CURRENT-CANON RESULT",
+    "claim": "All registered executable obligations and negative controls compute PASS.",
+    "claim_id": "V22D009",
+    "result": {
+      "negative_controls": {
+        "change_one_carry_letter": {
+          "computed_verdict": "PASS",
+          "mutated_sha256": "8c8f22886a07b79014af7aa262fd5a16ffe761988ef9b80a3c58f6cb19eea81c",
+          "original_sha256": "fc5513fc2a00f50e6862b16ed8f628d4c2a2723f85116181ee5161cc1070b46a",
+          "residual": 1,
+          "threshold": 1
+        },
+        "delete_one_mixed_placement": {
+          "computed_verdict": "PASS",
+          "damaged_count": 21,
+          "lawful_count": 22,
+          "residual": 1,
+          "threshold": 1
+        },
+        "mutate_completed_layer_on_active_Q": {
+          "computed_verdict": "PASS",
+          "lawful_edge_count": 55,
+          "residual": 110,
+          "threshold": 1,
+          "wrong_edge_count": 55
+        },
+        "remove_j2_special_capacity": {
+          "computed_verdict": "PASS",
+          "lawful_target": 1,
+          "residual": 2,
+          "threshold": 1,
+          "wrong_target": 3
+        }
+      },
+      "verification_checks": {
+        "both_transfers_cover_every_point": true,
+        "carry_alphabet_exact": true,
+        "carry_interval_unambiguous": true,
+        "carry_prefix_full_through_7": true,
+        "charts_cover_every_point": true,
+        "first_two_L_ticks_exact": true,
+        "first_two_layer_points_exact": true,
+        "first_word_exact": true,
+        "gcc_clang_byte_agreement": true,
+        "old_layer_mutation_residual_zero": true,
+        "one_billion_ticks_exact": true,
+        "primitive_64_is_B": true,
+        "primitive_partition_exact": true,
+        "relation_decomposition_exact": true,
+        "rule_hash_exact": true,
+        "simultaneous_prime_event_exact": true,
+        "slow_fast_crosscheck": true,
+        "threshold_interval_unambiguous": true,
+        "two_L_exact_model": true,
+        "v21_source_hash_exact": true
+      }
+    }
+  }
+]

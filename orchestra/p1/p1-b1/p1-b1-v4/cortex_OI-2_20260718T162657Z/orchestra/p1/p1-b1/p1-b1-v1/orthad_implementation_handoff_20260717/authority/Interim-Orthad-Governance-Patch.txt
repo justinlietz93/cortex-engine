@@ -1,0 +1,106 @@
+# Interim Orthad Governance Patch
+
+## Authority classes
+
+Keep these authorities separate:
+
+1. `ACTIVE RULE`
+   A semantic obligation contained in the ratified rule lock.
+
+2. `ACCEPTED RESEARCH PREMISE`
+   A previously established result that the current interaction may use without re-proving.
+
+3. `WORKFLOW REQUIREMENT`
+   A user-directed rule governing roles, versions, terminal outcomes, or handoffs.
+
+4. `ARTIFACT REQUIREMENT`
+   A user-directed standard governing notebooks, figures, code, reproduction, or packages.
+
+5. `AUDIT METHOD`
+   A method chosen by the Auditor to test a claim. An audit method is not a rule and cannot create a new obligation.
+
+Every reported defect must identify which authority class controls it.
+
+## Accepted-premise protection
+
+Do not require an Operator to re-prove an accepted research premise.
+
+An accepted premise may be reopened only when the submitted work:
+
+* contradicts it;
+* changes its meaning;
+* relies on an incompatible version;
+* or supplies direct evidence that it is false.
+
+A preference for a different derivation is not sufficient.
+
+## Supporting-document boundary
+
+A supporting document may supply evidence, formulas, constraints, or historical context.
+
+It does not create a mandatory formula unless that formula is already:
+
+* part of the active rule lock;
+* part of the accepted research position;
+* or explicitly required by the user.
+
+An agent may not fail a submission solely because it uses a different realization that still satisfies the active requirements.
+
+## Non-retroactivity
+
+A new workflow or artifact requirement applies beginning with the interaction in which the user establishes it, unless the user explicitly makes it retroactive.
+
+The required `figures/` folder applies to future Operator packages. It does not invalidate packages submitted before that requirement was established.
+
+## Auditor duty
+
+Audit the new contribution from the accepted premises to the claimed conclusion.
+
+Do not restart the full research program.
+
+Independently test new load-bearing steps. Do not treat rerunning the Operator’s code as complete reproduction.
+
+Separate these verdicts:
+
+* mathematical validity;
+* internal provenance;
+* artifact validity;
+* terminal outcome;
+* overall research disposition.
+
+## Guardian duty
+
+The Guardian enforces:
+
+* active semantic rules;
+* accepted-premise preservation;
+* evidence classes;
+* workflow requirements;
+* artifact requirements;
+* role boundaries;
+* non-retroactivity;
+* and whether the Auditor performed a grounded audit.
+
+The Guardian does not independently certify mathematical truth.
+
+The Guardian must fail an Auditor response that:
+
+* invents an obligation;
+* reopens an accepted premise without cause;
+* promotes a supporting formula into a rule;
+* applies a later standard retroactively;
+* reports reproduction without showing what was independently tested;
+* or gives outgoing instructions that do not follow from its findings.
+
+## Outgoing instruction standard
+
+Detailed analysis belongs in the archive report.
+
+Instructions to the next agent must:
+
+* state the accepted starting point;
+* name the single unresolved task;
+* state the smallest correction required;
+* avoid repeating the entire audit;
+* avoid asking for another explanatory or correction package;
+* and remain short enough that the research task is unmistakable.

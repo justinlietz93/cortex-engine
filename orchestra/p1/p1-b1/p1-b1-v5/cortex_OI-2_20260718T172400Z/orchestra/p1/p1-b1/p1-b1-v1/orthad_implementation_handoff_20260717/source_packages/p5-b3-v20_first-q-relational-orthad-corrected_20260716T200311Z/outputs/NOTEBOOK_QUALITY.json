@@ -1,0 +1,130 @@
+{
+  "cells": [
+    {
+      "claim_cell": 1,
+      "errors": 0,
+      "evidence_type": "exact table",
+      "has_acceptance_condition": true,
+      "has_computed_verdict": true,
+      "has_inline_evidence": true,
+      "has_numeric_result": true
+    },
+    {
+      "claim_cell": 2,
+      "errors": 0,
+      "evidence_type": "figure",
+      "has_acceptance_condition": true,
+      "has_computed_verdict": true,
+      "has_inline_evidence": true,
+      "has_numeric_result": true
+    },
+    {
+      "claim_cell": 3,
+      "errors": 0,
+      "evidence_type": "figure",
+      "has_acceptance_condition": true,
+      "has_computed_verdict": true,
+      "has_inline_evidence": true,
+      "has_numeric_result": true
+    },
+    {
+      "claim_cell": 4,
+      "errors": 0,
+      "evidence_type": "figure",
+      "has_acceptance_condition": true,
+      "has_computed_verdict": true,
+      "has_inline_evidence": true,
+      "has_numeric_result": true
+    },
+    {
+      "claim_cell": 5,
+      "errors": 0,
+      "evidence_type": "figure",
+      "has_acceptance_condition": true,
+      "has_computed_verdict": true,
+      "has_inline_evidence": true,
+      "has_numeric_result": true
+    },
+    {
+      "claim_cell": 6,
+      "errors": 0,
+      "evidence_type": "figure",
+      "has_acceptance_condition": true,
+      "has_computed_verdict": true,
+      "has_inline_evidence": true,
+      "has_numeric_result": true
+    },
+    {
+      "claim_cell": 7,
+      "errors": 0,
+      "evidence_type": "figure",
+      "has_acceptance_condition": true,
+      "has_computed_verdict": true,
+      "has_inline_evidence": true,
+      "has_numeric_result": true
+    },
+    {
+      "claim_cell": 8,
+      "errors": 0,
+      "evidence_type": "figure",
+      "has_acceptance_condition": true,
+      "has_computed_verdict": true,
+      "has_inline_evidence": true,
+      "has_numeric_result": true
+    },
+    {
+      "claim_cell": 9,
+      "errors": 0,
+      "evidence_type": "figure",
+      "has_acceptance_condition": true,
+      "has_computed_verdict": true,
+      "has_inline_evidence": true,
+      "has_numeric_result": true
+    },
+    {
+      "claim_cell": 10,
+      "errors": 0,
+      "evidence_type": "figure",
+      "has_acceptance_condition": true,
+      "has_computed_verdict": true,
+      "has_inline_evidence": true,
+      "has_numeric_result": true
+    },
+    {
+      "claim_cell": 11,
+      "errors": 0,
+      "evidence_type": "figure",
+      "has_acceptance_condition": true,
+      "has_computed_verdict": true,
+      "has_inline_evidence": true,
+      "has_numeric_result": true
+    },
+    {
+      "claim_cell": 12,
+      "errors": 0,
+      "evidence_type": "exact table",
+      "has_acceptance_condition": true,
+      "has_computed_verdict": true,
+      "has_inline_evidence": true,
+      "has_numeric_result": true
+    }
+  ],
+  "claim_code_cells": 12,
+  "computed_verdict": "PASS",
+  "exact_table_cells": [
+    1,
+    12
+  ],
+  "figure_cells": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ]
+}

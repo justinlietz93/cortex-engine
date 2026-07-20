@@ -1,0 +1,30 @@
+{
+  "change_one_carry_letter": {
+    "computed_verdict": "PASS",
+    "mutated_sha256": "8c8f22886a07b79014af7aa262fd5a16ffe761988ef9b80a3c58f6cb19eea81c",
+    "original_sha256": "fc5513fc2a00f50e6862b16ed8f628d4c2a2723f85116181ee5161cc1070b46a",
+    "residual": 1,
+    "threshold": 1
+  },
+  "delete_one_mixed_placement": {
+    "computed_verdict": "PASS",
+    "damaged_count": 21,
+    "lawful_count": 22,
+    "residual": 1,
+    "threshold": 1
+  },
+  "mutate_completed_layer_on_active_Q": {
+    "computed_verdict": "PASS",
+    "lawful_edge_count": 55,
+    "residual": 110,
+    "threshold": 1,
+    "wrong_edge_count": 55
+  },
+  "remove_j2_special_capacity": {
+    "computed_verdict": "PASS",
+    "lawful_target": 1,
+    "residual": 2,
+    "threshold": 1,
+    "wrong_target": 3
+  }
+}

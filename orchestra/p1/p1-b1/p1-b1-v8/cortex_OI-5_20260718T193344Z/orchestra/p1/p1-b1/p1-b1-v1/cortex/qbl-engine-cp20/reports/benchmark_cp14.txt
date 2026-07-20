@@ -1,0 +1,8 @@
+{
+  "iterations": 1000000,
+  "completions_per_iteration": 3,
+  "seconds": 0.167056291,
+  "nanoseconds_per_register_and_admit_triplet": 167.056291,
+  "completion_admissions_per_second": 17958018.714,
+  "sink": 0
+}

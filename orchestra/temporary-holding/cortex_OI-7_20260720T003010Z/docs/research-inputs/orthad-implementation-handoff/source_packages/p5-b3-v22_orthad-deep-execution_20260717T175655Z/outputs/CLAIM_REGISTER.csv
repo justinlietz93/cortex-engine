@@ -1,0 +1,10 @@
+claim_id,active_evidence_class,claim
+V22D001,RULE,The run uses only the accepted B/Q/L selector and generic completed-stack-plus-active-layer recurrence.
+V22D002,CURRENT-CANON RESULT,"The exact runner executed 1,000,000,000 self-selected primitive ticks with no threshold interval ambiguity."
+V22D003,CURRENT-CANON RESULT,"The accepted source and compact runner agree for 10,000 primitive ticks and reproduce L at ticks 15 and 45."
+V22D004,CURRENT-CANON RESULT,"The billion-tick retained state contains the reported point, relation, chart, and transfer cardinalities."
+V22D005,CURRENT-CANON RESULT,"The first 10,000 internally generated boundary carries lie exactly in {7,8,9} with the reported word hash and frequencies."
+V22D006,CURRENT-CANON RESULT,This finite canonical carry prefix realizes every affine-language word through length 7; no infinite-language equality is claimed.
+V22D007,CURRENT-CANON RESULT,Completed layer descriptors remain unchanged under every later active B/Q update; computed mutation residual is zero.
+V22D008,CONDITIONAL DOWNSTREAM,"External primality testing through A=1000 finds one simultaneous generated Q_A/B_A prime event, at A=17."
+V22D009,CURRENT-CANON RESULT,All registered executable obligations and negative controls compute PASS.

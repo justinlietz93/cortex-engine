@@ -1,0 +1,4 @@
+CP4 canonical packed word: 69 65 96 35 (15 primitives)
+CP4 generated differential states: 300000
+CP4 64-prefix replay: PASS; transition 64 remains B
+PASS: CP4 exact packed primitive-word custody

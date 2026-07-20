@@ -1,0 +1,81 @@
+{
+  "active_rule_sha256": "b0a6a4a389c9a90f335c6da90e2b7314773c78b7d85c5f48e7a603d4255bf1d1",
+  "files": [
+    {
+      "path": "ACTIVE_RULE_REFERENCE.md",
+      "sha256": "c9a89348060beb61d339cf21d6b6fd1e025dc4597360ba340e8da7a95ba2ddd4",
+      "size_bytes": 218
+    },
+    {
+      "path": "BUILD_INSTRUCTIONS.md",
+      "sha256": "a21424a853fd543f5a342d2e76d2f509a099dfcd86fb9ea8dab284eba1f53dd3",
+      "size_bytes": 598
+    },
+    {
+      "path": "CLAIM_REGISTER.md",
+      "sha256": "47d015562a635844306bca5a9f7c77c3220dca4499da9921e824ff5786ebc718",
+      "size_bytes": 3001
+    },
+    {
+      "path": "FIRST_B_RELATIONAL_ORTHAD.md",
+      "sha256": "3d5986a6c5c551b9cf8cf477aec8e81bba38e2dd2df5268696eda3809579a223",
+      "size_bytes": 1848
+    },
+    {
+      "path": "ORTHAD_013_PROVENANCE.md",
+      "sha256": "0c28f97b422186e121e5db873260c59bad434c8f9537d87d38ffe4cb55ba7914",
+      "size_bytes": 934
+    },
+    {
+      "path": "README.md",
+      "sha256": "47e94ef8ebb5f5a7e2ac2d0d7b1e56d977b32720f317b43003e5fd898a6bb338",
+      "size_bytes": 1590
+    },
+    {
+      "path": "SOURCE_DERIVATION.md",
+      "sha256": "b0d1cfaf204af506e86cc7ad2e7ad4818ef730b4f6ea212fb22920cf6474fd6c",
+      "size_bytes": 6031
+    },
+    {
+      "path": "docs/NEGATIVE_CONTROLS.md",
+      "sha256": "55d42619e3ed45be3aa8c0e8538b70c043fc483746daffa4b1a912d5de5c82d4",
+      "size_bytes": 767
+    },
+    {
+      "path": "notebooks/20260716T034333Z_First_B_Relational_Orthad_executed.ipynb",
+      "sha256": "c036297cf33b1a7c2b7f8a0c6000cce6354410df2797892142f2f0e32350ed51",
+      "size_bytes": 319921
+    },
+    {
+      "path": "notebooks/20260716T034333Z_First_B_Relational_Orthad_source.ipynb",
+      "sha256": "d555eeaa04d127cf2e33970bef7f6f69ceaa93fa9b757622877878c872863b0d",
+      "size_bytes": 18953
+    },
+    {
+      "path": "outputs/CLAIM_REGISTER.json",
+      "sha256": "0158c3bf77b9e12fcaa1b4e6ceaaf04b99b30f6d76b3243218268f2cc269cbac",
+      "size_bytes": 3562
+    },
+    {
+      "path": "outputs/FIRST_B_RELATIONAL_RESULT.json",
+      "sha256": "347f278b70a4f1646bb3895ee02f6200c5a9f41d768898afed8c52c77a4f61ee",
+      "size_bytes": 1604
+    },
+    {
+      "path": "outputs/NOTEBOOK_QUALITY.json",
+      "sha256": "782717ecfbacbf8a8a0efdd772934ae423cf80c8a309261e755e725e4e14abfb",
+      "size_bytes": 1966
+    },
+    {
+      "path": "scripts/build_deterministic_zip.py",
+      "sha256": "7775b1e14c372263812ddf1364727dc7a74f95f6b48f6700dbab7ca274e4c018",
+      "size_bytes": 789
+    },
+    {
+      "path": "src/first_b_relational_orthad.py",
+      "sha256": "323862f6e18c7f1b99093157578776ec81b609a18b158085089bcd2deb279981",
+      "size_bytes": 4906
+    }
+  ],
+  "package": "p5-b3-v19_first-b-relational-orthad_20260716T034333Z"
+}

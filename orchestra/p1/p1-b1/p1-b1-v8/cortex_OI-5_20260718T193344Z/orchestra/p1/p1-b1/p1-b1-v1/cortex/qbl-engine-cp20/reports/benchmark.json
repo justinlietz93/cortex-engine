@@ -1,0 +1,12 @@
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_benchmark.c build/qbl_b_u64.o build/qbl_reference.o -o build/qbl-benchmark
+build/qbl-benchmark
+{
+  "iterations": 20000000,
+  "assembly_seconds": 0.027604500,
+  "assembly_ns_per_call": 1.380225,
+  "assembly_calls_per_second": 724519552.971,
+  "reference_seconds": 0.043232232,
+  "reference_ns_per_call": 2.161612,
+  "kernel_checksum": 12960659502553441152,
+  "reference_checksum": 12960659502553441152
+}

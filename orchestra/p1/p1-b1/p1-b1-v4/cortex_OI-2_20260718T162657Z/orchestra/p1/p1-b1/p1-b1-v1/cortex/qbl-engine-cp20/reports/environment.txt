@@ -1,0 +1,10 @@
+date_utc=2026-07-11T21:32:11Z
+uname=Linux 46d584446a4d 4.4.0 #1 SMP Sun Jan 10 15:06:54 PST 2016 x86_64 GNU/Linux
+machine=x86_64
+gcc=gcc (Debian 14.2.0-19) 14.2.0
+clang=clang version 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0)
+binutils=GNU assembler (GNU Binutils for Debian) 2.44
+python=Python 3.13.5
+rustc=UNAVAILABLE
+cargo=UNAVAILABLE
+lean=UNAVAILABLE

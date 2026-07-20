@@ -1,0 +1,71 @@
+[
+  {
+    "component": "Xi2",
+    "passed": true,
+    "sources": [
+      "Xi1",
+      "selected Q"
+    ]
+  },
+  {
+    "component": "P2",
+    "passed": true,
+    "sources": [
+      "actual P1",
+      "FQ"
+    ]
+  },
+  {
+    "component": "plus chart",
+    "passed": true,
+    "sources": [
+      "plus1",
+      "FQ",
+      "commuting equation"
+    ]
+  },
+  {
+    "component": "minus chart",
+    "passed": true,
+    "sources": [
+      "minus1",
+      "FQ",
+      "commuting equation"
+    ]
+  },
+  {
+    "component": "T plus-to-minus",
+    "passed": true,
+    "sources": [
+      "updated charts"
+    ]
+  },
+  {
+    "component": "T minus-to-plus",
+    "passed": true,
+    "sources": [
+      "updated charts"
+    ]
+  },
+  {
+    "component": "actual-prior dependence",
+    "passed": true,
+    "sources": [
+      "corrupted P1 control"
+    ]
+  },
+  {
+    "component": "same-primitive condition",
+    "passed": true,
+    "sources": [
+      "stale/inverse controls"
+    ]
+  },
+  {
+    "component": "Q/transfer distinction",
+    "passed": true,
+    "sources": [
+      "closure/square control"
+    ]
+  }
+]

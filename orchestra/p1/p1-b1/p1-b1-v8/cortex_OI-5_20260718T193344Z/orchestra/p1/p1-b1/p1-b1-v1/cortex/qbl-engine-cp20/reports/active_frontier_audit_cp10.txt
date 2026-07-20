@@ -1,0 +1,3 @@
+PASS: bounded active frontiers are version-guarded, canonicalized, staged, and atomic
+PASS: inactive cells remain outside the transaction working set
+PASS: regional coordination admits work without selecting or dispatching B/Q/L

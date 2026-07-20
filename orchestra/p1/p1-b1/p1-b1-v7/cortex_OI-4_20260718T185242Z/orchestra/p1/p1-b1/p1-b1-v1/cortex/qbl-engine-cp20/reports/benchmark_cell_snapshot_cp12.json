@@ -1,0 +1,7 @@
+{
+  "iterations": 200000,
+  "snapshot_bytes": 1552,
+  "encode_ns": 12318.827,
+  "decode_ns": 12437.002,
+  "sink": 171
+}

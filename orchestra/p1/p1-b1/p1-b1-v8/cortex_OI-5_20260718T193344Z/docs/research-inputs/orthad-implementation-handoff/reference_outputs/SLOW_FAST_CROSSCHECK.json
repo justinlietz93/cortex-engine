@@ -1,0 +1,9 @@
+{
+  "compact_word_sha256": "4c2b050028237179f126f2e03504e7a3384daa7d9343bd81a80732a504cd132e",
+  "first_mismatch": null,
+  "primitive_mismatches": 0,
+  "source_word_sha256": "4c2b050028237179f126f2e03504e7a3384daa7d9343bd81a80732a504cd132e",
+  "state_mismatches": 0,
+  "ticks_compared": 10000,
+  "verdict": "PASS"
+}

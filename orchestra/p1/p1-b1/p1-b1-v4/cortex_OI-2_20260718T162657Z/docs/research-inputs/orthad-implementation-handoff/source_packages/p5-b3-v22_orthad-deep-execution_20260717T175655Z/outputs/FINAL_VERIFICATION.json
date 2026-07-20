@@ -1,0 +1,279 @@
+{
+  "checks": {
+    "both_transfers_cover_every_point": true,
+    "carry_alphabet_exact": true,
+    "carry_interval_unambiguous": true,
+    "carry_prefix_full_through_7": true,
+    "charts_cover_every_point": true,
+    "first_two_L_ticks_exact": true,
+    "first_two_layer_points_exact": true,
+    "first_word_exact": true,
+    "gcc_clang_byte_agreement": true,
+    "old_layer_mutation_residual_zero": true,
+    "one_billion_ticks_exact": true,
+    "primitive_64_is_B": true,
+    "primitive_partition_exact": true,
+    "relation_decomposition_exact": true,
+    "rule_hash_exact": true,
+    "simultaneous_prime_event_exact": true,
+    "slow_fast_crosscheck": true,
+    "threshold_interval_unambiguous": true,
+    "two_L_exact_model": true,
+    "v21_source_hash_exact": true
+  },
+  "clang_performance": {
+    "elapsed_seconds": 3.630888906,
+    "ticks_per_second": 275414650.762
+  },
+  "computed_verdict": "PASS",
+  "deep_run": {
+    "A": 26,
+    "B": 590234483,
+    "L": 26,
+    "Q": 409765491,
+    "active_points": 10244757,
+    "chart_point_entries": 590234537,
+    "completed_layer_mutation_residual": "0",
+    "completed_points": 579989780,
+    "directed_cross_placements": "236142486697290608",
+    "first64": "BQQBBBQBQBBQBBLBQBQBBQBQBBQBQBQBBQBQBBQBQBBBLQBQBBQBQBBQBQBBQBQB",
+    "j": 409765518,
+    "k": 7112339,
+    "primitive64": "B",
+    "threshold_ambiguities": 0,
+    "ticks": 1000000000,
+    "total_points": 590234537,
+    "total_relation_entries": "292259647387330220",
+    "transfer_entries_each_direction": 590234537,
+    "within_edges": "56117160690039612",
+    "word_hash_a": "8edf5369b510d266",
+    "word_hash_b": "d3859d4775f7288a"
+  },
+  "gcc_clang_status": "PASS",
+  "gcc_performance": {
+    "elapsed_seconds": 3.498707202,
+    "ticks_per_second": 285819859.241
+  },
+  "grammar": {
+    "T_10000_digits": 3012,
+    "carry_alphabet": [
+      7,
+      8,
+      9
+    ],
+    "carry_frequency": {
+      "7": 2637,
+      "8": 5042,
+      "9": 2321
+    },
+    "carry_letters": 10000,
+    "carry_word_sha256": "fc5513fc2a00f50e6862b16ed8f628d4c2a2723f85116181ee5161cc1070b46a",
+    "completed_domains": 10001,
+    "complexity": [
+      {
+        "affine_language_count": 3,
+        "canonical_observed": 3,
+        "coverage": 1.0,
+        "finite_prefix_complete": true,
+        "n": 1
+      },
+      {
+        "affine_language_count": 7,
+        "canonical_observed": 7,
+        "coverage": 1.0,
+        "finite_prefix_complete": true,
+        "n": 2
+      },
+      {
+        "affine_language_count": 15,
+        "canonical_observed": 15,
+        "coverage": 1.0,
+        "finite_prefix_complete": true,
+        "n": 3
+      },
+      {
+        "affine_language_count": 31,
+        "canonical_observed": 31,
+        "coverage": 1.0,
+        "finite_prefix_complete": true,
+        "n": 4
+      },
+      {
+        "affine_language_count": 63,
+        "canonical_observed": 63,
+        "coverage": 1.0,
+        "finite_prefix_complete": true,
+        "n": 5
+      },
+      {
+        "affine_language_count": 127,
+        "canonical_observed": 127,
+        "coverage": 1.0,
+        "finite_prefix_complete": true,
+        "n": 6
+      },
+      {
+        "affine_language_count": 255,
+        "canonical_observed": 255,
+        "coverage": 1.0,
+        "finite_prefix_complete": true,
+        "n": 7
+      },
+      {
+        "affine_language_count": 511,
+        "canonical_observed": 507,
+        "coverage": 0.9921722113502935,
+        "finite_prefix_complete": false,
+        "n": 8
+      },
+      {
+        "affine_language_count": 1023,
+        "canonical_observed": 1003,
+        "coverage": 0.9804496578690127,
+        "finite_prefix_complete": false,
+        "n": 9
+      },
+      {
+        "affine_language_count": 2047,
+        "canonical_observed": 1952,
+        "coverage": 0.953590620420127,
+        "finite_prefix_complete": false,
+        "n": 10
+      },
+      {
+        "affine_language_count": 4095,
+        "canonical_observed": 3529,
+        "coverage": 0.8617826617826618,
+        "finite_prefix_complete": false,
+        "n": 11
+      },
+      {
+        "affine_language_count": 8191,
+        "canonical_observed": 5462,
+        "coverage": 0.6668294469539738,
+        "finite_prefix_complete": false,
+        "n": 12
+      },
+      {
+        "affine_language_count": 16383,
+        "canonical_observed": 7179,
+        "coverage": 0.4381981322102179,
+        "finite_prefix_complete": false,
+        "n": 13
+      },
+      {
+        "affine_language_count": 32767,
+        "canonical_observed": 8412,
+        "coverage": 0.25672170171208836,
+        "finite_prefix_complete": false,
+        "n": 14
+      },
+      {
+        "affine_language_count": 65535,
+        "canonical_observed": 9142,
+        "coverage": 0.1394979781795987,
+        "finite_prefix_complete": false,
+        "n": 15
+      },
+      {
+        "affine_language_count": 131071,
+        "canonical_observed": 9548,
+        "coverage": 0.0728460147553616,
+        "finite_prefix_complete": false,
+        "n": 16
+      }
+    ],
+    "finite_prefix_realizes_full_affine_counts_through_n": 7,
+    "interval_ambiguities": 0,
+    "interval_precision_decimal_digits": 3500,
+    "minimum_boundary_margin": "0.00019457731565301189272276750182523211879459612513914504448381041669763112452465241",
+    "minimum_boundary_margin_A": 1417
+  },
+  "input_hashes": {
+    "AUDITOR_AUDIT_RESULTS.md": "d7e435956cd7324dbab123f41dd1a1247c5aaaa7719815aaf8404d7e88139d90",
+    "AUDITOR_OUTGOING_INSTRUCTIONS.md": "dc06caa6de48c6053cef6e9479cd02b4da4931c0908e50829d1561ea2822c694",
+    "ORTHAD_RATIFIED_RULES_v1.2.md": "b0a6a4a389c9a90f335c6da90e2b7314773c78b7d85c5f48e7a603d4255bf1d1",
+    "QBL_CARRY_AFFINE_FOLLOWER_STRUCTURE_v5.md": "46996ac568f205d6a7cbb200a2c4108e77cec2b3e3b8e13a8aa5ffb854cba8ed",
+    "QBL_HIERARCHICAL_GRAMMAR_FACTOR_SCOPE_v2.md": "63a522df4882409f7147ea96db128554b9a87530d880780cb8ffbda8025f31fd",
+    "QBL_PRIMITIVE_CUSTODY_AND_ORTHAD_LAW_v2.3_RULE_LOCKED.md": "bfd968234d3df406556019ab5602dabb0f59fd85b212c58250fef3e956a6359f",
+    "first_l_hierarchical_relation_grid.py": "0ef7c40ee86dfbaba2562014a20a935423d5a6a043fc392497ef0863a79db614",
+    "p5-b3-v21_GAURDIAN_RATIFICATION.md": "b2d0d34b9b99a06908a1c5859f9f48205562c3af7c48c57916835a4989ef5645",
+    "v21_FINAL_VERIFICATION.json": "941b0b42815c35c470fdc1707167090ab89ba765cabd9cbeb203a14f4768e1e4"
+  },
+  "interaction": "p5-b3-v22",
+  "lean_status": {
+    "compiled": false,
+    "lean_binary": null,
+    "verdict": "NOT EXECUTED \u2014 Lean 4 is not installed in the execution container; theorem source is included and all corresponding arithmetic obligations are executed in SymPy/Jupyter."
+  },
+  "negative_controls": {
+    "change_one_carry_letter": {
+      "computed_verdict": "PASS",
+      "mutated_sha256": "8c8f22886a07b79014af7aa262fd5a16ffe761988ef9b80a3c58f6cb19eea81c",
+      "original_sha256": "fc5513fc2a00f50e6862b16ed8f628d4c2a2723f85116181ee5161cc1070b46a",
+      "residual": 1,
+      "threshold": 1
+    },
+    "delete_one_mixed_placement": {
+      "computed_verdict": "PASS",
+      "damaged_count": 21,
+      "lawful_count": 22,
+      "residual": 1,
+      "threshold": 1
+    },
+    "mutate_completed_layer_on_active_Q": {
+      "computed_verdict": "PASS",
+      "lawful_edge_count": 55,
+      "residual": 110,
+      "threshold": 1,
+      "wrong_edge_count": 55
+    },
+    "remove_j2_special_capacity": {
+      "computed_verdict": "PASS",
+      "lawful_target": 1,
+      "residual": 2,
+      "threshold": 1,
+      "wrong_target": 3
+    }
+  },
+  "notebook_quality": {
+    "cells_with_figure": 9,
+    "cells_with_numeric_result": 9,
+    "cells_with_pass": 9,
+    "cells_with_threshold": 9,
+    "claim_cells": 9,
+    "computed_verdict": "PASS",
+    "error_outputs": 0
+  },
+  "passed_checks": 20,
+  "prime_summary": {
+    "B_prime_events": 10,
+    "Q_prime_events": 25,
+    "range": "A=0..1000",
+    "simultaneous_events": [
+      {
+        "A": 17,
+        "B_A": "1132793",
+        "B_prime": true,
+        "Q_A": "786431",
+        "Q_prime": true,
+        "simultaneous": true
+      }
+    ]
+  },
+  "research_question": "Under the accepted generic multilayer Orthad recurrence, what retained structure and internally generated arithmetic grammar appear after 1,000,000,000 exact primitive ticks and across the first 10,000 completed-domain returns?",
+  "slow_fast_crosscheck": {
+    "compact_word_sha256": "4c2b050028237179f126f2e03504e7a3384daa7d9343bd81a80732a504cd132e",
+    "first_mismatch": null,
+    "primitive_mismatches": 0,
+    "source_word_sha256": "4c2b050028237179f126f2e03504e7a3384daa7d9343bd81a80732a504cd132e",
+    "state_mismatches": 0,
+    "ticks_compared": 10000,
+    "verdict": "PASS"
+  },
+  "total_checks": 20,
+  "two_L_checks": {
+    "passed": 11,
+    "total": 11
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "P1": {
+    "determinations": [
+      "0",
+      "1/2",
+      "1"
+    ],
+    "edges": [
+      [
+        "0",
+        "1"
+      ],
+      [
+        "0",
+        "1/2"
+      ],
+      [
+        "1/2",
+        "1"
+      ]
+    ]
+  },
+  "P2": {
+    "determinations": [
+      "0",
+      "I/2",
+      "I"
+    ],
+    "edges": [
+      [
+        "0",
+        "I"
+      ],
+      [
+        "0",
+        "I/2"
+      ],
+      [
+        "I/2",
+        "I"
+      ]
+    ]
+  },
+  "Xi1": {
+    "A": 0,
+    "W": "B",
+    "j": 1,
+    "k": 0,
+    "q": [
+      1,
+      2
+    ],
+    "theta": "theta_0"
+  },
+  "Xi2": {
+    "A": 0,
+    "W": "BQ",
+    "j": 2,
+    "k": 1,
+    "q": [
+      1,
+      2
+    ],
+    "theta": "theta_0 + pi/2"
+  },
+  "charts": {
+    "commuting_mismatches": {
+      "minus": 0,
+      "plus": 0
+    },
+    "minus1": {
+      "0": "1",
+      "1": "0",
+      "1/2": "1/2"
+    },
+    "minus2": {
+      "0": "I",
+      "I": "0",
+      "I/2": "I/2"
+    },
+    "plus1": {
+      "0": "0",
+      "1": "1",
+      "1/2": "1/2"
+    },
+    "plus2": {
+      "0": "0",
+      "I": "I",
+      "I/2": "I/2"
+    }
+  },
+  "checks": {
+    "P1_wholly_active": true,
+    "P2_exact": true,
+    "Q_not_transfer": true,
+    "Q_selected": true,
+    "Xi2_A_exact": true,
+    "Xi2_j_exact": true,
+    "Xi2_k_exact": true,
+    "Xi2_q_exact": true,
+    "Xi2_theta_exact": true,
+    "Xi2_word_exact": true,
+    "corrupted_prior_preserved": true,
+    "counts_retained": true,
+    "inverse_minus_rejected": true,
+    "minus_chart_commuting": true,
+    "minus_chart_exact": true,
+    "naturality_mp": true,
+    "naturality_pm": true,
+    "no_prior_L": true,
+    "plus_chart_commuting": true,
+    "plus_chart_exact": true,
+    "prior_prefix_exact": true,
+    "stale_minus_rejected": true,
+    "transfer_mp_exact": true,
+    "transfer_pm_exact": true
+  },
+  "computed_verdict": "PASS",
+  "controls": {
+    "Q_closure_failures_on_D2": 2,
+    "corrupted_prior_edge_difference": 1,
+    "inverse_minus_carrier_difference": 4,
+    "stale_minus_carrier_difference": 4,
+    "transfer_square_mismatches": 0
+  },
+  "dependency_table": [
+    {
+      "component": "Xi2",
+      "passed": true,
+      "sources": [
+        "Xi1",
+        "selected Q"
+      ]
+    },
+    {
+      "component": "P2",
+      "passed": true,
+      "sources": [
+        "actual P1",
+        "FQ"
+      ]
+    },
+    {
+      "component": "plus chart",
+      "passed": true,
+      "sources": [
+        "plus1",
+        "FQ",
+        "commuting equation"
+      ]
+    },
+    {
+      "component": "minus chart",
+      "passed": true,
+      "sources": [
+        "minus1",
+        "FQ",
+        "commuting equation"
+      ]
+    },
+    {
+      "component": "T plus-to-minus",
+      "passed": true,
+      "sources": [
+        "updated charts"
+      ]
+    },
+    {
+      "component": "T minus-to-plus",
+      "passed": true,
+      "sources": [
+        "updated charts"
+      ]
+    },
+    {
+      "component": "actual-prior dependence",
+      "passed": true,
+      "sources": [
+        "corrupted P1 control"
+      ]
+    },
+    {
+      "component": "same-primitive condition",
+      "passed": true,
+      "sources": [
+        "stale/inverse controls"
+      ]
+    },
+    {
+      "component": "Q/transfer distinction",
+      "passed": true,
+      "sources": [
+        "closure/square control"
+      ]
+    }
+  ],
+  "first_Q_theorem_pass": true,
+  "passed_checks": 24,
+  "scope": {
+    "P1_wholly_active": true,
+    "post_L_whole_object_Q_formula": "OPEN",
+    "prior_L_count": 0,
+    "prior_prefix": "B",
+    "theorem": "complete first-Q transition only"
+  },
+  "selection": {
+    "B_available": false,
+    "Q_available": true,
+    "current_capacity": 2,
+    "next_B_pair": [
+      2,
+      3
+    ],
+    "next_B_product": 6,
+    "selected_primitive": "Q"
+  },
+  "total_checks": 24,
+  "transfers": {
+    "minus_to_plus_1": {
+      "0": "1",
+      "1": "0",
+      "1/2": "1/2"
+    },
+    "minus_to_plus_2": {
+      "0": "I",
+      "I": "0",
+      "I/2": "I/2"
+    },
+    "naturality_mismatches": {
+      "minus_to_plus": 0,
+      "plus_to_minus": 0
+    },
+    "plus_to_minus_1": {
+      "0": "1",
+      "1": "0",
+      "1/2": "1/2"
+    },
+    "plus_to_minus_2": {
+      "0": "I",
+      "I": "0",
+      "I/2": "I/2"
+    }
+  }
+}

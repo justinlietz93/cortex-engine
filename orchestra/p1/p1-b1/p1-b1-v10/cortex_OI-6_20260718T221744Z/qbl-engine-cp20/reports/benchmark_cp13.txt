@@ -1,0 +1,114 @@
+build/qbl-benchmark
+{
+  "iterations": 20000000,
+  "assembly_seconds": 0.028321036,
+  "assembly_ns_per_call": 1.416052,
+  "assembly_calls_per_second": 706188855.521,
+  "reference_seconds": 0.043999640,
+  "reference_ns_per_call": 2.199982,
+  "kernel_checksum": 12960659502553441152,
+  "reference_checksum": 12960659502553441152
+}
+build/qbl-inspect-benchmark
+{
+  "iterations": 20000000,
+  "assembly_seconds": 0.237501513,
+  "assembly_ns_per_inspection": 11.875076,
+  "assembly_inspections_per_second": 84209989.854,
+  "reference_seconds": 0.319380220,
+  "reference_ns_per_inspection": 15.969011,
+  "assembly_checksum": 5254850253418383808,
+  "reference_checksum": 5254850253418383808
+}
+build/qbl-step-benchmark
+{
+  "iterations_per_primitive": 20000000,
+  "b_nanoseconds_per_step": 26.504787,
+  "q_nanoseconds_per_step": 26.151642,
+  "l_nanoseconds_per_step": 26.441771,
+  "b_steps_per_second": 37729033.841,
+  "q_steps_per_second": 38238516.798,
+  "l_steps_per_second": 37818948.775,
+  "sink": 20000000
+}
+build/qbl-record-benchmark
+{
+  "iterations_per_primitive": 10000000,
+  "b_nanoseconds_per_recorded_step": 35.831798,
+  "q_nanoseconds_per_recorded_step": 35.397609,
+  "l_nanoseconds_per_recorded_step": 36.005480,
+  "b_recorded_steps_per_second": 27908172.824,
+  "q_recorded_steps_per_second": 28250495.357,
+  "l_recorded_steps_per_second": 27773549.872,
+  "sink": 0
+}
+build/qbl-orthad-benchmark
+{
+  "iterations_per_primitive": 10000000,
+  "b_nanoseconds_per_orthad_step": 63.820790,
+  "q_nanoseconds_per_orthad_step": 63.306764,
+  "l_nanoseconds_per_orthad_step": 71.312748,
+  "b_steps_per_second": 15668875.397,
+  "q_steps_per_second": 15796100.448,
+  "l_steps_per_second": 14022738.322,
+  "sink": 0
+}
+build/qbl-snapshot-benchmark
+{
+  "iterations": 200000,
+  "snapshot_bytes": 216,
+  "encode_ns": 1501.080,
+  "decode_ns": 1537.699,
+  "sink": 0
+}
+build/phase-world-benchmark
+{
+  "iterations": 6400000,
+  "seconds": 8.100598138,
+  "nanoseconds_per_local_commit": 1265.718459,
+  "local_commits_per_second": 790065.115,
+  "sink": 13534934130637520768
+}
+build/phase-causal-benchmark
+{
+  "iterations": 640000,
+  "seconds": 3.236409846,
+  "nanoseconds_per_pair_commit": 5056.890384,
+  "pair_commits_per_second": 197749.985,
+  "sink": 0
+}
+build/phase-region-benchmark
+{
+  "iterations": 320000,
+  "participants_per_frontier": 4,
+  "seconds": 1.682909373,
+  "nanoseconds_per_frontier_commit": 5259.091791,
+  "frontier_commits_per_second": 190146.900,
+  "participant_commits_per_second": 760587.599,
+  "sink": 0
+}
+build/phase-wide-benchmark
+{
+  "iterations": 1000000,
+  "seconds": 2.000049488,
+  "nanoseconds_per_wide_local_commit": 2000.049488,
+  "wide_local_commits_per_second": 499987.628,
+  "sink": 3787616722967352839
+}
+build/phase-cell-snapshot-benchmark
+{
+  "iterations": 200000,
+  "snapshot_bytes": 1552,
+  "encode_ns": 12332.480,
+  "decode_ns": 12454.569,
+  "sink": 171
+}
+build/phase-effect-benchmark
+{
+  "iterations": 1000000,
+  "effects_per_iteration": 3,
+  "seconds": 0.192818982,
+  "nanoseconds_per_emit_and_three_consumes": 192.818982,
+  "effect_records_per_second": 15558634.160,
+  "sink": 0
+}

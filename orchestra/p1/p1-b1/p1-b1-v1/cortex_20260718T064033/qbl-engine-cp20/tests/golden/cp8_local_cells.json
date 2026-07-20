@@ -1,0 +1,26 @@
+{
+  "checkpoint": "CP8",
+  "model": "local-causal Phase world cells",
+  "no_work": {
+    "calls": 1000,
+    "phase_changed": false,
+    "world_changed": false
+  },
+  "joint_first_commit": {
+    "primitive": "B",
+    "local_commit_id": 1,
+    "phase": {"A": 0, "k": 0, "quarter_turns": 0, "u": 1, "v": 2},
+    "actor": {"key": 1, "health": 100}
+  },
+  "independent_depths": {
+    "fast": {"local_commit_id": 6, "A": 0, "k": 2, "u": 5, "v": 8},
+    "slow": {"local_commit_id": 2, "A": 0, "k": 1, "u": 1, "v": 2}
+  },
+  "rollback": {
+    "world_fault_discards_phase": true,
+    "phase_fault_prevents_world_commit": true
+  },
+  "persistent_word_bytes": 0,
+  "global_tick": false,
+  "primitive_to_gameplay_mapping": false
+}

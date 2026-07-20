@@ -1,0 +1,600 @@
+[
+  {
+    "after": {
+      "A": 0,
+      "capacity": 64,
+      "j": 3,
+      "k": 2,
+      "next_pair": [
+        2,
+        3
+      ],
+      "phase_positions": 6,
+      "q": [
+        1,
+        2
+      ],
+      "quarter_turns": 2,
+      "selected": "B",
+      "theta": "theta_0+2*pi/2",
+      "word": "BQQ"
+    },
+    "after_active": "-1/2",
+    "before": {
+      "A": 0,
+      "capacity": 4,
+      "j": 2,
+      "k": 1,
+      "next_pair": [
+        2,
+        3
+      ],
+      "phase_positions": 6,
+      "q": [
+        1,
+        2
+      ],
+      "quarter_turns": 1,
+      "selected": "Q",
+      "theta": "theta_0+1*pi/2",
+      "word": "BQ"
+    },
+    "before_active": "1/2*i",
+    "determination_count": 3,
+    "primitive": "Q",
+    "relation_edge_count": 3,
+    "step": 3
+  },
+  {
+    "after": {
+      "A": 0,
+      "capacity": 64,
+      "j": 3,
+      "k": 2,
+      "next_pair": [
+        3,
+        5
+      ],
+      "phase_positions": 6,
+      "q": [
+        2,
+        3
+      ],
+      "quarter_turns": 2,
+      "selected": "B",
+      "theta": "theta_0+2*pi/2",
+      "word": "BQQB"
+    },
+    "after_active": "-1/6",
+    "before": {
+      "A": 0,
+      "capacity": 64,
+      "j": 3,
+      "k": 2,
+      "next_pair": [
+        2,
+        3
+      ],
+      "phase_positions": 6,
+      "q": [
+        1,
+        2
+      ],
+      "quarter_turns": 2,
+      "selected": "B",
+      "theta": "theta_0+2*pi/2",
+      "word": "BQQ"
+    },
+    "before_active": "-1/2",
+    "determination_count": 4,
+    "primitive": "B",
+    "relation_edge_count": 6,
+    "step": 4
+  },
+  {
+    "after": {
+      "A": 0,
+      "capacity": 64,
+      "j": 3,
+      "k": 2,
+      "next_pair": [
+        5,
+        8
+      ],
+      "phase_positions": 6,
+      "q": [
+        3,
+        5
+      ],
+      "quarter_turns": 2,
+      "selected": "B",
+      "theta": "theta_0+2*pi/2",
+      "word": "BQQBB"
+    },
+    "after_active": "-1/15",
+    "before": {
+      "A": 0,
+      "capacity": 64,
+      "j": 3,
+      "k": 2,
+      "next_pair": [
+        3,
+        5
+      ],
+      "phase_positions": 6,
+      "q": [
+        2,
+        3
+      ],
+      "quarter_turns": 2,
+      "selected": "B",
+      "theta": "theta_0+2*pi/2",
+      "word": "BQQB"
+    },
+    "before_active": "-1/6",
+    "determination_count": 5,
+    "primitive": "B",
+    "relation_edge_count": 10,
+    "step": 5
+  },
+  {
+    "after": {
+      "A": 0,
+      "capacity": 64,
+      "j": 3,
+      "k": 2,
+      "next_pair": [
+        8,
+        13
+      ],
+      "phase_positions": 6,
+      "q": [
+        5,
+        8
+      ],
+      "quarter_turns": 2,
+      "selected": "Q",
+      "theta": "theta_0+2*pi/2",
+      "word": "BQQBBB"
+    },
+    "after_active": "-1/40",
+    "before": {
+      "A": 0,
+      "capacity": 64,
+      "j": 3,
+      "k": 2,
+      "next_pair": [
+        5,
+        8
+      ],
+      "phase_positions": 6,
+      "q": [
+        3,
+        5
+      ],
+      "quarter_turns": 2,
+      "selected": "B",
+      "theta": "theta_0+2*pi/2",
+      "word": "BQQBB"
+    },
+    "before_active": "-1/15",
+    "determination_count": 6,
+    "primitive": "B",
+    "relation_edge_count": 15,
+    "step": 6
+  },
+  {
+    "after": {
+      "A": 0,
+      "capacity": 256,
+      "j": 4,
+      "k": 3,
+      "next_pair": [
+        8,
+        13
+      ],
+      "phase_positions": 6,
+      "q": [
+        5,
+        8
+      ],
+      "quarter_turns": 3,
+      "selected": "B",
+      "theta": "theta_0+3*pi/2",
+      "word": "BQQBBBQ"
+    },
+    "after_active": "-1/40*i",
+    "before": {
+      "A": 0,
+      "capacity": 64,
+      "j": 3,
+      "k": 2,
+      "next_pair": [
+        8,
+        13
+      ],
+      "phase_positions": 6,
+      "q": [
+        5,
+        8
+      ],
+      "quarter_turns": 2,
+      "selected": "Q",
+      "theta": "theta_0+2*pi/2",
+      "word": "BQQBBB"
+    },
+    "before_active": "-1/40",
+    "determination_count": 6,
+    "primitive": "Q",
+    "relation_edge_count": 15,
+    "step": 7
+  },
+  {
+    "after": {
+      "A": 0,
+      "capacity": 256,
+      "j": 4,
+      "k": 3,
+      "next_pair": [
+        13,
+        21
+      ],
+      "phase_positions": 6,
+      "q": [
+        8,
+        13
+      ],
+      "quarter_turns": 3,
+      "selected": "Q",
+      "theta": "theta_0+3*pi/2",
+      "word": "BQQBBBQB"
+    },
+    "after_active": "-1/104*i",
+    "before": {
+      "A": 0,
+      "capacity": 256,
+      "j": 4,
+      "k": 3,
+      "next_pair": [
+        8,
+        13
+      ],
+      "phase_positions": 6,
+      "q": [
+        5,
+        8
+      ],
+      "quarter_turns": 3,
+      "selected": "B",
+      "theta": "theta_0+3*pi/2",
+      "word": "BQQBBBQ"
+    },
+    "before_active": "-1/40*i",
+    "determination_count": 7,
+    "primitive": "B",
+    "relation_edge_count": 21,
+    "step": 8
+  },
+  {
+    "after": {
+      "A": 0,
+      "capacity": 1024,
+      "j": 5,
+      "k": 4,
+      "next_pair": [
+        13,
+        21
+      ],
+      "phase_positions": 6,
+      "q": [
+        8,
+        13
+      ],
+      "quarter_turns": 4,
+      "selected": "B",
+      "theta": "theta_0+4*pi/2",
+      "word": "BQQBBBQBQ"
+    },
+    "after_active": "1/104",
+    "before": {
+      "A": 0,
+      "capacity": 256,
+      "j": 4,
+      "k": 3,
+      "next_pair": [
+        13,
+        21
+      ],
+      "phase_positions": 6,
+      "q": [
+        8,
+        13
+      ],
+      "quarter_turns": 3,
+      "selected": "Q",
+      "theta": "theta_0+3*pi/2",
+      "word": "BQQBBBQB"
+    },
+    "before_active": "-1/104*i",
+    "determination_count": 7,
+    "primitive": "Q",
+    "relation_edge_count": 21,
+    "step": 9
+  },
+  {
+    "after": {
+      "A": 0,
+      "capacity": 1024,
+      "j": 5,
+      "k": 4,
+      "next_pair": [
+        21,
+        34
+      ],
+      "phase_positions": 6,
+      "q": [
+        13,
+        21
+      ],
+      "quarter_turns": 4,
+      "selected": "B",
+      "theta": "theta_0+4*pi/2",
+      "word": "BQQBBBQBQB"
+    },
+    "after_active": "1/273",
+    "before": {
+      "A": 0,
+      "capacity": 1024,
+      "j": 5,
+      "k": 4,
+      "next_pair": [
+        13,
+        21
+      ],
+      "phase_positions": 6,
+      "q": [
+        8,
+        13
+      ],
+      "quarter_turns": 4,
+      "selected": "B",
+      "theta": "theta_0+4*pi/2",
+      "word": "BQQBBBQBQ"
+    },
+    "before_active": "1/104",
+    "determination_count": 8,
+    "primitive": "B",
+    "relation_edge_count": 28,
+    "step": 10
+  },
+  {
+    "after": {
+      "A": 0,
+      "capacity": 1024,
+      "j": 5,
+      "k": 4,
+      "next_pair": [
+        34,
+        55
+      ],
+      "phase_positions": 6,
+      "q": [
+        21,
+        34
+      ],
+      "quarter_turns": 4,
+      "selected": "Q",
+      "theta": "theta_0+4*pi/2",
+      "word": "BQQBBBQBQBB"
+    },
+    "after_active": "1/714",
+    "before": {
+      "A": 0,
+      "capacity": 1024,
+      "j": 5,
+      "k": 4,
+      "next_pair": [
+        21,
+        34
+      ],
+      "phase_positions": 6,
+      "q": [
+        13,
+        21
+      ],
+      "quarter_turns": 4,
+      "selected": "B",
+      "theta": "theta_0+4*pi/2",
+      "word": "BQQBBBQBQB"
+    },
+    "before_active": "1/273",
+    "determination_count": 9,
+    "primitive": "B",
+    "relation_edge_count": 36,
+    "step": 11
+  },
+  {
+    "after": {
+      "A": 0,
+      "capacity": 4096,
+      "j": 6,
+      "k": 5,
+      "next_pair": [
+        34,
+        55
+      ],
+      "phase_positions": 6,
+      "q": [
+        21,
+        34
+      ],
+      "quarter_turns": 5,
+      "selected": "B",
+      "theta": "theta_0+5*pi/2",
+      "word": "BQQBBBQBQBBQ"
+    },
+    "after_active": "1/714*i",
+    "before": {
+      "A": 0,
+      "capacity": 1024,
+      "j": 5,
+      "k": 4,
+      "next_pair": [
+        34,
+        55
+      ],
+      "phase_positions": 6,
+      "q": [
+        21,
+        34
+      ],
+      "quarter_turns": 4,
+      "selected": "Q",
+      "theta": "theta_0+4*pi/2",
+      "word": "BQQBBBQBQBB"
+    },
+    "before_active": "1/714",
+    "determination_count": 9,
+    "primitive": "Q",
+    "relation_edge_count": 36,
+    "step": 12
+  },
+  {
+    "after": {
+      "A": 0,
+      "capacity": 4096,
+      "j": 6,
+      "k": 5,
+      "next_pair": [
+        55,
+        89
+      ],
+      "phase_positions": 6,
+      "q": [
+        34,
+        55
+      ],
+      "quarter_turns": 5,
+      "selected": "B",
+      "theta": "theta_0+5*pi/2",
+      "word": "BQQBBBQBQBBQB"
+    },
+    "after_active": "1/1870*i",
+    "before": {
+      "A": 0,
+      "capacity": 4096,
+      "j": 6,
+      "k": 5,
+      "next_pair": [
+        34,
+        55
+      ],
+      "phase_positions": 6,
+      "q": [
+        21,
+        34
+      ],
+      "quarter_turns": 5,
+      "selected": "B",
+      "theta": "theta_0+5*pi/2",
+      "word": "BQQBBBQBQBBQ"
+    },
+    "before_active": "1/714*i",
+    "determination_count": 10,
+    "primitive": "B",
+    "relation_edge_count": 45,
+    "step": 13
+  },
+  {
+    "after": {
+      "A": 0,
+      "capacity": 4096,
+      "j": 6,
+      "k": 5,
+      "next_pair": [
+        89,
+        144
+      ],
+      "phase_positions": 6,
+      "q": [
+        55,
+        89
+      ],
+      "quarter_turns": 5,
+      "selected": "L",
+      "theta": "theta_0+5*pi/2",
+      "word": "BQQBBBQBQBBQBB"
+    },
+    "after_active": "1/4895*i",
+    "before": {
+      "A": 0,
+      "capacity": 4096,
+      "j": 6,
+      "k": 5,
+      "next_pair": [
+        55,
+        89
+      ],
+      "phase_positions": 6,
+      "q": [
+        34,
+        55
+      ],
+      "quarter_turns": 5,
+      "selected": "B",
+      "theta": "theta_0+5*pi/2",
+      "word": "BQQBBBQBQBBQB"
+    },
+    "before_active": "1/1870*i",
+    "determination_count": 11,
+    "primitive": "B",
+    "relation_edge_count": 55,
+    "step": 14
+  },
+  {
+    "after": {
+      "A": 1,
+      "capacity": 16384,
+      "j": 7,
+      "k": 0,
+      "next_pair": [
+        89,
+        144
+      ],
+      "phase_positions": 12,
+      "q": [
+        55,
+        89
+      ],
+      "quarter_turns": 5,
+      "selected": "B",
+      "theta": "theta_0+5*pi/2",
+      "word": "BQQBBBQBQBBQBBL"
+    },
+    "after_active": "1/4895*i",
+    "before": {
+      "A": 0,
+      "capacity": 4096,
+      "j": 6,
+      "k": 5,
+      "next_pair": [
+        89,
+        144
+      ],
+      "phase_positions": 6,
+      "q": [
+        55,
+        89
+      ],
+      "quarter_turns": 5,
+      "selected": "L",
+      "theta": "theta_0+5*pi/2",
+      "word": "BQQBBBQBQBBQBB"
+    },
+    "before_active": "1/4895*i",
+    "determination_count": 11,
+    "primitive": "L",
+    "relation_edge_count": 55,
+    "step": 15
+  }
+]

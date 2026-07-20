@@ -1,0 +1,6 @@
+CP7 canonical cause ordering: PASS
+CP7 fixed-capacity SoA identity and generation: PASS
+CP7 atomic validation/commit and no-work behavior: PASS
+CP7 additive wide fold and explicit rejection: PASS
+CP7 Xi world-admission port: NOT_DERIVED and inert
+PASS CP7 one-zone world-core skeleton

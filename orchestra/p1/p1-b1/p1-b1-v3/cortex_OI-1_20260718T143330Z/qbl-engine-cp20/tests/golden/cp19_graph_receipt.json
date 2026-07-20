@@ -1,0 +1,16 @@
+{
+  "graph_key": 81,
+  "traveler_key": 9001,
+  "node_count": 5,
+  "edge_count": 4,
+  "canonical_edges": [
+    {"edge_index": 0, "edge_key": 1, "node_a": 0, "node_b": 1},
+    {"edge_index": 1, "edge_key": 2, "node_a": 0, "node_b": 2},
+    {"edge_index": 2, "edge_key": 3, "node_a": 1, "node_b": 3},
+    {"edge_index": 3, "edge_key": 4, "node_a": 2, "node_b": 4}
+  ],
+  "admitted_branch": [0, 2, 4],
+  "graph_commit_id": 2,
+  "global_tick_present": false,
+  "external_primitive_dispatch": false
+}

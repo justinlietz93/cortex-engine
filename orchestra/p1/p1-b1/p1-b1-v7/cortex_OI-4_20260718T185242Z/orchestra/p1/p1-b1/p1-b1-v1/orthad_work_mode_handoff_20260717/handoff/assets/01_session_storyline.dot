@@ -1,0 +1,12 @@
+digraph G {
+  graph [rankdir=LR, bgcolor="white", pad="0.25", nodesep="0.45", ranksep="0.65", fontname="DejaVu Sans"];
+  node [shape=box, style="rounded,filled", fillcolor="#eef5ff", color="#315b8a", fontname="DejaVu Sans", fontsize=11, margin="0.12,0.08"];
+  edge [color="#53697f", penwidth=1.5, arrowsize=0.75];
+  a [label="CP0–CP6\nPrimitive custody\nTransient receipt\nWordless persistence"];
+  b [label="CP7–CP12\nLocal causal world\nWide state\nCell snapshots"];
+  c [label="CP13–CP17\nEffects + completions\nStreaming\nTraversal + return"];
+  d [label="CP18–CP20\nRoutes + graphs\nMulti-traveler occupancy"];
+  e [label="Architectural review\nStop condition reached", fillcolor="#eaf8ee", color="#2d7a45"];
+  f [label="Work-mode migration\nVerify → integrate exact Orthad → productize", fillcolor="#eaf8ee", color="#2d7a45"];
+  a -> b -> c -> d -> e -> f;
+}

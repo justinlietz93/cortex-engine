@@ -1,0 +1,8 @@
+status=OK code=0
+primitive=L reason=L_DOMAIN_SATURATED changed=1
+before A=0 k=5 quarter_turns=5 q=(55,89)
+after  A=1 k=0 quarter_turns=5 q=(55,89)
+before_N=6 before_j=6 before_capacity=2^12
+after_N=12 after_j=7 after_capacity=2^14
+before_product=4895
+after_product=4895

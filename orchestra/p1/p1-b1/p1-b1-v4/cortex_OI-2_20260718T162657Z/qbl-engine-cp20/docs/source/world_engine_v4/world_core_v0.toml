@@ -1,0 +1,87 @@
+profile = "xi-world-core-v0"
+status = "world_core_locked_xi_integration_ready"
+
+[versions]
+world_schema = 0
+mutation_protocol = 0
+persistence_format = 0
+world_execution = 1
+xi_integration = 0
+
+[execution]
+authoritative_mode = "admitted_causes"
+no_work_transition_allowed = false
+wall_clock_in_authoritative_state = false
+legacy_rst_scheduler_allowed = false
+
+[host]
+service_rate_is_non_authoritative = true
+render_rate_is_non_authoritative = true
+
+[xi]
+status = "ready_for_integration"
+completed_math = true
+engine_binding_installed = false
+baseline_port = "inert_cp7_compatibility"
+legacy_rst_harness_authoritative = false
+advance_per_world_transition = false
+periodic_kappa_scheduler = false
+periodic_carry_scheduler = false
+
+[zone]
+axis_bits = 5
+edge_cells = 32
+surface_site_count = 1024
+volume_cell_count = 32768
+coordinate_bits_per_axis = 21
+coordinate_min = -1048576
+coordinate_max = 1048575
+default_active_zone_limit = 9
+hard_active_zone_limit = 27
+
+[numeric]
+local_position_fraction_bits = 16
+velocity_fraction_bits = 16
+normalized_field_fraction_bits = 16
+signed_field_fraction_bits = 8
+wide_accumulator_bits = 64
+angle_turn_bits = 16
+integer_overflow = "checked"
+reducer_saturation = "once_after_wide_fold"
+
+[objects]
+slots_per_zone = 2048
+lookup_bucket_count = 4096
+key_zero_is_invalid = true
+generation_zero_is_invalid = true
+allocation_order = "lowest_free_slot"
+lookup_probe = "linear"
+lookup_max_load_numerator = 1
+lookup_max_load_denominator = 2
+
+[relations]
+slots_per_zone = 8192
+allocation_order = "lowest_free_slot"
+
+[intents]
+record_bytes = 64
+global_capacity_per_transition = 65536
+boundary_message_capacity_per_transition = 8192
+exclusive_conflict = "transition_fault"
+silent_drop_allowed = false
+
+[overlay]
+records_per_zone_before_required_compaction = 4096
+
+[journal]
+in_memory_ring_bytes = 8388608
+backpressure_on_ring_full = true
+
+[hash]
+algorithm = "BLAKE3-256"
+logical_page_bytes = 4096
+corruption_checksum = "CRC32C"
+
+[memory]
+default_world_core_target_bytes = 67108864
+hard_world_core_target_bytes = 134217728

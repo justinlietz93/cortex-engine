@@ -1,0 +1,7 @@
+{
+  "iterations": 640000,
+  "seconds": 2.907686394,
+  "nanoseconds_per_pair_commit": 4543.259991,
+  "pair_commits_per_second": 220106.268,
+  "sink": 0
+}

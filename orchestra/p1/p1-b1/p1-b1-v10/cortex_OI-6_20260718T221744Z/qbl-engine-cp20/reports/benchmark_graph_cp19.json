@@ -1,0 +1,10 @@
+{
+  "iterations": 50000,
+  "graph_nodes": 5,
+  "graph_edges": 4,
+  "branch_handoffs_per_iteration": 2,
+  "seconds": 2.159026916,
+  "nanoseconds_per_two_handoff_branch": 43180.538320,
+  "complete_branches_per_second": 23158.581,
+  "sink": 0
+}

@@ -1,0 +1,123 @@
+schema: orthad-ratified-rules/v1
+version: v1.3
+status: active
+ratified_date: "2026-07-18"
+semantic_authority: ORTHAD_RATIFIED_RULES_v1.3.md
+semantic_authority_sha256: 23106f22fe176d8d976e37edba209b8f618a0498af5a03e7f4fc5a08d7e86eea
+semantic_authority_note: >-
+  The Markdown rule lock is the sole semantic scoring authority. This YAML file
+  is a machine-readable index and must not be used to weaken or paraphrase away
+  the canonical Markdown text.
+revision_note: >-
+  Version 1.3 preserves ORTHAD-001 through ORTHAD-013 unchanged except
+  ORTHAD-011, promoted by user ratification from upstream target to accepted
+  primary-pairing recurrence (v19-v22 arc, Guardian-ratified, independently
+  verified 2026-07-18).
+rule_count: 14
+active_evidence_classes:
+  - RULE
+  - CURRENT-CANON RESULT
+  - RECOVERED
+  - PROVISIONAL
+  - CONDITIONAL DOWNSTREAM
+rules:
+  - id: ORTHAD-001
+    title: Authority and rule changes
+    canonical_summary: >-
+      User ratification and the active rule lock control over supporting
+      documents. Rules change only by explicit user-ratified patch.
+  - id: ORTHAD-002
+    title: Primitive self-selection
+    canonical_summary: >-
+      X_t alone self-selects exactly one primitive in {B,Q,L} from its own
+      predicates under B>Q>L. Custody is not a separate controller.
+  - id: ORTHAD-003
+    title: Primitive-engine independence
+    canonical_summary: >-
+      The Orthad has no primitive-selection authority. Removing it leaves
+      primitive evolution unchanged.
+  - id: ORTHAD-004
+    title: Same operator, simultaneous chart mutation
+    canonical_summary: >-
+      The same selected primitive mutates both Orthad chart matrices
+      simultaneously. There are no separate chart primitives.
+  - id: ORTHAD-005
+    title: Counter-orientation belongs to chart state
+    canonical_summary: >-
+      Different chart-local results arise from counter-oriented chart states
+      and frames, not different, inverse, split, or chart-specific primitives.
+  - id: ORTHAD-006
+    title: Pairing-first is structural and same-tick
+    canonical_summary: >-
+      One common primary relation generates or constrains both chart blocks and
+      both transfer blocks within the same atomic tick. It is not a delayed
+      pipeline.
+  - id: ORTHAD-007
+    title: Transfer timing and directionality
+    canonical_summary: >-
+      Both directed transfer relations remain retained. Any required transfer
+      follows simultaneous chart mutation within the same tick and completes
+      before the next primitive is selected.
+  - id: ORTHAD-008
+    title: No intrinsic halt and no projection inside recurrence
+    canonical_summary: >-
+      There is no intrinsic halt rule. External observation of an exact retained
+      prefix is outside the recurrence and cannot halt, alter, choose, or feed
+      back.
+  - id: ORTHAD-009
+    title: Exact QBL law and history
+    canonical_summary: >-
+      B/Q/L only; B>Q>L is reevaluated after every step; exact W is retained; no
+      RST, fixed window, clock, cadence, or external word replaces it.
+  - id: ORTHAD-010A
+    title: Recovered local active-axis kernel
+    canonical_summary: >-
+      B:a->a*u/(u+v); Q:a->i*a; historical L shorthand latches the completed
+      entry and opens an identity-valued active slot. This is local legacy
+      mathematics.
+  - id: ORTHAD-010B
+    title: Modern Orthad L behavior
+    canonical_summary: >-
+      L retains old structure and appends one active structural direction to the
+      primary relation, both charts, and both transfer blocks. Exact block
+      values remain part of the pairing construction.
+  - id: ORTHAD-011
+    title: Accepted primary-pairing recurrence
+    canonical_summary: >-
+      The primary-pairing recurrence generating the common primary relation,
+      both chart blocks, both transfer blocks, and the L extension is accepted
+      (v19-v22 arc). Full chart/transfer maps are verified at finite
+      checkpoints; the billion-tick record verifies selection, growth, and
+      cardinality only. Remaining targets are downstream.
+  - id: ORTHAD-012
+    title: Analogies do not become law
+    canonical_summary: >-
+      Archives and inspiration may recover mechanisms and constraints but cannot
+      override active rules or create new semantic obligations without user
+      ratification.
+  - id: ORTHAD-013
+    title: Internal generativity and derivational closure
+    canonical: |-
+      Every component claimed to belong to the retained lifted state must be
+      constructed autonomously by the internal QBL evolution from:
+
+      - the lawful initial primitive state;
+      - the exact self-selected QBL word;
+      - the previously retained lifted state.
+
+      This requirement includes the Orthad seed, carrier, primary relation, both
+      chart states, both directed transfer blocks, structural extensions at `L`,
+      and every cocycle, holonomy, gauge, FQM, or Weil structure claimed to arise
+      from them.
+
+      No external reference, analogy, known mathematical object, target output,
+      operator bank, candidate search, ranking process, fitting procedure, or
+      projected observation may supply, select, seed, repair, or alter an internal
+      component.
+
+      External mathematics may identify, describe, constrain, test, or validate a
+      structure after that structure has been internally generated. Such inspection
+      remains outside retained recurrence and cannot feed back into it.
+
+      Agreement with a known mathematical object establishes identification only.
+      It does not establish internal derivation.

@@ -1,0 +1,3 @@
+PASS: cross-cell coordination is version-guarded, staged, and atomic
+PASS: coordination IDs are scoped evidence, not a global simulation tick
+PASS: coordinator admits work but never selects or dispatches B/Q/L

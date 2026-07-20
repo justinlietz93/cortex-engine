@@ -1,0 +1,2 @@
+Cargo and rustc are not installed in the packaging environment.
+The CP10 Rust crates are source-complete but require target compilation.
