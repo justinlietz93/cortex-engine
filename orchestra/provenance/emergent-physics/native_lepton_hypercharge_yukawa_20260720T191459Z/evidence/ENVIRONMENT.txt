@@ -1,0 +1,5 @@
+python: Python 3.13.5
+numpy: 2.3.5
+sympy: 1.14.0
+matplotlib: 3.10.8
+platform: Linux 49b4345ba6be 4.4.0 #1 SMP Sun Jan 10 15:06:54 PST 2016 x86_64 GNU/Linux

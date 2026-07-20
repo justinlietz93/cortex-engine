@@ -1,0 +1,8 @@
+# Source hashes
+
+- `CF08_Spinor_Emergence.pdf`  `fddbb9c6c391a6bab8a07b6e71ef7ce9cd9cee47d853693e7ed0df62922fb924`
+- `CF13_Pi_Transcendence_Chirality_and_NN_Obstruction.pdf`  `0cdd739abd97c3edd438a2c002391338f4623eaf2c4c151ce64cfe01d42435c1`
+- `CF15_Noethers_Theorem_as_Invariant_Articulation.pdf`  `324d407fa7cf746f37cdf327683c2e12e1521e18eb97281f808e6edec4e542db`
+- `CF16_Electroweak_Numeric_Patched.pdf`  `d3398f6a921910d3c098bd0b5bf68162124f76a37d060cfdb1594bca978fa893`
+- `native_operator_closure_20260720T174114Z.zip`  `670174909d9cf78bc88ea9040d5a446b95eb99b87edb3b837c496e78b8c39915`
+- `cortex_OI-7.5_20260720T141533Z.zip`  `05e5d71236bd3cc27c70061dfc3b0b9956b5bc8683c7cd3833abf2fa1415b6a7`

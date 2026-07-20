@@ -1,0 +1,27 @@
+{
+  "cf16_order_parameter_hypercharge": 1,
+  "charge_conjugate_representation": {
+    "left_doublet_Qem": [
+      1,
+      0
+    ],
+    "left_doublet_hypercharge": 1,
+    "right_singlet_Qem": 1,
+    "right_singlet_hypercharge": 2
+  },
+  "left_doublet_Qem": [
+    0,
+    -1
+  ],
+  "left_doublet_T3": [
+    "+1/2",
+    "-1/2"
+  ],
+  "left_doublet_hypercharge": -1,
+  "orientation_unit_residual": 0,
+  "right_electron_Qem": -1,
+  "right_electron_singlet_hypercharge": -2,
+  "runtime_wall_orientation": -1,
+  "yukawa_hypercharge_residual": 0,
+  "yukawa_term": "bar(L) Phi e_R"
+}

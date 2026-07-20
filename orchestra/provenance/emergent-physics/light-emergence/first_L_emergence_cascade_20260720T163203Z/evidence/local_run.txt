@@ -1,0 +1,15 @@
+{
+  "all_gates_pass": true,
+  "first_L_opens_interface": true,
+  "first_completed_kink_at": 45,
+  "permanent_kink_count": 1,
+  "topological_index": "1",
+  "Q_is_J_descendant": true,
+  "B_is_M_descendant": true,
+  "contact_nondegenerate": true,
+  "wall_chiral_zero_mode": true,
+  "wall_mode_chirality": -0.9999999999999988,
+  "far_partner_separated": true,
+  "dispersion_r2": 1.0,
+  "GW_residual_inf": 1.8959894177428376e-14
+}

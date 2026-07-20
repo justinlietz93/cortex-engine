@@ -1,0 +1,30 @@
+{
+  "L_indices_through_11_layers": [
+    15,
+    45,
+    103,
+    220,
+    455,
+    923,
+    1860,
+    3735,
+    7483,
+    14980,
+    29974
+  ],
+  "calibrated_large_R_fit_intercept": -0.0790579310620418,
+  "calibrated_large_R_fit_slope": 1.5531043516596985,
+  "calibrated_relative_L2_fit_error": 0.0014466325800753608,
+  "color_weighted_asymptotic_tension": 1.5610938576665823,
+  "conclusion": "Compensating SU(3) burdens have an exact connected width-one host-lift current with zero interior divergence and linear retained cost. The runtime cross-relation calibration converges to a positive algebraic tension fixed by the B/Fibonacci limit.",
+  "exact_path_cost_law": "F_index(R) = (4/3) R",
+  "exact_path_gauss_max_residual": 0.0,
+  "extrapolated_density": 1.1708221533163456,
+  "extrapolated_relative_error": 1.5032761805204262e-06,
+  "fundamental_color_casimir": 1.3333333333333333,
+  "native_relation_density_limit": 1.1708203932499368,
+  "native_relation_density_limit_exact_form": "1/(1-phi^-4) = 1/2 + 3*sqrt(5)/10",
+  "negative_control_direct_jump": "If nonlocal direct jumps are admitted, the normalized endpoint cost is O(1) rather than O(R); the linear law is specifically the retained sequential L-handoff branch.",
+  "support_connected": true,
+  "transverse_width_in_host_lift_edges": 1
+}

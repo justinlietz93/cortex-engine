@@ -1,0 +1,67 @@
+OI-7.5 delivery-environment validation
+Date: 2026-07-20
+
+==> Shell syntax
+PASS: shell syntax
+
+==> Python syntax
+PASS: Python syntax
+
+==> Package and exact-oracle tests
+test_accepted_prefix_and_first_l (test_exact_oracle.ExactOracleTests.test_accepted_prefix_and_first_l) ... ok
+test_first_l_qgt_candidate_is_positive_and_curved (test_exact_oracle.ExactOracleTests.test_first_l_qgt_candidate_is_positive_and_curved) ... ok
+test_first_l_rank_and_area_transition (test_exact_oracle.ExactOracleTests.test_first_l_rank_and_area_transition) ... ok
+test_first_post_l_q_is_projectively_nontrivial (test_exact_oracle.ExactOracleTests.test_first_post_l_q_is_projectively_nontrivial) ... ok
+test_pre_l_q_is_projectively_vertical (test_exact_oracle.ExactOracleTests.test_pre_l_q_is_projectively_vertical) ... ok
+test_relation_counts_match_dual_directed_cross_structure (test_exact_oracle.ExactOracleTests.test_relation_counts_match_dual_directed_cross_structure) ... ok
+test_second_and_third_l_checkpoints (test_exact_oracle.ExactOracleTests.test_second_and_third_l_checkpoints) ... ok
+test_canonical_api_exceptions_are_narrow_and_explicit (test_oi7_2_clippy_corrections.OI72ClippyCorrectionTests.test_canonical_api_exceptions_are_narrow_and_explicit) ... ok
+test_probe_has_only_declared_numeric_instrument_exceptions (test_oi7_2_clippy_corrections.OI72ClippyCorrectionTests.test_probe_has_only_declared_numeric_instrument_exceptions) ... ok
+test_target_reported_core_patterns_are_resolved (test_oi7_2_clippy_corrections.OI72ClippyCorrectionTests.test_target_reported_core_patterns_are_resolved) ... ok
+test_cargo_lock_contains_only_workspace_packages (test_oi7_5_target_corrections.OI75TargetCorrectionTests.test_cargo_lock_contains_only_workspace_packages) ... ok
+test_dependency_surface_is_byte_identical (test_oi7_5_target_corrections.OI75TargetCorrectionTests.test_dependency_surface_is_byte_identical) ... ok
+test_new_example_corrections_add_no_lint_allowances (test_oi7_5_target_corrections.OI75TargetCorrectionTests.test_new_example_corrections_add_no_lint_allowances) ... ok
+test_oi6_example_uses_method_item (test_oi7_5_target_corrections.OI75TargetCorrectionTests.test_oi6_example_uses_method_item) ... ok
+test_oi7_example_uses_map_or_else (test_oi7_5_target_corrections.OI75TargetCorrectionTests.test_oi7_example_uses_map_or_else) ... ok
+test_prior_no_std_vec_macro_correction_is_preserved (test_oi7_5_target_corrections.OI75TargetCorrectionTests.test_prior_no_std_vec_macro_correction_is_preserved) ... ok
+test_prior_owned_query_error_disposition_is_preserved_and_narrow (test_oi7_5_target_corrections.OI75TargetCorrectionTests.test_prior_owned_query_error_disposition_is_preserved_and_narrow) ... ok
+test_validator_is_current_and_fail_fast (test_oi7_5_target_corrections.OI75TargetCorrectionTests.test_validator_is_current_and_fail_fast) ... ok
+test_actual_engine_probe_cannot_choose_a_primitive (test_package_boundaries.PackageBoundaryTests.test_actual_engine_probe_cannot_choose_a_primitive) ... ok
+test_generated_summary_refuses_light_and_particle_labels (test_package_boundaries.PackageBoundaryTests.test_generated_summary_refuses_light_and_particle_labels) ... ok
+test_notebook_has_no_file_or_network_io (test_package_boundaries.PackageBoundaryTests.test_notebook_has_no_file_or_network_io) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.013s
+
+OK
+
+==> Exact oracle
+PASS: exact oracle and all gates
+
+==> SymPy exact QGT
+PASS: SymPy exact QGT
+
+==> Figures
+PASS: 8 individual figures regenerated
+
+==> Notebook
+PASS: 7 notebook claim cells executed
+
+==> Dependency surface
+Cargo.toml: OK
+Cargo.lock: OK
+crates/cortex-port/Cargo.toml: OK
+crates/cortex-world-admission/Cargo.toml: OK
+crates/orthad-arithmetic/Cargo.toml: OK
+crates/orthad-core/Cargo.toml: OK
+crates/orthad-read-contract/Cargo.toml: OK
+PASS: zero external dependencies
+
+==> Rust source delta from OI-7.4
+PASS: only the two target-reported example files changed
+
+==> Rust target status
+NOT EXECUTED HERE: pinned Rust 1.77 target is unavailable.
+The package does not claim Rust target PASS.
+
+OI-7.5 delivery-environment validation: PASS

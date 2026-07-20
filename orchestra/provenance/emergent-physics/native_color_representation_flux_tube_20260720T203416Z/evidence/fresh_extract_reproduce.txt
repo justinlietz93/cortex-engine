@@ -1,0 +1,14 @@
+{"all_gates_pass": true, "package": "native_color_representation_flux_tube_20260720T203416Z"}
+test_algebraic_tension_identity (test_native_color_flux.NativeColorFluxTests.test_algebraic_tension_identity) ... ok
+test_canonical_index_vector_is_excess_target_kernel (test_native_color_flux.NativeColorFluxTests.test_canonical_index_vector_is_excess_target_kernel) ... ok
+test_doublet_charge_spectrum (test_native_color_flux.NativeColorFluxTests.test_doublet_charge_spectrum) ... ok
+test_endpoint_su2_is_nested (test_native_color_flux.NativeColorFluxTests.test_endpoint_su2_is_nested) ... ok
+test_flux_path_gauss_law_and_linear_cost (test_native_color_flux.NativeColorFluxTests.test_flux_path_gauss_law_and_linear_cost) ... ok
+test_package_gates_pass (test_native_color_flux.NativeColorFluxTests.test_package_gates_pass) ... ok
+test_pole_su2_commutes_with_color_su3 (test_native_color_flux.NativeColorFluxTests.test_pole_su2_commutes_with_color_su3) ... ok
+test_su3_casimir_is_singlet_plus_fundamental (test_native_color_flux.NativeColorFluxTests.test_su3_casimir_is_singlet_plus_fundamental) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.004s
+
+OK

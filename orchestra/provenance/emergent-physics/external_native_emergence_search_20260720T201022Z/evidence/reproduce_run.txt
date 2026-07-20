@@ -1,0 +1,13 @@
+{"all_gates_pass": true, "package": "external_native_emergence_search_20260720T201022Z"}
+test_B_chart_defect_index (test_native_emergence_search.NativeEmergenceTests.test_B_chart_defect_index) ... ok
+test_all_gates_pass (test_native_emergence_search.NativeEmergenceTests.test_all_gates_pass) ... ok
+test_area_cadence (test_native_emergence_search.NativeEmergenceTests.test_area_cadence) ... ok
+test_exact_L_indices (test_native_emergence_search.NativeEmergenceTests.test_exact_L_indices) ... ok
+test_first_L_chain_complex (test_native_emergence_search.NativeEmergenceTests.test_first_L_chain_complex) ... ok
+test_norm_split (test_native_emergence_search.NativeEmergenceTests.test_norm_split) ... ok
+test_symmetry_tower_results (test_native_emergence_search.NativeEmergenceTests.test_symmetry_tower_results) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.471s
+
+OK
