@@ -1,0 +1,9 @@
+{
+  "SU3_invariance_reason": "The relation operator acts identically outside the endpoint color factor, while epsilon is annihilated by every total native SU(3) generator.",
+  "color_generator_action_residual": 0.0,
+  "color_kernel_dimension": 1,
+  "combined_color_relation_ground_dimension": 1,
+  "combined_state": "epsilon_abc |a b c> tensor chi_1 tensor chi_2 tensor chi_3",
+  "fermionic_structure": "The color factor is antisymmetric. The native relation ground factor is a fixed product of the three retained chiral index lines; no external spatial ansatz is used.",
+  "relation_kernel_dimension": 1
+}

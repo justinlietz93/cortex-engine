@@ -1,0 +1,5 @@
+PASS
+Executed claim cells: 6
+Every code cell emits at least one PNG figure, a PASS/FAIL line, and numeric diagnostics.
+Notebook performs no file I/O and contains no infrastructure-only cell.
+Standalone figures are also present in figures/.

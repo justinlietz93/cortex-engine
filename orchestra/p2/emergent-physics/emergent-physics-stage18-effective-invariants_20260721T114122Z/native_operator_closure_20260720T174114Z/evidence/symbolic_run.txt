@@ -1,0 +1,29 @@
+{
+  "G_grad_sigma": [
+    "1",
+    "0"
+  ],
+  "J_grad_H": [
+    "0",
+    "1"
+  ],
+  "all_symbolic_identities_zero_or_exact": true,
+  "dH_dc_minus_omega": "0",
+  "reservoir_M_dI": [
+    "0",
+    "0",
+    "0"
+  ],
+  "reservoir_M_entropy_flow": [
+    "1",
+    "0",
+    "2*c*r/(c**2 + r + 1)**2"
+  ],
+  "two_dimensional_consequence": "M11=M12=0, so a symmetric M that preserves H cannot produce the B tangent e_c.",
+  "two_dimensional_degeneracy_solution": [
+    {
+      "m11": "0",
+      "m12": "0"
+    }
+  ]
+}

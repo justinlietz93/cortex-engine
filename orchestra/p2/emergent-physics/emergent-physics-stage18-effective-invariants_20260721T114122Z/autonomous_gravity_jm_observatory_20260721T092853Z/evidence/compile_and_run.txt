@@ -1,0 +1,8 @@
+$ clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -I /mnt/data/autonomous_gravity_jm_observatory_20260721T092853Z/engine_kernel -c /mnt/data/autonomous_gravity_jm_observatory_20260721T092853Z/engine_kernel/qbl_step_wide_v0.S -o /mnt/data/autonomous_gravity_jm_observatory_20260721T092853Z/evidence/build/qbl_step_wide_v0.o
+
+
+$ clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -I /mnt/data/autonomous_gravity_jm_observatory_20260721T092853Z/engine_kernel /mnt/data/autonomous_gravity_jm_observatory_20260721T092853Z/source/autonomous_engine_observer.c /mnt/data/autonomous_gravity_jm_observatory_20260721T092853Z/evidence/build/qbl_step_wide_v0.o -lm -o /mnt/data/autonomous_gravity_jm_observatory_20260721T092853Z/evidence/build/autonomous_engine_observer
+
+
+$ autonomous_engine_observer 5
+

@@ -1,0 +1,72 @@
+{
+  "package": "autonomous_gravity_jm_observatory_20260721T092853Z",
+  "all_gates_pass": true,
+  "engine_replay": {
+    "ticks": 455,
+    "L_indices": [
+      15,
+      45,
+      103,
+      220,
+      455
+    ],
+    "kernel": "qbl_step_wide_v0 assembly",
+    "primitive_input_exposed": false
+  },
+  "first_native_gravity_signal": {
+    "first_gravity_capable_geometry_tick": 15,
+    "first_light_tick": 17,
+    "first_post_light_closure_desynchronization_tick": 22,
+    "domain": 1,
+    "cell_index": 3,
+    "closure_durations": [
+      2,
+      2,
+      3
+    ],
+    "products": [
+      "12816",
+      "33552",
+      "229970"
+    ],
+    "multiplicative_burden_defect": {
+      "numerator": "10233665",
+      "denominator": "3908808",
+      "float": 2.61810377997589
+    },
+    "log_burden_defect": 0.9624503076401058,
+    "two_log_phi": 0.9624236501192069,
+    "difference_from_two_log_phi": 2.6657520898809572e-05
+  },
+  "jm_split": {
+    "M_over_J_by_domain": [
+      2.0,
+      1.7272727272727273,
+      1.5217391304347827,
+      1.4893617021276595,
+      1.4736842105263157
+    ],
+    "limit_log_phi_2": 1.4404200904125564,
+    "domain4_error": 0.03326412011375934,
+    "monotone_convergence": true
+  },
+  "mature_defect_scaling": {
+    "target_absolute_value": 0.9624236501192069,
+    "max_error_domains_2_to_4": 2.0905499553691698e-12,
+    "event_count": 140
+  },
+  "central_result": "One autonomous B/Q/L stream generates the light cell, the first nonuniform closure-depth defect, and the persistent Q versus B+L J/M split.",
+  "gates": {
+    "assembly_kernel_replay_completed": true,
+    "accepted_L_indices_reproduced": true,
+    "first_light_anchor_reproduced": true,
+    "first_post_light_desynchronization_is_Q22": true,
+    "first_burden_defect_nonzero": true,
+    "first_defect_exact_factor_matches": true,
+    "mature_timing_defects_converge_to_plus_minus_two_log_phi": true,
+    "jm_ratio_errors_strictly_decrease": true,
+    "jm_ratio_domain4_within_0_034_of_limit": true,
+    "engine_source_unchanged": true,
+    "primitive_input_not_exposed": true
+  }
+}

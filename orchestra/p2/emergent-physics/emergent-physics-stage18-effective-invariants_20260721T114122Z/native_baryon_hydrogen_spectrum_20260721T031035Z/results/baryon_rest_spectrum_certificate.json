@@ -1,0 +1,35 @@
+{
+  "S3_symmetry_max_residual": 3.3788072872954577e-16,
+  "baryon_rest_mass": 4.415791491490028,
+  "coincident_probability": 0.130815095002275,
+  "color_tension": 1.5610938576665823,
+  "first_ten_relative_energies": [
+    3.626439274113701,
+    6.133462946181608,
+    6.133462946181621,
+    7.73045068562732,
+    8.146727787315502,
+    8.1467277873156,
+    9.468507647033064,
+    9.468507647033066,
+    9.709495250280124,
+    10.158003109190085
+  ],
+  "mean_outer_span": 1.456299482558749,
+  "no_free_coefficients": true,
+  "operator": "H_rel = kappa_q Delta_hex + sigma_C outer_span; M_B = 3 m0 + min spectrum",
+  "pair_mean_separations": [
+    0.9708663217058328,
+    0.9708663217058326,
+    0.9708663217058328
+  ],
+  "pair_rms_separations": [
+    1.3149350492080543,
+    1.314935049208054,
+    1.314935049208054
+  ],
+  "quark_unit_normal_mass": 0.2631174057921088,
+  "quark_wilson_curvature": 2.40029237516523,
+  "relative_ground_energy": 3.626439274113701,
+  "rms_outer_span": 1.736138082679784
+}

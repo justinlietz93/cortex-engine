@@ -1,0 +1,13 @@
+Cortex Native Emergence Search I
+
+All 6 research gates: PASS
+All 7 independent tests: PASS
+
+Primary exact findings:
+- L15: 65 nonzero relation cycles and 65 independent area faces; H1=H2=0.
+- Every nontrivial B event: chart-refinement chiral index = 1.
+- Q covariance and chiral anticommutator residuals: exactly 0.
+- Endpoint SU(N) generator counts: 3 at L103, 8 at L220, 15 at L455.
+- L220 central pattern: diag(-1, 1/3, 1/3, 1/3).
+
+Read NATIVE_EMERGENCE_SEARCH_REPORT.md.

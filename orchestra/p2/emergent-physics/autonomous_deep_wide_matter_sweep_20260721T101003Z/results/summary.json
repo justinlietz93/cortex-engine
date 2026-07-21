@@ -1,0 +1,244 @@
+{
+  "run": {
+    "ticks": 29974,
+    "completed_layers": 11,
+    "elapsed_seconds": 8.68132758140564,
+    "L_ticks": [
+      15,
+      45,
+      103,
+      220,
+      455,
+      923,
+      1860,
+      3735,
+      7483,
+      14980,
+      29974
+    ],
+    "total_points": 17714,
+    "deepest_layer_points": 8852
+  },
+  "prediction_results": {
+    "P1": {
+      "pass": true,
+      "observed_L": [
+        15,
+        45,
+        103,
+        220,
+        455,
+        923,
+        1860,
+        3735,
+        7483,
+        14980,
+        29974
+      ],
+      "retention_all_pass": true
+    },
+    "P2": {
+      "pass": true,
+      "layers": 11
+    },
+    "P3": {
+      "pass": true,
+      "max_gap_relative_error_deep": 0.00802579323881363,
+      "sqrt_n_radius_relative_std": 0.002056502147617285
+    },
+    "P4": {
+      "pass": "True",
+      "final_host": {
+        "completed_count": 11,
+        "L_tick": 29974,
+        "plus_i_singletons": 1,
+        "minus_i_block": 10,
+        "nested_su_capacity": 10,
+        "triplet_subsets": 120,
+        "disjoint_triplet_capacity": 3,
+        "residual_after_max_disjoint_triplets": 1
+      }
+    },
+    "P5": {
+      "pass": true,
+      "final_density": 1.170426081330553,
+      "final_error": 0.0003943119193838829
+    },
+    "P6": {
+      "pass": true,
+      "final_ratio": 1.440826957512616,
+      "final_error": 0.0004068671000596602
+    },
+    "P7": {
+      "pass": true,
+      "affine_controls_zero": true,
+      "nonzero_generated_plaquettes": 6118,
+      "total_plaquettes": 6118,
+      "mean_abs_defect_with_cadence_change": 1.3518324411559486,
+      "mean_abs_defect_without_cadence_change": 1.9248473586142538
+    },
+    "P8": {
+      "pass": true,
+      "L1860_disjoint_triplets": 2,
+      "L29974_disjoint_triplets": 3
+    },
+    "P9": {
+      "pass": true,
+      "contiguous_triplet_count": 8,
+      "negative_cross_minus_internal_pairs": 1260,
+      "best_pair": {
+        "triplet_a": "2-3-6",
+        "triplet_b": "1-4-5",
+        "hierarchy_gap": 0,
+        "cross_density_mean": 1.141936470414976,
+        "internal_density_mean": 1.149356933183672,
+        "cross_minus_internal": -0.007420462768696012
+      },
+      "scope": "candidate only; no nuclear closure without separated-threshold and breakup-gap certificate"
+    },
+    "P10": {
+      "pass": false,
+      "plus_i_singletons": 1,
+      "disjoint_triplet_capacity": 3,
+      "scope": "strict endpoint-bundle neutral-center capacity; other native localization channels require separate recognition"
+    }
+  },
+  "prediction_pass_count": 7,
+  "prediction_total": 10,
+  "strict_closures": {
+    "deep_recurrence_retention": true,
+    "deep_chiral_index_tower": true,
+    "endpoint_host_tower": "True",
+    "full_2d_burden_plaquette_nonzero": true,
+    "repeated_color_triplet_capacity": true,
+    "multi_baryon_candidate_only": true,
+    "repeated_neutral_atomic_centers": false,
+    "separated_multi_baryon_binding": false
+  },
+  "scope_note": "The run closes structural recurrence, deep retention, index-tower, relation-energy, J/M, and two-dimensional burden-plaquette results. Multi-baryon and atomic/molecular claims remain at candidate or capacity status unless their strict native energy gates pass.",
+  "prediction_status_counts": {
+    "PASS": 7,
+    "PARTIAL": 2,
+    "FAIL": 1
+  },
+  "prediction_partial_count": 2,
+  "prediction_fail_count": 1,
+  "prediction_results_final": {
+    "P1": {
+      "status": "PASS",
+      "raw_metrics": {
+        "pass": true,
+        "observed_L": [
+          15,
+          45,
+          103,
+          220,
+          455,
+          923,
+          1860,
+          3735,
+          7483,
+          14980,
+          29974
+        ],
+        "retention_all_pass": true
+      }
+    },
+    "P2": {
+      "status": "PASS",
+      "raw_metrics": {
+        "pass": true,
+        "layers": 11
+      }
+    },
+    "P3": {
+      "status": "PASS",
+      "raw_metrics": {
+        "pass": true,
+        "max_gap_relative_error_deep": 0.00802579323881363,
+        "sqrt_n_radius_relative_std": 0.002056502147617285
+      }
+    },
+    "P4": {
+      "status": "PASS",
+      "raw_metrics": {
+        "pass": "True",
+        "final_host": {
+          "completed_count": 11,
+          "L_tick": 29974,
+          "plus_i_singletons": 1,
+          "minus_i_block": 10,
+          "nested_su_capacity": 10,
+          "triplet_subsets": 120,
+          "disjoint_triplet_capacity": 3,
+          "residual_after_max_disjoint_triplets": 1
+        }
+      }
+    },
+    "P5": {
+      "status": "PASS",
+      "raw_metrics": {
+        "pass": true,
+        "final_density": 1.170426081330553,
+        "final_error": 0.0003943119193838829
+      }
+    },
+    "P6": {
+      "status": "PASS",
+      "raw_metrics": {
+        "pass": true,
+        "final_ratio": 1.440826957512616,
+        "final_error": 0.0004068671000596602
+      }
+    },
+    "P7": {
+      "status": "PARTIAL",
+      "raw_metrics": {
+        "pass": true,
+        "affine_controls_zero": true,
+        "nonzero_generated_plaquettes": 6118,
+        "total_plaquettes": 6118,
+        "mean_abs_defect_with_cadence_change": 1.3518324411559486,
+        "mean_abs_defect_without_cadence_change": 1.9248473586142538
+      },
+      "assessment": "The 2D generated burden plaquette is exact-nonunit on all 6118 tested cells and affine controls vanish exactly. The defect is pervasive across the nonaffine burden field rather than localized specifically to cadence changes. The two largest defects do coincide with cadence changes, but cadence-change cells do not have the larger mean defect."
+    },
+    "P8": {
+      "status": "PASS",
+      "raw_metrics": {
+        "pass": true,
+        "L1860_disjoint_triplets": 2,
+        "L29974_disjoint_triplets": 3
+      }
+    },
+    "P9": {
+      "status": "PARTIAL",
+      "raw_metrics": {
+        "pass": true,
+        "contiguous_triplet_count": 8,
+        "negative_cross_minus_internal_pairs": 1260,
+        "best_pair": {
+          "triplet_a": "2-3-6",
+          "triplet_b": "1-4-5",
+          "hierarchy_gap": 0,
+          "cross_density_mean": 1.141936470414976,
+          "internal_density_mean": 1.149356933183672,
+          "cross_minus_internal": -0.007420462768696012
+        },
+        "scope": "candidate only; no nuclear closure without separated-threshold and breakup-gap certificate"
+      },
+      "assessment": "8 distinct contiguous triplet clusters occur and the endpoint tower supports three disjoint triplets. However, among 84 spatially separated triplet pairs, 0 have cross density below their internal-density baseline. The negative cross-minus-internal cases are interleaved repartitions of the same six-layer block, so they are gauge-sector regroupings, not separated two-baryon binding."
+    },
+    "P10": {
+      "status": "FAIL",
+      "raw_metrics": {
+        "pass": false,
+        "plus_i_singletons": 1,
+        "disjoint_triplet_capacity": 3,
+        "scope": "strict endpoint-bundle neutral-center capacity; other native localization channels require separate recognition"
+      },
+      "assessment": "The endpoint index bundle still has one +i singleton and ten -i lines. It creates repeated color-triplet capacity but not two independent neutral atomic centers in this recognition channel."
+    }
+  },
+  "gravity_scope": "Exact 2D CF12 burden-carrier plaquette over generated domain/local-Q coordinates; full P/Omega/T relational transport plaquette remains a separate extraction."
+}

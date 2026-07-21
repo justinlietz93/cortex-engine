@@ -1,0 +1,21 @@
+{
+  "claim_cells": 13,
+  "statuses": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "FAIL",
+    "PASS",
+    "FAIL",
+    "FAIL"
+  ],
+  "pass": 10,
+  "fail": 3,
+  "no_io": true
+}

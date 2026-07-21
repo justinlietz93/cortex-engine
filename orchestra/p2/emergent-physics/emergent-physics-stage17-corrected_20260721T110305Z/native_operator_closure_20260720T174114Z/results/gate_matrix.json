@@ -1,0 +1,77 @@
+[
+  {
+    "evidence": {
+      "qgt_finite_difference_max_residual": 2.6995128354911913e-11,
+      "random_rephase_max_phase_residual": 3.447760790921536e-16,
+      "smallest_plaquette_curvature_error": 0.0004124053900734226
+    },
+    "gate": "G1_native_CF09_connection_and_curvature",
+    "status": "PASS"
+  },
+  {
+    "evidence": {
+      "max_flow_residual": 0.0
+    },
+    "gate": "G2_Q_is_J_flow",
+    "status": "PASS"
+  },
+  {
+    "evidence": {
+      "BL_M_degeneracy_max_residual": 0.0,
+      "BL_M_flow_max_residual": 1.1443916996305594e-16,
+      "B_unprojected_metric_flow_max_residual": 0.0,
+      "two_coordinate_B_as_full_M": "PROVED_IMPOSSIBLE_WITH_SAME_Q_GENERATOR"
+    },
+    "gate": "G3_B_metric_and_BL_full_M",
+    "status": "PASS"
+  },
+  {
+    "evidence": {
+      "max_GW_residual": 3.4348005367102834e-14,
+      "max_chirality_error": 1.887379141862766e-15,
+      "max_wall_zero_energy": 3.926945231805455e-17
+    },
+    "gate": "G4_native_CF08_Dirac_and_GW",
+    "status": "PASS"
+  },
+  {
+    "evidence": {
+      "eigenvalues": [
+        0.0,
+        120.65862977454688
+      ],
+      "normal_residual": 0.0,
+      "rank": 1,
+      "tangent_residual": 2.6774007202322445e-15
+    },
+    "gate": "G5_native_L103_interface_normal_operator",
+    "status": "PASS"
+  },
+  {
+    "evidence": {
+      "host_orthogonality_residual": 4.914616061301387e-24,
+      "su2_commutator_residual": 0.0
+    },
+    "gate": "G6_native_two_mode_SU2_host",
+    "status": "PASS"
+  },
+  {
+    "evidence": {
+      "CF16_order_parameter_charge_generator": "derived on native host",
+      "direct_L45_wall_primitive_Q_weight": 4.5034126361985865e-33,
+      "native_phase_generator": "derived",
+      "specific_lepton_hypercharge": "not fixed by first-L geometry"
+    },
+    "gate": "G7_absolute_matter_charge_from_first_L_only",
+    "status": "NOT_CLOSED"
+  },
+  {
+    "evidence": {
+      "electron_Yukawa_scale": "not fixed by CF08/CF16 geometry",
+      "interface_stiffness": 60.32931488727344,
+      "normal_mass_projector": "derived"
+    },
+    "gate": "G8_numerical_electron_mass_scale",
+    "status": "NOT_CLOSED"
+  }
+]

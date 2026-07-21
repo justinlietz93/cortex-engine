@@ -1,0 +1,98 @@
+{
+  "all_generic_ranks_equal_n_minus_2": true,
+  "all_source_nullities_two": true,
+  "all_symbolic_excess_residuals_zero": true,
+  "all_target_nullities_three": true,
+  "baryon_pair_correlations": [
+    "-2/3",
+    "-2/3",
+    "-2/3"
+  ],
+  "color_singlet_generator_actions_zero": true,
+  "color_singlet_kernel_dimension": 1,
+  "defect_checks": [
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 1,
+      "n": 3,
+      "rank_generic": 1,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 2,
+      "n": 4,
+      "rank_generic": 2,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 3,
+      "n": 5,
+      "rank_generic": 3,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 4,
+      "n": 6,
+      "rank_generic": 4,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 5,
+      "n": 7,
+      "rank_generic": 5,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 6,
+      "n": 8,
+      "rank_generic": 6,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 7,
+      "n": 9,
+      "rank_generic": 7,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 8,
+      "n": 10,
+      "rank_generic": 8,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 9,
+      "n": 11,
+      "rank_generic": 9,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 10,
+      "n": 12,
+      "rank_generic": 10,
+      "source_nullity": 2,
+      "target_nullity": 3
+    }
+  ],
+  "kronecker_sum_kernel_rule": "dim ker(K1 boxplus K2 boxplus K3) = product dim ker(Ka) for positive-semidefinite Ka",
+  "kronecker_sum_result_for_chiral_interiors": 1,
+  "status": true
+}

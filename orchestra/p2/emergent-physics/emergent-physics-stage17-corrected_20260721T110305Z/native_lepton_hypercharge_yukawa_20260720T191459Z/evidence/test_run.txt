@@ -1,0 +1,16 @@
+test_exact_yukawa (test_native_lepton_closure.NativeLeptonClosureTests.test_exact_yukawa) ... ok
+test_exact_zero_modes_and_chirality (test_native_lepton_closure.NativeLeptonClosureTests.test_exact_zero_modes_and_chirality) ... ok
+test_result_gate_matrix (test_native_lepton_closure.NativeLeptonClosureTests.test_result_gate_matrix) ... ok
+test_runtime_l_indices (test_native_lepton_closure.NativeLeptonClosureTests.test_runtime_l_indices) ... ok
+test_runtime_normal_operator (test_native_lepton_closure.NativeLeptonClosureTests.test_runtime_normal_operator) ... ok
+test_summary (test_native_lepton_closure.NativeLeptonClosureTests.test_summary) ... ok
+test_unique_hypercharge_solution (test_native_lepton_closure.NativeLeptonClosureTests.test_unique_hypercharge_solution) ... ok
+test_figures_present (test_package_results.PackageResultsTests.test_figures_present) ... ok
+test_independent_symbolic_audit (test_package_results.PackageResultsTests.test_independent_symbolic_audit) ... ok
+test_no_tick_as_time (test_package_results.PackageResultsTests.test_no_tick_as_time) ... ok
+test_rephase_trials (test_package_results.PackageResultsTests.test_rephase_trials) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests
+
+OK

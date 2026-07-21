@@ -1,0 +1,19 @@
+{
+  "experiment": "OI-8 native area-bi-form gauge extraction",
+  "input": "exact Cortex Engine states and relation grid beginning at first L",
+  "no_external_coordinates": true,
+  "no_operator_steering": true,
+  "construction": [
+    "enumerate exact nonzero oriented first-L triangles",
+    "construct pair-of-area observables from native relation labels",
+    "measure native B/Q/L changes",
+    "test pair antisymmetry and pair-exchange symmetry",
+    "test cyclic and Bianchi identities",
+    "extract generalized electric and magnetic sectors",
+    "test Gauss constraints on retained closed structures",
+    "compute positive energy and Poynting-like interface transfer",
+    "contract the area-bi-form sector to the CF09 U(1) curvature"
+  ],
+  "primary_pass_condition": "the native contraction of the area-bi-form field reproduces the measured CF09 Omega_cphi while the uncontracted field obeys the bi-form symmetry and closure laws",
+  "matter_pass_condition": "retained closed defects obey generalized Gauss constraints and carry conserved string/dipole charges"
+}

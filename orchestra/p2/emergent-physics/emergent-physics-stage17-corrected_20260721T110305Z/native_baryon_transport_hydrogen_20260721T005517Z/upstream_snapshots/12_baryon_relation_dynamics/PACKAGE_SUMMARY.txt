@@ -1,0 +1,8 @@
+Native baryon relation dynamics
+
+The full retained B/chart operator already supplies the baryon internal relation dynamics. At L220 the three color lines carry unique chiral excess profiles of dimensions 20, 36, and 71. Their positive Kronecker-sum operator has one ground line and first gap 0.0018917271634913992. Combined with the unique epsilon color singlet, the complete internal ground state is one-dimensional. Its native RMS radius is 0.10294554438931273. Removing the relation operator restores the artificial flattened degeneracy 42228.
+
+8/8 research gates passed.
+11/11 tests passed.
+Independent SymPy audit passed.
+Cortex Engine source unchanged.

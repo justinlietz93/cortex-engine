@@ -1,0 +1,27 @@
+{
+  "starting_research_ledger": {
+    "path": "upstream_snapshots/STARTING_RESEARCH_LEDGER.md",
+    "sha256": "11aa941bbd1b2db81990fcc68624b763686ef4bc9b92d070617c17653830519f",
+    "bytes": 10859
+  },
+  "assembly_primitive_events": {
+    "path": "upstream_snapshots/assembly_primitive_events_through_L455.csv",
+    "sha256": "687f09b3f8905d871f20ff8423b81f76ee0153321657ad17cb90cfad59645292",
+    "bytes": 62313
+  },
+  "assembly_kernel": {
+    "path": "upstream_snapshots/qbl_step_wide_v0.S",
+    "sha256": "4b09ba67f0422ea08a6aec3afc332c15c4132207672ec0c6cc93272cdf8e8d3b",
+    "bytes": 15038
+  },
+  "assembly_header": {
+    "path": "upstream_snapshots/qbl_wide_v0.h",
+    "sha256": "2fa4fc2faba292c1a111197d8f7261b28d2d10cb9dbc766e9830158d08161e68",
+    "bytes": 2524
+  },
+  "accepted_recurrence_source": {
+    "path": "upstream_snapshots/accepted_native_color_flux_recurrence.py",
+    "sha256": "ba07c4f2504c28896e3a63ddde74a999684643a6de214cc3edf2df2f14b475ee",
+    "bytes": 32563
+  }
+}

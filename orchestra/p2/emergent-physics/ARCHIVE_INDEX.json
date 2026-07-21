@@ -23,12 +23,32 @@
       "status": "accepted-current-result"
     }
   },
+  "active_program": {
+    "authority": "RESEARCH_LEDGER.md",
+    "engine_steering": false,
+    "name": "Autonomous Matter Hierarchy Sweep",
+    "scope": [
+      "nuclei",
+      "elements",
+      "molecules",
+      "atomic spectra",
+      "gravity",
+      "J/M dark-sector quotients",
+      "collective and cosmological structure",
+      "CF stack correspondence"
+    ]
+  },
   "archive": "emergent-physics",
   "atomic_frontier": [
     "complete atom-field custody through additional actual L handoffs: recoil partition, reabsorption, revival, centroid and width stabilization",
     "orientation-sensitive Orthad spectra: baryon spin-energy separation, fine structure, hyperfine structure, helicity and angular-momentum custody",
     "autonomous generation of a second distinct hydrogen closure followed by native cross-atom relation readout"
   ],
+  "authority": {
+    "machine_files": "generated mirrors only",
+    "package_bodies": "evidence authority",
+    "single_source": "RESEARCH_LEDGER.md"
+  },
   "constructive_custody": {
     "closure_role": "read-only recognition predicate",
     "joint_relation_source": "Orthad common primary relation, dual charts, cross-layer blocks, and directed transfers",
@@ -44,21 +64,9 @@
     "ratio_limit": "log_phi(2)"
   },
   "entry_points": [
-    "autonomous_gravity_jm_observatory_20260721T092853Z/AUTONOMOUS_GRAVITY_JM_OBSERVATORY_REPORT.md",
-    "GRAVITY_LIGHT_NATIVE_MECHANISM.md",
-    "CURRENT_STAGE.md",
-    "CURRENT_CANON.md",
-    "HYDROGEN_BOUND_STATE_CLOSURE.md",
-    "LEDGER_UPDATE_REPORT.md",
-    "LEDGER_CUSTODY_CORRECTION_REPORT.md",
-    "RESEARCH_POSITION_MATRIX.md",
-    "LEDGER_CUSTODY_RULE.md",
-    "RESEARCH_HISTORY_LEDGER.md",
-    "SUPERSESSION_LEDGER.md",
-    "ARCHIVE_HISTORY_LEDGER.json",
-    "LATEST_PACKAGE.txt",
-    "ARCHIVE_VALIDATION_STATUS.txt",
-    "ARCHIVE_MANIFEST_SHA256.txt"
+    "RESEARCH_LEDGER.md",
+    "NEXT_EXECUTION_BRIEF.md",
+    "LEDGER_CUSTODY_RULE.md"
   ],
   "gravity_status": {
     "first_capable_geometry_tick": 15,

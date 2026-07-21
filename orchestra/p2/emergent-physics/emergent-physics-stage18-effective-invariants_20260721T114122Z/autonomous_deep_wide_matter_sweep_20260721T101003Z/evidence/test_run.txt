@@ -1,0 +1,18 @@
+test_assembly_overlap (test_results.DeepWideSweepTests.test_assembly_overlap) ... ok
+test_burden_plaquette (test_results.DeepWideSweepTests.test_burden_plaquette) ... ok
+test_deep_l_schedule (test_results.DeepWideSweepTests.test_deep_l_schedule) ... ok
+test_exact_layer_binary_header (test_results.DeepWideSweepTests.test_exact_layer_binary_header) ... ok
+test_gap_and_radius_scaling (test_results.DeepWideSweepTests.test_gap_and_radius_scaling) ... ok
+test_jm_convergence (test_results.DeepWideSweepTests.test_jm_convergence) ... ok
+test_notebook (test_results.DeepWideSweepTests.test_notebook) ... ok
+test_prediction_assessment (test_results.DeepWideSweepTests.test_prediction_assessment) ... ok
+test_preregistration_hash (test_results.DeepWideSweepTests.test_preregistration_hash) ... ok
+test_relation_density (test_results.DeepWideSweepTests.test_relation_density) ... ok
+test_retention (test_results.DeepWideSweepTests.test_retention) ... ok
+test_singleton_multiplicity (test_results.DeepWideSweepTests.test_singleton_multiplicity) ... ok
+test_triplet_capacity_without_separated_binding (test_results.DeepWideSweepTests.test_triplet_capacity_without_separated_binding) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.038s
+
+OK

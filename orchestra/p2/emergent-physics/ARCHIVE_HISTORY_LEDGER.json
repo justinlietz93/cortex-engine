@@ -22,6 +22,10 @@
     "orientation-sensitive Orthad spectra: baryon spin-energy separation, fine structure, hyperfine structure, helicity and angular-momentum custody",
     "autonomous generation of a second distinct hydrogen closure followed by readout of the existing Orthad cross-atom relation"
   ],
+  "authority": {
+    "source": "RESEARCH_LEDGER.md",
+    "status": "generated machine mirror"
+  },
   "authority_scopes": {
     "native_baryon_hydrogen_spectrum_20260721T031035Z": "Stage 13 precision spectrum/radiative audit plus Stage 14 spin-flavor representation audit",
     "native_baryon_transport_hydrogen_20260721T005517Z": "Stage 13 hydrogen structural binding, baryon custody, leading spectrum, and packet resonance",

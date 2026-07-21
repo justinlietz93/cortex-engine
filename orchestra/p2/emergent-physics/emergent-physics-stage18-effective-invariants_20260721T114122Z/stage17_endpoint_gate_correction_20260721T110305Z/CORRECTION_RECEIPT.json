@@ -1,0 +1,15 @@
+{
+  "corrected_package": "autonomous_deep_wide_matter_sweep_20260721T101003Z",
+  "withdrawn_prediction": "P10",
+  "old_status": "FAIL",
+  "new_status": "INVALID GATE / NOT EVALUATED",
+  "ignored_accepted_authority": "four_predeep_closure_20260720T171644Z",
+  "accepted_modes": {
+    "L45": "first charged chiral wall mode",
+    "L103_overlap": 2.053e-07,
+    "L220_overlap": 2.349e-15,
+    "exchange_phase": -0.9999999999999998,
+    "same_mode_exterior_norm": 0
+  },
+  "reason": "The Stage 17 gate counted only the terminal endpoint bundle and inferred a statement about the complete cumulative retained Orthad."
+}

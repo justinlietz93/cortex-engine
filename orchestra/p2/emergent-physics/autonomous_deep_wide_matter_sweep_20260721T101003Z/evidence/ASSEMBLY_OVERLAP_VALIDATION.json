@@ -1,0 +1,9 @@
+{
+  "ticks": 455,
+  "assembly_word_sha256": "9804aae325857108eddc427404b80bf8d702a1d2044e920dcd8249a993d89a2a",
+  "reference_word_sha256": "9804aae325857108eddc427404b80bf8d702a1d2044e920dcd8249a993d89a2a",
+  "word_match": true,
+  "all_state_fields_match": true,
+  "mismatch_count": 0,
+  "scope": "assembly kernel overlap through L455; exact unbounded recurrence continues beyond this fixed-limb range"
+}

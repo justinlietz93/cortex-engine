@@ -1,0 +1,118 @@
+{
+  "CF09_field_energy": 0.027598790754611767,
+  "CF09_field_energy_exact": "3072185902798434926363882241289716706846170080266282991333841346560000/111315960547476941772425071501736139123241808123806298756354351607702481",
+  "CF09_field_strength": -0.16612883781755583,
+  "CF09_field_strength_exact": "-55427302864188105164696642939078400/333640465992176886859347376649636809",
+  "L_event_growth": [
+    {
+      "area_energy": 12.249270831284795,
+      "area_energy_exact": "33716112482821927/2752499552602800",
+      "area_form_span_rank": 1,
+      "causal_index": 15,
+      "cycle_deficiency": 1,
+      "cycle_dimension": 66,
+      "domain_after": 1,
+      "duplicate_coordinate_pair_count": 1,
+      "edge_count": 78,
+      "layer_sizes": "11;2",
+      "nonzero_triangle_count": 65,
+      "triangle_boundary_rank": 65,
+      "vertex_count": 13
+    },
+    {
+      "area_energy": 78.49598283259316,
+      "area_energy_exact": "984514561446885137994254200873626857686626671098717984669262442163549645395558880500588956794824907586886718123/12542228607373960586714019328273336442398144446788498204057983990672724691176372159026898477129706358675672320",
+      "area_form_span_rank": 1,
+      "causal_index": 45,
+      "cycle_deficiency": 3,
+      "cycle_dimension": 496,
+      "domain_after": 2,
+      "duplicate_coordinate_pair_count": 3,
+      "edge_count": 528,
+      "layer_sizes": "11;20;2",
+      "nonzero_triangle_count": 493,
+      "triangle_boundary_rank": 493,
+      "vertex_count": 33
+    },
+    {
+      "area_energy": 244.33301633988074,
+      "area_energy_exact": "226153153767757045424071760897910765272171364547293996690425436837817691077009313735845071304594711346772063774573829682361367822410764955830102453073631635188894567246172790968120539850952422141357643120524390565903259980193809710537615836204300187547535968801497365242597050026100478401582711613271585453506420378058002091785882122719201270009866163684339609698647728369250673232312723994315222070896721774007579690248668872573604177584107047447212651082875471855954032839196918038410875340893589046647303706361/925593917496461040764766924772473376937062422246081405458115345635780045674331147488005252323616870098098925696224970565748021823470318566453668418587419205153629507031567028118872170495328767376781601434882781612025448174596506516291402523316974720399750967987071838248306477498962202887958256533666629647761500897449872995749150952926617506409098624605293940601796235799191219378216076224174163700522003639836319520559115362429170803955652370191376543375707594403681838295766439423923757092371365732874880000",
+      "area_form_span_rank": 1,
+      "causal_index": 103,
+      "cycle_deficiency": 7,
+      "cycle_dimension": 2278,
+      "domain_after": 3,
+      "duplicate_coordinate_pair_count": 7,
+      "edge_count": 2346,
+      "layer_sizes": "11;20;36;2",
+      "nonzero_triangle_count": 2271,
+      "triangle_boundary_rank": 2271,
+      "vertex_count": 69
+    }
+  ],
+  "all_gates_pass": true,
+  "first_L": {
+    "area_form_span_rank": 1,
+    "cycle_dimension": 66,
+    "edges": 78,
+    "independent_area_cell_boundaries": 65,
+    "missing_null_cycle": [
+      "L0:P0",
+      "L1:P0",
+      "L1:P1"
+    ],
+    "nonzero_area_cells": 65,
+    "null_identity_cycles": 1,
+    "vertex_divergence_residual": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "vertices": 13,
+    "weighted_string_current_nonzero_edges": 77,
+    "weighted_string_current_norm_sq_exact": "33716112482821927/211730734815600"
+  },
+  "gates": {
+    "L_event_cycle_deficiency_equals_coordinate_duplicate_loops": true,
+    "all_65_first_interface_cycles_retained_exact_through_L103": true,
+    "all_65_retained_cycles_are_closed_flat_string_support": true,
+    "biform_contraction_recovers_CF09_field_exact": true,
+    "exact_L_indices_15_45_103": true,
+    "first_L_65_independent_cycle_boundaries": true,
+    "first_L_65_nonzero_area_cells": true,
+    "first_L_only_missing_cycle_is_null_identity_cycle": true,
+    "first_post_L_Q_converts_static_area_support_to_holonomy": true,
+    "hierarchical_cycle_independence_65_493_2271": true,
+    "hierarchical_growth_65_493_2271": true,
+    "local_biform_cyclic_identity_exact": true,
+    "local_biform_pair_antisymmetry_exact": true,
+    "local_biform_pair_exchange_exact": true,
+    "native_chain_Gauss_closure_exact": true,
+    "native_double_Gauss_closure_exact": true,
+    "rank_one_biform_energy_positive": true
+  },
+  "interpretation": {
+    "field": "the CF09 light curvature is the exact rank-one polarization of a native symmetric area-pair field",
+    "fracton_alignment": "the native chain d -> rho -> 0 mirrors the JHEP dipole-like density -> closed string charge -> Gauss closure structure",
+    "handoff": "Q17 removes static triangle area but leaves nonzero gauge holonomy, so the light is the causal area-flux transfer rather than a static triangle",
+    "string_support": "the first L creates 65 independent closed currents; after the next L all 65 are frozen into completed layers while the next interface opens"
+  },
+  "probe": "native Orthad area-bi-form and closed-string support check",
+  "retention": {
+    "cycles_unchanged_from_L45_through_L103": 65,
+    "first_interface_cycles": 65,
+    "retained_flat_closed_cycles": 65,
+    "subsequent_active_ticks_checked": 58
+  },
+  "source": "exact recurrence matching the OI-7.5 Rust target-pass trajectory"
+}

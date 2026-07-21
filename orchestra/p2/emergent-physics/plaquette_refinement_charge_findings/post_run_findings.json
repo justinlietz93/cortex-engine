@@ -1,0 +1,55 @@
+{
+  "source_package": "autonomous_deep_wide_matter_sweep_20260721T101003Z",
+  "ledger_modified": false,
+  "fibonacci_terminal_c": {
+    "all_11_layers_exact": true,
+    "identity": "terminal_c = F_N / F_(N+2), N = cumulative B count",
+    "deepest_cumulative_B": 17692
+  },
+  "plaquette_refinement_charge": {
+    "all_6118_assignments_match_nearest_log_quantum": true,
+    "charge_counts": {
+      "0": 363,
+      "1": 2698,
+      "2": 3056,
+      "3": 1
+    },
+    "asymptotic_log_law": "K -> 2*m*log(phi)",
+    "max_quantum_residual_by_domain": {
+      "0": 0.108461673895772,
+      "1": 2.156628515259662e-05,
+      "2": 1.6915358003188885e-12,
+      "3": 2.220446049250313e-16,
+      "4": 2.220446049250313e-16,
+      "5": 2.220446049250313e-16,
+      "6": 2.220446049250313e-16,
+      "7": 2.220446049250313e-16,
+      "8": 2.220446049250313e-16,
+      "9": 2.220446049250313e-16
+    }
+  },
+  "chiral_gap": {
+    "sharpened_law": "pi^2/(n+sqrt(5))^2",
+    "deepest_unshifted_relative_error": 0.0005052397651340956,
+    "deepest_shifted_relative_error": 9.301612060797538e-08,
+    "effective_shift_penultimate": 2.2361658309673658
+  },
+  "localization": {
+    "analytic_limit": "sqrt((13*sqrt(5)-25)/10)",
+    "analytic_value": 0.6378780218425202,
+    "deepest_observed": 0.6376621906294624
+  },
+  "closure_cadence": {
+    "slope": "log_phi(2)-1",
+    "slope_value": 0.44042009041255636,
+    "deepest_domain_closures_after_boundary": 6142,
+    "deepest_discrepancy_range": 0.9998581350118911,
+    "all_post_boundary_loads_binary_1_or_2": false
+  },
+  "scale_fixed_point": {
+    "magnitude_sum_limit": "phi",
+    "squared_norm_limit": "1/(1-phi^-4)",
+    "final_adjacent_density_error": 0.0003943119193838,
+    "late_error_ratio": 0.5001129603131282
+  }
+}

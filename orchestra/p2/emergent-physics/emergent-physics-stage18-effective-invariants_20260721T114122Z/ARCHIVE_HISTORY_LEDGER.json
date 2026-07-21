@@ -1,0 +1,326 @@
+{
+  "accepted_closures": {
+    "hydrogen_bound_state_stage_13": {
+      "closed_scope": [
+        "neutral ground-state binding",
+        "leading 1s/2s/2p spectrum",
+        "first dipole-active radiative coupling surface"
+      ],
+      "constructive_custody": "All load-bearing physical ingredients generated or forced within Phase Calculus / CF stack; external mathematics used for verification and recognition.",
+      "dipole_numeric": 56.42082010873452,
+      "dipole_relative_error": 1.4789384401193602e-05,
+      "evidence_packages": [
+        "native_baryon_transport_hydrogen_20260721T005517Z",
+        "native_baryon_hydrogen_spectrum_20260721T031035Z"
+      ],
+      "maximum_relative_energy_error": 1.0895378025285193e-05,
+      "status": "accepted-current-result"
+    }
+  },
+  "active_atomic_frontier": [
+    "complete atom-field custody through additional actual L handoffs: recoil partition, reabsorption, revival, centroid and width stabilization",
+    "orientation-sensitive Orthad spectra: baryon spin-energy separation, fine structure, hyperfine structure, helicity and angular-momentum custody",
+    "autonomous generation of a second distinct hydrogen closure followed by readout of the existing Orthad cross-atom relation"
+  ],
+  "authority": {
+    "source": "RESEARCH_LEDGER.md",
+    "status": "generated machine mirror"
+  },
+  "authority_scopes": {
+    "native_baryon_hydrogen_spectrum_20260721T031035Z": "Stage 13 precision spectrum/radiative audit plus Stage 14 spin-flavor representation audit",
+    "native_baryon_transport_hydrogen_20260721T005517Z": "Stage 13 hydrogen structural binding, baryon custody, leading spectrum, and packet resonance",
+    "native_multimode_atomic_emission_20260721T043115Z": "current atom-field continuation"
+  },
+  "autonomous_gravity_jm": {
+    "first_defect_factor": "10233665/3908808",
+    "first_defect_tick": 22,
+    "jm_limit": 1.4404200904125564,
+    "package": "autonomous_gravity_jm_observatory_20260721T092853Z",
+    "timestamp": "20260721T092853Z"
+  },
+  "corrections": [
+    {
+      "new_status": "INVALID GATE / NOT EVALUATED",
+      "old_status": "FAIL",
+      "restored_authority": "four_predeep_closure_20260720T171644Z",
+      "target": "Stage 17 P10",
+      "timestamp": "20260721T110305Z"
+    }
+  ],
+  "current_stage": "Stage 18 effective-invariant mining",
+  "custody_rule": "Synchronize all top-level ledgers and pointers with every accepted package; package bodies remain evidence authority; completed results remain represented.",
+  "deep_wide_sweep": {
+    "package": "autonomous_deep_wide_matter_sweep_20260721T101003Z",
+    "prediction_evaluation": {
+      "counts": {
+        "FAIL": 1,
+        "PARTIAL": 2,
+        "PASS": 7
+      },
+      "predictions": {
+        "P1": {
+          "raw_metrics": {
+            "observed_L": [
+              15,
+              45,
+              103,
+              220,
+              455,
+              923,
+              1860,
+              3735,
+              7483,
+              14980,
+              29974
+            ],
+            "pass": true,
+            "retention_all_pass": true
+          },
+          "status": "PASS"
+        },
+        "P10": {
+          "assessment": "The endpoint index bundle still has one +i singleton and ten -i lines. It creates repeated color-triplet capacity but not two independent neutral atomic centers in this recognition channel.",
+          "raw_metrics": {
+            "disjoint_triplet_capacity": 3,
+            "pass": false,
+            "plus_i_singletons": 1,
+            "scope": "strict endpoint-bundle neutral-center capacity; other native localization channels require separate recognition"
+          },
+          "status": "FAIL"
+        },
+        "P2": {
+          "raw_metrics": {
+            "layers": 11,
+            "pass": true
+          },
+          "status": "PASS"
+        },
+        "P3": {
+          "raw_metrics": {
+            "max_gap_relative_error_deep": 0.00802579323881363,
+            "pass": true,
+            "sqrt_n_radius_relative_std": 0.002056502147617285
+          },
+          "status": "PASS"
+        },
+        "P4": {
+          "raw_metrics": {
+            "final_host": {
+              "L_tick": 29974,
+              "completed_count": 11,
+              "disjoint_triplet_capacity": 3,
+              "minus_i_block": 10,
+              "nested_su_capacity": 10,
+              "plus_i_singletons": 1,
+              "residual_after_max_disjoint_triplets": 1,
+              "triplet_subsets": 120
+            },
+            "pass": "True"
+          },
+          "status": "PASS"
+        },
+        "P5": {
+          "raw_metrics": {
+            "final_density": 1.170426081330553,
+            "final_error": 0.0003943119193838829,
+            "pass": true
+          },
+          "status": "PASS"
+        },
+        "P6": {
+          "raw_metrics": {
+            "final_error": 0.0004068671000596602,
+            "final_ratio": 1.440826957512616,
+            "pass": true
+          },
+          "status": "PASS"
+        },
+        "P7": {
+          "assessment": "The 2D generated burden plaquette is exact-nonunit on all 6118 tested cells and affine controls vanish exactly. The defect is pervasive across the nonaffine burden field rather than localized specifically to cadence changes. The two largest defects do coincide with cadence changes, but cadence-change cells do not have the larger mean defect.",
+          "raw_metrics": {
+            "affine_controls_zero": true,
+            "mean_abs_defect_with_cadence_change": 1.3518324411559486,
+            "mean_abs_defect_without_cadence_change": 1.9248473586142538,
+            "nonzero_generated_plaquettes": 6118,
+            "pass": true,
+            "total_plaquettes": 6118
+          },
+          "status": "PARTIAL"
+        },
+        "P8": {
+          "raw_metrics": {
+            "L1860_disjoint_triplets": 2,
+            "L29974_disjoint_triplets": 3,
+            "pass": true
+          },
+          "status": "PASS"
+        },
+        "P9": {
+          "assessment": "8 distinct contiguous triplet clusters occur and the endpoint tower supports three disjoint triplets. However, among 84 spatially separated triplet pairs, 0 have cross density below their internal-density baseline. The negative cross-minus-internal cases are interleaved repartitions of the same six-layer block, so they are gauge-sector regroupings, not separated two-baryon binding.",
+          "raw_metrics": {
+            "best_pair": {
+              "cross_density_mean": 1.141936470414976,
+              "cross_minus_internal": -0.007420462768696012,
+              "hierarchy_gap": 0,
+              "internal_density_mean": 1.149356933183672,
+              "triplet_a": "2-3-6",
+              "triplet_b": "1-4-5"
+            },
+            "contiguous_triplet_count": 8,
+            "negative_cross_minus_internal_pairs": 1260,
+            "pass": true,
+            "scope": "candidate only; no nuclear closure without separated-threshold and breakup-gap certificate"
+          },
+          "status": "PARTIAL"
+        }
+      }
+    },
+    "preregistration_sha256": "e804f8ee6dfe9245ca4066eb1de089064322b4a8e4917aae133c06a9b7f37548  /mnt/data/autonomous_deep_wide_matter_sweep_20260721T101003Z/preregistration/PREDICTIONS.md",
+    "primitive_history_sha256": "9804aae325857108eddc427404b80bf8d702a1d2044e920dcd8249a993d89a2a",
+    "timestamp": "20260721T103535Z"
+  },
+  "entries": [
+    {
+      "accepted_result": "First post-L B/Q electromagnetic curvature cell; transverse metric split; gauge-invariant holonomy; zero infrared mass intercept.",
+      "order": 1,
+      "stage": "01_light_identification",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "First-L area bi-form; 65 independent closed currents; exact Gauss closure; Q converts static area support into holonomy.",
+      "order": 2,
+      "stage": "02_area_biform",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "CF00-CF09 emergence cascade; QGT/contact host; retained records; first completed kink and chiral wall readout.",
+      "order": 3,
+      "stage": "03_first_L_cascade",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Exact packet frequency ladder and propagation; radiation requires open L interface plus B then Q; first matter wall at L45.",
+      "order": 4,
+      "stage": "04_pre_large_scale",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Exact Maxwell transfer, Coulomb branch, neutral mixing, and emission/absorption exchange.",
+      "order": 5,
+      "stage": "05_four_predeep",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Q=J, B metric-gradient, B+L degenerate positive M; native Clifford/domain-wall kernel and L103 scalar operator.",
+      "order": 6,
+      "stage": "native_operator_closure_20260720T174114Z",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Minimal lepton charges and unit-normal scalar coupling.",
+      "order": 7,
+      "stage": "native_lepton_hypercharge_yukawa_20260720T191459Z",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Index-one B/chart operator and endpoint SU(2)->SU(3)->SU(4) tower; L220 central singlet-triplet generator.",
+      "order": 8,
+      "stage": "external_native_emergence_search_20260720T201022Z",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Independent pole and color groups, fractional quark charges, connected positive-tension color filament.",
+      "order": 9,
+      "stage": "native_color_representation_flux_tube_20260720T203416Z",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Complete first-generation charge representation and exact anomaly cancellation.",
+      "order": 10,
+      "stage": "native_first_generation_closure_20260720T211406Z",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Unique exact meson and epsilon-baryon singlets, triality, compact flux, uud:+1 and udd:0.",
+      "order": 11,
+      "stage": "native_color_singlet_composites_20260720T231843Z",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Unique relation-localized epsilon baryon ground, finite radius, nonzero internal gap.",
+      "order": 12,
+      "stage": "native_baryon_relation_dynamics_20260721T002435Z",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Neutral hydrogen-like bound state from generated uud:+1, generated chiral electron -1, and native U(1) Gauss geometry; discrete 1s/2s/2p spectrum with maximum relative error 1.09e-5; 2p->1s dipole 56.42082010873452 with relative error 1.48e-5.",
+      "closure_label": "Hydrogen Bound State Closure",
+      "evidence_packages": [
+        "native_baryon_transport_hydrogen_20260721T005517Z",
+        "native_baryon_hydrogen_spectrum_20260721T031035Z"
+      ],
+      "order": 13,
+      "stage": "native_baryon_transport_hydrogen_20260721T005517Z",
+      "status": "accepted-current-result"
+    },
+    {
+      "accepted_result": "Exact nucleon/Delta spin-flavor representation channels, Casimirs, orthogonality, permutation symmetry, and total fermionic antisymmetry; this package also contributes the precision spectrum and dipole audit to Stage 13.",
+      "authority_scope": "Stage 14 spin-flavor representation audit beyond Stage 13 hydrogen precision contribution",
+      "order": 14,
+      "stage": "native_baryon_hydrogen_spectrum_20260721T031035Z",
+      "status": "accepted-supplemental"
+    },
+    {
+      "accepted_result": "Near-complete one-packet absorption, exact L custody, complete re-emission, norm and autonomous-energy conservation.",
+      "order": 15,
+      "stage": "13_atomic_absorption_emission",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Zero-input excited atom populates 64 generated harmonics; dominant mode, centroid, width, convergence, repeated maxima, conserved norm and energy.",
+      "order": 16,
+      "stage": "native_multimode_atomic_emission_20260721T043115Z",
+      "status": "accepted-current"
+    },
+    {
+      "accepted_result": "29,974-tick autonomous deep-wide sweep through eleven retained layers; deep chiral gap/localization laws; nested 1+10 host and repeated SU(3) triplet capacity; 6118 exact two-coordinate burden-carrier plaquettes; no separated nuclear binding and no second neutral center in the tested endpoint/layer channel.",
+      "authority_scope": "Deep recurrence, representation capacity, carrier-level gravity defect, and exact negative localization results. Full P/Omega/T relational gravity plaquette and carrier-localized composite multiplicity remain active.",
+      "order": 17,
+      "prediction_result": {
+        "FAIL": 1,
+        "PARTIAL": 2,
+        "PASS": 7
+      },
+      "stage": "autonomous_deep_wide_matter_sweep_20260721T101003Z",
+      "status": "accepted-current"
+    },
+    {
+      "accepted_result": "Exact Fibonacci terminal custody and exact integer route charges on 6118 plaquettes; measured curvature, chiral, localization, cadence, and scale effective-invariant laws.",
+      "authority_scope": "Exact identities are accepted as exact; asymptotic formulas are accepted as measured runtime laws pending native symbolic proof.",
+      "order": 18,
+      "stage": "stage18_effective_invariant_mining_20260721T114122Z",
+      "status": "accepted-current"
+    }
+  ],
+  "gravity_scope_correction": {
+    "kernel_role": "autonomous B/Q/L generation only",
+    "native_relational_plaquette": "pending extraction",
+    "q22_status": "exact scalar candidate witness",
+    "timestamp": "20260721T094905Z"
+  },
+  "latest_package": "stage18_effective_invariant_mining_20260721T114122Z",
+  "recovered_completed_surfaces": [
+    "automatic complete cross-layer relations and dual-chart transfer under one primitive tick",
+    "exact relation-energy and packet-energy custody through accepted L handoffs",
+    "native Q quarter-turn and retained area-current polarization structure",
+    "fermionic exchange phase -1 and same-mode exclusion",
+    "repeated multimode field maxima in the accepted domain-16 trajectory"
+  ],
+  "research_custody": {
+    "closure_use": "Accepted closures are read-only recognition predicates on autonomously generated retained structures.",
+    "frontier_sync": "Any correction to completion status, constructive custody, or frontier is written to the ledger before further execution.",
+    "joint_relation": "When distinct generated closures coexist, the Orthad common primary relation, dual charts, cross-layer blocks, and directed transfers provide the joint research surface.",
+    "repeated_composites": "Continued exact B/Q/L recurrence generates repeated composites; no target structure is manually initialized."
+  },
+  "schema": "native-emergence-history-ledger-v4"
+}

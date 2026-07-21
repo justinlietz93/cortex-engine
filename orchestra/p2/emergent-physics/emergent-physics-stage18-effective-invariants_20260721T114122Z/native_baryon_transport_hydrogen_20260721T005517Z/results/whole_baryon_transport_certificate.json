@@ -1,0 +1,20 @@
+{
+  "all_cross_interface_energy_drifts_exact_zero": true,
+  "all_internal_states_byte_exact": true,
+  "baryon_formed_at": 220,
+  "completed_support_hash": "28b4407de97a9fcaa67bc183c4440f5d82007547cd96352cf60defa97cc3600d",
+  "handoffs_checked": 4,
+  "internal_custody_failures": 0,
+  "meaning": "The complete epsilon-times-relation state remains an exact completed-layer record under every later B/Q/L event. At each L, its full weighted relation field to the active host is retained exactly when that host becomes completed.",
+  "recurrence_L_events": [
+    15,
+    45,
+    103,
+    220,
+    455,
+    923,
+    1860,
+    3735
+  ],
+  "ticks_checked_after_formation": 3515
+}

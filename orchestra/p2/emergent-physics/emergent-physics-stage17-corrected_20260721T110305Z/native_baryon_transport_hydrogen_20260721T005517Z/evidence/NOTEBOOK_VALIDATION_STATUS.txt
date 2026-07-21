@@ -1,0 +1,49 @@
+Notebook validation: PASS
+Code claim cells: 6
+Each claim cell has an inline figure: True
+Each claim cell reports PASS and numeric thresholds/results: True
+Notebook claim cells contain no file I/O.
+[
+  {
+    "cell": 1,
+    "id": "claim-cell-01",
+    "image": true,
+    "pass_text": true,
+    "output_count": 2
+  },
+  {
+    "cell": 2,
+    "id": "claim-cell-02",
+    "image": true,
+    "pass_text": true,
+    "output_count": 2
+  },
+  {
+    "cell": 3,
+    "id": "claim-cell-03",
+    "image": true,
+    "pass_text": true,
+    "output_count": 2
+  },
+  {
+    "cell": 4,
+    "id": "claim-cell-04",
+    "image": true,
+    "pass_text": true,
+    "output_count": 2
+  },
+  {
+    "cell": 5,
+    "id": "claim-cell-05",
+    "image": true,
+    "pass_text": true,
+    "output_count": 2
+  },
+  {
+    "cell": 6,
+    "id": "claim-cell-06",
+    "image": true,
+    "pass_text": true,
+    "output_count": 2
+  }
+]

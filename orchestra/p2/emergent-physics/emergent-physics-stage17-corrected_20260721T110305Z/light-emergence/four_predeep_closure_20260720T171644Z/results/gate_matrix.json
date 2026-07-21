@@ -1,0 +1,20 @@
+{
+  "check1_L_handoff_energy_exact": true,
+  "check1_Q_field_energy_exact": true,
+  "check1_ampere_faraday_exact": true,
+  "check1_bianchi_exact": true,
+  "check2_coulomb_field": true,
+  "check2_gauge_covariance": true,
+  "check2_massless_static_mediator": true,
+  "check2_wall_charge_negative_unit": true,
+  "check3_CF16_charge_split": true,
+  "check3_CF16_photon_zero_mode": true,
+  "check3_L103_two_mode_host": true,
+  "check3_L220_doublet_saturation": true,
+  "check3_normal_mode_mass_split": true,
+  "check4_emission_absorption_reciprocity": true,
+  "check4_energy_conservation": true,
+  "check4_fermion_exchange": true,
+  "check4_first_packet_absorption_nonzero": true,
+  "check4_neutral_branch_is_dark": true
+}

@@ -1,0 +1,3 @@
+Lean 4 / lake were not available in the package-construction environment.
+The theorem surface is included in formal/ColorSingletComposites.lean and uses Mathlib.
+It is not claimed as locally compiled. Exact matrix claims are independently executed with SymPy.

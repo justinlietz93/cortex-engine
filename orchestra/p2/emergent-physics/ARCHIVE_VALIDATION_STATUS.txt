@@ -1,7 +1,8 @@
 Archive validation: PASS
-Latest package: autonomous_gravity_jm_observatory_20260721T092853Z
-Package gates: 11/11 PASS
-Notebook claims: 6/6 PASS
-Exact L replay: PASS
-First gravity defect Q22: PASS
-Ledger synchronization: PASS
+Single research authority: RESEARCH_LEDGER.md
+Competing top-level authority files: removed
+Package-local canon scope: package only
+Machine mirrors regenerated: PASS
+Latest package synchronized: autonomous_gravity_jm_observatory_20260721T092853Z
+Autonomous Matter Hierarchy Sweep synchronized: PASS
+Single research authority preserved: PASS

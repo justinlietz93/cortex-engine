@@ -1,0 +1,55 @@
+{
+  "code_cells": 8,
+  "all_have_pass": true,
+  "all_have_figure": true,
+  "cells": [
+    {
+      "cell_index": 1,
+      "has_pass": true,
+      "image_outputs": 1,
+      "text": "PASS | threshold=1.0e-11 | L indices=[15, 45, 103, 220, 455, 923, 1860, 3735] | max SU(3) action residual=0.000e+00"
+    },
+    {
+      "cell_index": 2,
+      "has_pass": true,
+      "image_outputs": 1,
+      "text": "PASS | threshold=1.0e-11 | E_rel=3.626439274114 | M_B=4.415791491490 | mean span=1.456299483 | rms span=1.736138083 | swap residual=2.776e-17"
+    },
+    {
+      "cell_index": 3,
+      "has_pass": true,
+      "image_outputs": 1,
+      "text": "PASS | threshold=2.0e-08 | final E_rel=3.626439274114 | final gap=2.507023672068 | last enlargement delta=1.465e-14"
+    },
+    {
+      "cell_index": 4,
+      "has_pass": true,
+      "image_outputs": 1,
+      "text": "PASS | threshold=1.0e-11 | nucleon (S\u00b2,I\u00b2)=(0.75,0.75) | Delta=(3.75,3.75) | symmetry residual=0.000e+00 | overlap=1.388e-17"
+    },
+    {
+      "cell_index": 5,
+      "has_pass": true,
+      "image_outputs": 1,
+      "text": "PASS | threshold=1.0e-11 | M_B=4.415791491490 | matrix/formula residual=9.770e-15 | whole-packet handoff residual=0.000e+00 | internal fidelity=1"
+    },
+    {
+      "cell_index": 6,
+      "has_pass": true,
+      "image_outputs": 1,
+      "text": "PASS | errors<2e-5, split<1e-9 | mu=0.165918795484 | a0=75.738077640 | E1s=-0.000525340799493769 | E2s=-0.000131336273083696 | E2p=-0.000131336750081985 | 2s-2p=4.770e-10"
+    },
+    {
+      "cell_index": 7,
+      "has_pass": true,
+      "image_outputs": 1,
+      "text": "PASS | relative error<2e-5 | dipole numerical=56.420820108735 | exact=56.419985691878 | relative error=1.479e-05 | photon gap=0.000394009892507052 | wavelength=2657.795073452"
+    },
+    {
+      "cell_index": 8,
+      "has_pass": true,
+      "image_outputs": 1,
+      "text": "PASS | repulsive ground=4.56112730138e-05 (>0 means no bound state) | nucleon/Delta spin-blind mass split=0.0 | exact boundary: a spin-dependent term is not yet generated"
+    }
+  ]
+}

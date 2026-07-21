@@ -1,0 +1,18 @@
+{
+  "constructive_scope": "Phase Calculus / lifted object / Orthad / accepted CF descendants",
+  "cortex_engine_source_modified": false,
+  "external_math_role": "verification, exact calculation, formalization, residual measurement, and recognition",
+  "figures": 8,
+  "notebook_claim_cells": {
+    "passed": 7,
+    "total": 7
+  },
+  "package_id": "native_multimode_atomic_emission_20260721T043115Z",
+  "research_gates_passed": 11,
+  "research_gates_total": 11,
+  "result": "An initially excited native 2p_z atom with zero incoming packet occupation transfers 99.8609307947% of its one-excitation burden into 64 exact domain-16 packet harmonics by the exact L handoff. Harmonic 25 is the largest emitted mode, and the multimode spectral centroid remains locked to the generated 1s-to-2p gap.",
+  "unit_and_package_tests": {
+    "passed": 8,
+    "total": 8
+  }
+}

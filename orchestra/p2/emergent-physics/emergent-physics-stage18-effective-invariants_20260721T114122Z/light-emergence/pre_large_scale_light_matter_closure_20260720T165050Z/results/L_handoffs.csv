@@ -1,0 +1,6 @@
+l_causal_index,completed_domain,new_domain,q_advances,expected_q_advances,exact_q_budget,dyadic_span,handoff_speed,endpoint_phase,completed_layer_points
+15,0,1,5,5,True,1,0.2,+i,11
+45,1,2,11,11,True,2,0.18181818181818182,-i,20
+103,2,3,23,23,True,4,0.17391304347826086,-i,36
+220,3,4,47,47,True,8,0.1702127659574468,-i,71
+455,4,5,95,95,True,16,0.16842105263157894,-i,141

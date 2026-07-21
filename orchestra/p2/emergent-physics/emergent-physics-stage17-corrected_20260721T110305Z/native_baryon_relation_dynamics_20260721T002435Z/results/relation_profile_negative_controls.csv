@@ -1,0 +1,10 @@
+layer,control,relation_cost,selected
+1,native_excess_mode,2.6694060095087576e-36,True
+1,uniform_interior,0.016210892639067505,False
+1,one_step_shift,0.042843621390999835,False
+2,native_excess_mode,1.3154092181427623e-34,True
+2,uniform_interior,0.008582237279430313,False
+2,one_step_shift,0.024434106651655543,False
+3,native_excess_mode,0.0,True
+3,uniform_interior,0.004228928514501893,False
+3,one_step_shift,0.012595232294951613,False

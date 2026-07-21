@@ -1,0 +1,7 @@
+{
+  "file": "formal/BaryonHydrogen.lean",
+  "imports": ["Mathlib"],
+  "local_toolchain_available": false,
+  "compiled_in_build_environment": false,
+  "status": "THEOREM_SURFACE_SUPPLIED_NOT_LOCALLY_COMPILED"
+}

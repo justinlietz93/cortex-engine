@@ -1,0 +1,9 @@
+Archive validation: PASS
+Single research authority: RESEARCH_LEDGER.md
+Latest package: stage18_effective_invariant_mining_20260721T114122Z
+Stage 17 invalid endpoint gate remains withdrawn: PASS
+Stage 18 exact/asymptotic status separation: PASS
+Fibonacci terminal custody: 11/11 exact
+Plaquette integer charge census: 6118/6118
+Mature cadence statement restricted to domains 1..10: PASS
+Next composite/metrology/saturation sweep registered: PASS

@@ -1,0 +1,23 @@
+{
+  "package": "autonomous_deep_wide_matter_sweep_20260721T101003Z",
+  "ticks": 29974,
+  "completed_layers": 11,
+  "retained_points": 17714,
+  "prediction_status": {"PASS": 7, "PARTIAL": 2, "FAIL": 1},
+  "assembly_overlap_ticks": 455,
+  "assembly_overlap_mismatches": 0,
+  "new_closed_results": [
+    "deep recurrence and retention",
+    "deep chiral index and spectrum scaling",
+    "1+10 endpoint host with three disjoint triplet capacity",
+    "2D CF12 burden-carrier plaquette",
+    "deep J/M convergence"
+  ],
+  "candidate_only": ["multi-baryon triplet clustering"],
+  "not_closed": [
+    "separated nuclear binding",
+    "repeated neutral atomic centers",
+    "molecular binding",
+    "full P/Omega/T transport plaquette"
+  ]
+}
