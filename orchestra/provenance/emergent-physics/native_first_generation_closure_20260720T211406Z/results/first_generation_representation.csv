@@ -1,0 +1,7 @@
+field,SU2,SU3,X,Q_components,native_origin
+L_L,2,1,-1,"0,-1",pole pair x endpoint singleton
+Q_L,2,3,1/3,"2/3,-1/3",pole pair x endpoint triplet
+e_R,1,1,-2,-1,singleton weak-singlet channel fixed by Phi orientation
+d_R,1,3,-2/3,-1/3,triplet weak-singlet channel fixed by Phi orientation
+u_R,1,3,4/3,2/3,triplet weak-singlet channel fixed by tilde-Phi orientation
+nu_R (optional),1,1,0,0,neutral weak-singlet channel fixed by tilde-Phi orientation

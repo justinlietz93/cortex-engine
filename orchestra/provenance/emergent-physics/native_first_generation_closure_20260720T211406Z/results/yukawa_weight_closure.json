@@ -1,0 +1,15 @@
+{
+  "all_exact_zero": true,
+  "residuals": {
+    "bar_L_Phi_eR": "0",
+    "bar_L_tildePhi_nuR_optional": "0",
+    "bar_Q_Phi_dR": "0",
+    "bar_Q_tildePhi_uR": "0"
+  },
+  "terms": {
+    "down": "bar(Q) Phi d_R",
+    "electron": "bar(L) Phi e_R",
+    "neutrino_optional": "bar(L) tilde(Phi) nu_R",
+    "up": "bar(Q) tilde(Phi) u_R"
+  }
+}

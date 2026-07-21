@@ -1,0 +1,65 @@
+{
+  "archive": "emergent-physics",
+  "entry_points": [
+    "CURRENT_CANON.md",
+    "RESEARCH_HISTORY_LEDGER.md",
+    "SUPERSESSION_LEDGER.md",
+    "ARCHIVE_HISTORY_LEDGER.json"
+  ],
+  "latest_package": "native_first_generation_closure_20260720T211406Z",
+  "latest_package_manifest_sha256": "c996a42c6ca71eadfbe268ea521367d4476cd710e382f6ae310261ddd04b5049",
+  "latest_summary": {
+    "all_gates_pass": true,
+    "anomalies": {
+      "SU2^2_U1": "0",
+      "SU2_global_doublet_count": "4",
+      "SU2_global_doublet_parity": "0",
+      "SU3^2_U1": "0",
+      "SU3^3": "0",
+      "U1^3": "0",
+      "gravity^2_U1": "0"
+    },
+    "charges": {
+      "d_L": "-1/3",
+      "d_R": "-1/3",
+      "e_L": "-1",
+      "e_R": "-1",
+      "nu_L": "0",
+      "nu_R_optional": "0",
+      "u_L": "2/3",
+      "u_R": "2/3"
+    },
+    "gates_passed": 8,
+    "gates_total": 8,
+    "main_result": "The already-derived native SU(2)_pole x SU(3)_color x X representation and interface scalar orientation close the complete first-generation charge spectrum and all gauge/gravitational anomaly conditions without adding an arbitrary generator.",
+    "next_native_targets": [
+      "construct 3 x anti-3 meson and 3 x 3 x 3 baryon invariant tensors on retained endpoint modes",
+      "measure the native Z3 center and Wilson-area descendant",
+      "locate the selector crossover for string breaking",
+      "find the endpoint- or branch-dependent operator that splits the universal 3/sqrt(130) unit-normal baseline into a mass hierarchy"
+    ],
+    "package": "native_first_generation_closure_20260720T211406Z",
+    "representation": "(2,1)_-1 + (2,3)_1/3 + (1,1)_-2 + (1,3)_-2/3 + (1,3)_4/3 [+ (1,1)_0]",
+    "supersedes": "The note in the native color package that weak-singlet charges needed another independent generator. The existing scalar orientation is the missing native weight-transfer structure.",
+    "unit_normal_coupling": {
+      "color_amplitudes": [
+        "3*sqrt(130)/130",
+        "3*sqrt(130)/130",
+        "3*sqrt(130)/130"
+      ],
+      "color_independence_exact": true,
+      "exact_signed_amplitudes": {
+        "Phi": "3*sqrt(130)/130",
+        "tilde_Phi": "-3*sqrt(130)/130"
+      },
+      "minimal_native_wall_kernel": "three-layer chiral zero modes and the L103 interface-normal scalar from the accepted lepton package",
+      "result": "The minimal color-blind native wall kernel gives the universal unit-normal magnitude 3/sqrt(130) for e, d, and u channels; tilde-Phi reverses the signed amplitude but not its magnitude. This is an exact baseline degeneracy, not an inserted mass hierarchy.",
+      "squared_exact": "9/130",
+      "unit_normal_magnitudes": {
+        "y_d_each_color": "3*sqrt(130)/130",
+        "y_e": "3*sqrt(130)/130",
+        "y_u_each_color": "3*sqrt(130)/130"
+      }
+    }
+  }
+}

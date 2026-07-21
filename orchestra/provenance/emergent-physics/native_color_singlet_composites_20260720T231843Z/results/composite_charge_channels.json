@@ -1,0 +1,23 @@
+{
+  "baryons": {
+    "ddd": "-1",
+    "udd": "0",
+    "uud": "1",
+    "uuu": "2"
+  },
+  "mesons": {
+    "d_dbar": "0",
+    "d_ubar": "-1",
+    "u_dbar": "1",
+    "u_ubar": "0"
+  },
+  "naming_boundary": "These are exact color-singlet charge channels. Proton/neutron identity additionally requires native spin-flavor symmetry, rest mass, propagation, and stability.",
+  "neutron_charge_candidate": {
+    "charge": "0",
+    "flavor": "udd"
+  },
+  "proton_charge_candidate": {
+    "charge": "1",
+    "flavor": "uud"
+  }
+}

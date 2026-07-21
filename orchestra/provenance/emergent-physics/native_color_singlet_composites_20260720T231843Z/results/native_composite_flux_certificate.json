@@ -1,0 +1,37 @@
+{
+  "baryon_on_retained_chain": {
+    "calibrated_cost_law": "F_baryon = sigma_C times outer span",
+    "color_permutation_energy_spread": 3.552713678800501e-15,
+    "compact_gauss_closed": true,
+    "exact_cost_law": "F_baryon(x1,x2,x3) = C_F (x3-x1)",
+    "meaning": "Every epsilon color component has the same closed connected flux cost. The one-dimensional retained chain confines the outer span but does not select the middle-quark position.",
+    "middle_position_flat_direction": true
+  },
+  "compact_support_criterion": "A finite chain current with zero exterior support exists only when the total color burden sums to zero.",
+  "meson": {
+    "calibrated_cost_law": "F_meson(R) = sigma_C R",
+    "compact_gauss_closed": true,
+    "exact_cost_law": "F_meson(R) = C_F R = (4/3) R",
+    "sigma_C": 1.5610938576665823
+  },
+  "negative_controls": [
+    {
+      "compact_closure_possible": false,
+      "control": "single_quark",
+      "minimum_compact_gauss_residual": 0.5163977794943222,
+      "total_source_norm": 1.1547005383792517
+    },
+    {
+      "compact_closure_possible": false,
+      "control": "two_quarks",
+      "minimum_compact_gauss_residual": 0.5163977794943223,
+      "total_source_norm": 1.1547005383792517
+    },
+    {
+      "compact_closure_possible": false,
+      "control": "three_same_color",
+      "minimum_compact_gauss_residual": 1.5491933384829668,
+      "total_source_norm": 3.464101615137755
+    }
+  ]
+}

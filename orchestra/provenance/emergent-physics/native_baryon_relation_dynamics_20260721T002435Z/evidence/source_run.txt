@@ -1,0 +1,43 @@
+{
+  "baryon_rms_internal_radius": 0.10294554438931273,
+  "color_profile_dimensions": [
+    20,
+    36,
+    71
+  ],
+  "color_profile_source_n": [
+    19,
+    35,
+    70
+  ],
+  "combined_ground_dimension": 1,
+  "composite_relation_gap": 0.0018917271634913992,
+  "cortex_engine_modified": false,
+  "flattened_degeneracy_removed": 42228,
+  "gates_passed": 8,
+  "gates_total": 8,
+  "individual_relation_gaps": [
+    0.02210506992646369,
+    0.007130038276596189,
+    0.0018917271634913992
+  ],
+  "l_events": [
+    15,
+    45,
+    103,
+    220,
+    455
+  ],
+  "main_result": "The full retained B/chart relation operator already supplies the composite kinetic/localization structure. The L220 color singlet has a unique lifted chiral relation ground state and a nonzero first internal gap; no external kinetic operator or middle-position ansatz is required.",
+  "scaling": {
+    "deepest_n_squared_gap": 9.561730128859505,
+    "deepest_sqrt_n_rms": 0.6328441758416008,
+    "gap_loglog_intercept": 1.8314134949223855,
+    "gap_loglog_slope": -1.9105778192072487,
+    "interpretation": "The native relation gap follows the discrete second-difference scale and the geometric profile narrows under retained refinement. These are measured consequences of the exact B/chart operator and exact layer coordinates.",
+    "relative_distance_to_pi_squared": 0.031194185675352017,
+    "rms_loglog_intercept": -0.5694968910880184,
+    "rms_loglog_slope": -0.4764652386198812
+  },
+  "title": "Native baryon relation dynamics"
+}

@@ -1,0 +1,7 @@
+UTC build time: 2026-07-20T21:21:23Z
+Python: Python 3.13.5
+SymPy: 1.14.0
+NumPy: 2.3.5
+Matplotlib: 3.10.8
+Pytest: pytest 9.0.2
+Lean: unavailable in this container

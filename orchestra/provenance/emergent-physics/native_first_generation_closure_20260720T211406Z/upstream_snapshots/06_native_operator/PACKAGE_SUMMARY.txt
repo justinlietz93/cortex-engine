@@ -1,0 +1,21 @@
+NATIVE OPERATOR CLOSURE
+
+Direct gates: 6/6 PASS
+Independent tests: 19 PASS
+
+Main result:
+Q is exactly the J flow.
+B is exactly the unprojected metric-gradient direction.
+The full CF01-degenerate M flow is B+L, because L supplies the retained reservoir coordinate required by M dI = 0.
+
+Also derived natively:
+- CF09 Berry connection and curvature
+- ORS-derived gamma5 and Clifford algebra
+- L-chain Wilson/domain-wall Dirac kernel
+- overlap/Ginsparg-Wilson operator
+- L103 two-mode SU(2) host
+- L103 rank-one interface-normal operator
+
+Not fixed by first-L geometry alone:
+- specific matter/lepton hypercharge representation
+- electron Yukawa coupling and numerical electron mass
