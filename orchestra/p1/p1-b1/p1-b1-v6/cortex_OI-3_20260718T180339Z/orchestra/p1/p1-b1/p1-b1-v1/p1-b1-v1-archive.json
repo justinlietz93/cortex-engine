@@ -1,0 +1,59 @@
+{
+  "schema_version": 3,
+  "event_id": "9a601f1e06e9426b938ce47c200800fd",
+  "event_type": "coordinate_created",
+  "recorded_at": "2026-07-18T05:54:39-05:00",
+  "coordinate": {
+    "phase": 1,
+    "branch": 1,
+    "version": 1,
+    "phase_dir": "p1"
+  },
+  "coordinate_authority": "STRUCTURAL BOOTSTRAP",
+  "archive_action": "continue",
+  "placement": ".",
+  "source_agent": "Operator",
+  "guardian_subject": null,
+  "auditor_revision": false,
+  "result": "Package produced",
+  "next_agent": "Guardian",
+  "next_guardian_subject": "Operator",
+  "next_auditor_revision": false,
+  "project_status": "in_progress",
+  "next_state": {
+    "active_agent": "Guardian",
+    "guardian_subject": "Operator",
+    "auditor_revision": false,
+    "status": "in_progress",
+    "last_coordinate": {
+      "phase": 1,
+      "branch": 1,
+      "version": 1,
+      "phase_dir": "p1"
+    },
+    "last_event_id": "9a601f1e06e9426b938ce47c200800fd",
+    "last_manifest": "p1/p1-b1/p1-b1-v1/p1-b1-v1-archive.json"
+  },
+  "handoff": "Send the Operator package and response to Guardian",
+  "operator_note": null,
+  "files": [
+    {
+      "path": "orthad_work_mode_handoff_20260717.zip",
+      "type": "file",
+      "size": 16687525,
+      "sha256": "5e5caaebaee09f2ffd40513f452d2a2b675139e61169dfacaf261374b35bc3ea"
+    },
+    {
+      "path": "cortex(3).zip",
+      "type": "file",
+      "size": 107863307,
+      "sha256": "bf4bf8efaa32b07cf9cf7a8e8db5475b07bc8aadb088c99b9314c4b425aaa9c9"
+    },
+    {
+      "path": "p1-b1-v1-operator-response.md",
+      "type": "file",
+      "size": 729,
+      "sha256": "add51c94ee7e98d9d944a0669c5b2b83c6c4c13aeb89d8819b23ca223283d639"
+    }
+  ]
+}

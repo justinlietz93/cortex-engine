@@ -1,0 +1,135 @@
+{
+  "T_10000_digits": 3012,
+  "carry_alphabet": [
+    7,
+    8,
+    9
+  ],
+  "carry_frequency": {
+    "7": 2637,
+    "8": 5042,
+    "9": 2321
+  },
+  "carry_letters": 10000,
+  "carry_word_sha256": "fc5513fc2a00f50e6862b16ed8f628d4c2a2723f85116181ee5161cc1070b46a",
+  "completed_domains": 10001,
+  "complexity": [
+    {
+      "affine_language_count": 3,
+      "canonical_observed": 3,
+      "coverage": 1.0,
+      "finite_prefix_complete": true,
+      "n": 1
+    },
+    {
+      "affine_language_count": 7,
+      "canonical_observed": 7,
+      "coverage": 1.0,
+      "finite_prefix_complete": true,
+      "n": 2
+    },
+    {
+      "affine_language_count": 15,
+      "canonical_observed": 15,
+      "coverage": 1.0,
+      "finite_prefix_complete": true,
+      "n": 3
+    },
+    {
+      "affine_language_count": 31,
+      "canonical_observed": 31,
+      "coverage": 1.0,
+      "finite_prefix_complete": true,
+      "n": 4
+    },
+    {
+      "affine_language_count": 63,
+      "canonical_observed": 63,
+      "coverage": 1.0,
+      "finite_prefix_complete": true,
+      "n": 5
+    },
+    {
+      "affine_language_count": 127,
+      "canonical_observed": 127,
+      "coverage": 1.0,
+      "finite_prefix_complete": true,
+      "n": 6
+    },
+    {
+      "affine_language_count": 255,
+      "canonical_observed": 255,
+      "coverage": 1.0,
+      "finite_prefix_complete": true,
+      "n": 7
+    },
+    {
+      "affine_language_count": 511,
+      "canonical_observed": 507,
+      "coverage": 0.9921722113502935,
+      "finite_prefix_complete": false,
+      "n": 8
+    },
+    {
+      "affine_language_count": 1023,
+      "canonical_observed": 1003,
+      "coverage": 0.9804496578690127,
+      "finite_prefix_complete": false,
+      "n": 9
+    },
+    {
+      "affine_language_count": 2047,
+      "canonical_observed": 1952,
+      "coverage": 0.953590620420127,
+      "finite_prefix_complete": false,
+      "n": 10
+    },
+    {
+      "affine_language_count": 4095,
+      "canonical_observed": 3529,
+      "coverage": 0.8617826617826618,
+      "finite_prefix_complete": false,
+      "n": 11
+    },
+    {
+      "affine_language_count": 8191,
+      "canonical_observed": 5462,
+      "coverage": 0.6668294469539738,
+      "finite_prefix_complete": false,
+      "n": 12
+    },
+    {
+      "affine_language_count": 16383,
+      "canonical_observed": 7179,
+      "coverage": 0.4381981322102179,
+      "finite_prefix_complete": false,
+      "n": 13
+    },
+    {
+      "affine_language_count": 32767,
+      "canonical_observed": 8412,
+      "coverage": 0.25672170171208836,
+      "finite_prefix_complete": false,
+      "n": 14
+    },
+    {
+      "affine_language_count": 65535,
+      "canonical_observed": 9142,
+      "coverage": 0.1394979781795987,
+      "finite_prefix_complete": false,
+      "n": 15
+    },
+    {
+      "affine_language_count": 131071,
+      "canonical_observed": 9548,
+      "coverage": 0.0728460147553616,
+      "finite_prefix_complete": false,
+      "n": 16
+    }
+  ],
+  "finite_prefix_realizes_full_affine_counts_through_n": 7,
+  "interval_ambiguities": 0,
+  "interval_precision_decimal_digits": 3500,
+  "minimum_boundary_margin": "0.00019457731565301189272276750182523211879459612513914504448381041669763112452465241",
+  "minimum_boundary_margin_A": 1417
+}

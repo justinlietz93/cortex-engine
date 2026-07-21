@@ -1,0 +1,239 @@
+mkdir -p build
+clang -c -fPIC asm/x86_64/qbl_b_u64.S -o build/qbl_b_u64.o
+clang -c -fPIC asm/x86_64/qbl_inspect_u64.S -o build/qbl_inspect_u64.o
+clang -c -fPIC asm/x86_64/qbl_step_u64.S -o build/qbl_step_u64.o
+clang -c -fPIC asm/x86_64/qbl_step_wide_v0.S -o build/qbl_step_wide_v0.o
+./scripts/audit_kernel_object.sh build/qbl_b_u64.o
+PASS: no undefined symbols, external calls, or syscalls
+symbols: qbl_b_u64 qbl_kernel_abi_version qbl_kernel_pair_align qbl_kernel_pair_size qbl_kernel_pair_u_offset qbl_kernel_pair_v_offset 
+./scripts/audit_kernel_object.sh build/qbl_inspect_u64.o
+PASS: no undefined symbols, external calls, or syscalls
+symbols: qbl_inspect_u64 qbl_kernel_inspect_state_align qbl_kernel_inspect_state_domain_offset qbl_kernel_inspect_state_local_position_offset qbl_kernel_inspect_state_quarter_turns_offset qbl_kernel_inspect_state_size qbl_kernel_inspect_state_u_offset qbl_kernel_inspect_state_v_offset qbl_kernel_inspection_align qbl_kernel_inspection_can_b_offset qbl_kernel_inspection_can_q_offset qbl_kernel_inspection_candidate_product_hi_offset qbl_kernel_inspection_candidate_product_lo_offset qbl_kernel_inspection_capacity_exponent_offset qbl_kernel_inspection_current_product_hi_offset qbl_kernel_inspection_current_product_lo_offset qbl_kernel_inspection_global_position_offset qbl_kernel_inspection_next_u_offset qbl_kernel_inspection_next_v_offset qbl_kernel_inspection_phase_positions_offset qbl_kernel_inspection_primitive_offset qbl_kernel_inspection_reason_offset qbl_kernel_inspection_size qbl_kernel_inspection_terminal_position_offset 
+./scripts/audit_kernel_object.sh build/qbl_step_u64.o
+PASS: no undefined symbols, external calls, or syscalls
+internal assembly calls: 7
+symbols: qbl_kernel_orthad_axis_align qbl_kernel_orthad_axis_current_product_hi_offset qbl_kernel_orthad_axis_current_product_lo_offset qbl_kernel_orthad_axis_flags_offset qbl_kernel_orthad_axis_origin_product_hi_offset qbl_kernel_orthad_axis_origin_product_lo_offset qbl_kernel_orthad_axis_phase_quadrant_offset qbl_kernel_orthad_axis_size qbl_kernel_orthad_local_state_align qbl_kernel_orthad_local_state_axes_offset qbl_kernel_orthad_local_state_axis_capacity_offset qbl_kernel_orthad_local_state_axis_count_offset qbl_kernel_orthad_local_state_domain_offset qbl_kernel_orthad_local_state_local_position_offset qbl_kernel_orthad_local_state_quarter_turns_offset qbl_kernel_orthad_local_state_size qbl_kernel_orthad_local_state_u_offset qbl_kernel_orthad_local_state_v_offset qbl_kernel_retained_state_align qbl_kernel_retained_state_domain_offset qbl_kernel_retained_state_local_position_offset qbl_kernel_retained_state_quarter_turns_offset qbl_kernel_retained_state_size qbl_kernel_retained_state_u_offset qbl_kernel_retained_state_v_offset qbl_kernel_retained_state_word_bytes_offset qbl_kernel_retained_state_word_capacity_offset qbl_kernel_retained_state_word_length_offset qbl_kernel_transition_after_capacity_exponent_offset qbl_kernel_transition_after_global_position_offset qbl_kernel_transition_after_phase_positions_offset qbl_kernel_transition_after_product_hi_offset qbl_kernel_transition_after_product_lo_offset qbl_kernel_transition_align qbl_kernel_transition_before_capacity_exponent_offset qbl_kernel_transition_before_global_position_offset qbl_kernel_transition_before_phase_positions_offset qbl_kernel_transition_before_product_hi_offset qbl_kernel_transition_before_product_lo_offset qbl_kernel_transition_primitive_offset qbl_kernel_transition_reason_offset qbl_kernel_transition_size qbl_kernel_transition_state_changed_offset qbl_ranges_overlap_internal qbl_step_orthad_local_u64 qbl_step_record_u64 qbl_step_u64 
+./scripts/audit_kernel_object.sh build/qbl_step_wide_v0.o
+PASS: no undefined symbols, external calls, or syscalls
+internal assembly calls: 5
+symbols: qbl_step_wide_v0 
+./scripts/audit_snapshot_schema.sh
+PASS: snapshot schema contains custody + retained Orthad only
+forbidden persistent history fields: absent
+./scripts/audit_world_authority.sh .
+PASS: world-core has no imported QBL/Xi scheduler or persistent word dependency
+PASS: no-work and inert world-admission boundaries are present
+./scripts/audit_local_causality.sh .
+PASS: local cells advance only from admitted work; no global cadence is imported
+PASS: B/Q/L remains a transient receipt and has no gameplay interpretation
+PASS: production coupled state contains no persistent primitive word
+./scripts/audit_hierarchical_causality.sh .
+PASS: cross-cell coordination is version-guarded, staged, and atomic
+PASS: coordination IDs are scoped evidence, not a global simulation tick
+PASS: coordinator admits work but never selects or dispatches B/Q/L
+./scripts/audit_active_frontier.sh .
+PASS: bounded active frontiers are version-guarded, canonicalized, staged, and atomic
+PASS: inactive cells remain outside the transaction working set
+PASS: regional coordination admits work without selecting or dispatching B/Q/L
+./scripts/audit_wide_storage.sh .
+PASS: wide pair/product storage is caller-provisioned and allocation-free
+PASS: provisioning demand is advisory and authoritative state remains rollback-safe
+./scripts/audit_cell_persistence.sh .
+PASS: combined snapshots contain one local Phase/world cell and no primitive word
+PASS: cells are independently streamable without a regional or world-wide save barrier
+PASS: provisioning slack and lookup buckets are reconstructed rather than retained as semantic history
+./scripts/audit_effect_pipeline.sh .
+PASS: render/audio/stream effects are version-tagged observational records
+PASS: stale presentation results are discarded without simulation authority
+PASS: effect pipeline has no global tick or QBL primitive-dispatch surface
+./scripts/audit_completion_stream.sh .
+PASS: only registered stream-request effects admit completion events
+PASS: completion records retain stable identities and source versions, not machine-local addresses or timing
+PASS: external arrival order is replayable and admission IDs remain stream-scoped
+./scripts/audit_streamed_slice.sh .
+PASS: streamed-zone slice connects local causes, world intents, effects, and completions
+PASS: completion admission alone has no simulation mutation authority
+PASS: QBL remains locally selected with no global tick or primitive dispatcher
+./scripts/audit_zone_traversal.sh .
+PASS: two-zone traversal stages source and destination Phase/world cells and publishes both or neither
+PASS: destination completion is version-gated while source remains independently active
+PASS: each participant self-selects B/Q/L with no global tick or external primitive dispatch
+./scripts/audit_return_journey.sh .
+PASS: an empty origin can be snapshotted, evicted, and restored without advancing simulation
+PASS: the active zone continues independently while the origin is nonresident
+PASS: return handoff stages both autonomous Phase/world participants and publishes both or neither
+./scripts/audit_route_custody.sh .
+PASS: bounded route custody retains each zone independently and permits empty nonactive eviction
+PASS: adjacent handoff is version-guarded, pair-atomic, and locally QBL-autonomous
+PASS: residency operations have no simulation cadence or primitive-selection authority
+./scripts/audit_graph_custody.sh .
+PASS: bounded adjacency graphs canonicalize stable scoped edges independent of input order
+PASS: admitted edge handoff is version-guarded, pair-atomic, and locally QBL-autonomous
+PASS: inactive branches retain independent residency without simulation cadence authority
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/reference/qbl_reference.c -o build/qbl_reference.o
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp0_cp1.c build/qbl_b_u64.o build/qbl_reference.o -o build/test_cp0_cp1
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp2.c build/qbl_inspect_u64.o build/qbl_reference.o -o build/test_cp2
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp3.c build/qbl_inspect_u64.o build/qbl_step_u64.o build/qbl_reference.o -o build/test_cp3
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp4.c build/qbl_step_u64.o build/qbl_reference.o -o build/test_cp4
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp5.c build/qbl_step_u64.o build/qbl_reference.o -o build/test_cp5
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -fPIC -c native/persistence/qbl_snapshot.c -o build/qbl_snapshot.o
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp6.c build/qbl_step_u64.o build/qbl_snapshot.o -o build/test_cp6
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/world_core_v0.c -o build/world_core_v0.o
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp7.c build/world_core_v0.o -o build/test_cp7
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_world_cell_v0.c -o build/phase_world_cell_v0.o
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp8.c build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o -o build/test_cp8
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_causal_pair_v0.c -o build/phase_causal_pair_v0.o
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp9.c build/phase_causal_pair_v0.o build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o -o build/test_cp9
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_causal_region_v0.c -o build/phase_causal_region_v0.o
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp10.c build/phase_causal_region_v0.o build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o -o build/test_cp10
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_wide_v0.c -o build/phase_wide_v0.o
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/reference/qbl_wide_reference.c -o build/qbl_wide_reference.o
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp11.c build/phase_wide_v0.o build/qbl_step_wide_v0.o build/qbl_wide_reference.o build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o -o build/test_cp11
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -fPIC -c native/persistence/phase_cell_snapshot_v1.c -o build/phase_cell_snapshot_v1.o
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp12.c build/phase_cell_snapshot_v1.o build/phase_wide_v0.o build/qbl_step_wide_v0.o build/world_core_v0.o -o build/test_cp12
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_effect_pipeline_v0.c -o build/phase_effect_pipeline_v0.o
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp13.c build/phase_effect_pipeline_v0.o -o build/test_cp13
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_completion_stream_v0.c -o build/phase_completion_stream_v0.o
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp14.c build/phase_completion_stream_v0.o -o build/test_cp14
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_streamed_slice_v0.c -o build/phase_streamed_slice_v0.o
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp15.c build/phase_streamed_slice_v0.o build/phase_completion_stream_v0.o build/phase_effect_pipeline_v0.o build/phase_wide_v0.o build/qbl_step_wide_v0.o build/world_core_v0.o -o build/test_cp15
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_zone_traversal_v0.c -o build/phase_zone_traversal_v0.o
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp16.c build/phase_zone_traversal_v0.o build/phase_completion_stream_v0.o build/phase_effect_pipeline_v0.o build/phase_wide_v0.o build/qbl_step_wide_v0.o build/world_core_v0.o -o build/test_cp16
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_return_journey_v0.c -o build/phase_return_journey_v0.o
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp17.c build/phase_return_journey_v0.o build/phase_zone_traversal_v0.o build/phase_cell_snapshot_v1.o build/phase_completion_stream_v0.o build/phase_effect_pipeline_v0.o build/phase_wide_v0.o build/qbl_step_wide_v0.o build/world_core_v0.o -o build/test_cp17
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_route_custody_v0.c -o build/phase_route_custody_v0.o
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp18.c build/phase_route_custody_v0.o build/phase_cell_snapshot_v1.o build/phase_wide_v0.o build/qbl_step_wide_v0.o build/world_core_v0.o -o build/test_cp18
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_graph_custody_v0.c -o build/phase_graph_custody_v0.o
+clang -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp19.c build/phase_graph_custody_v0.o build/phase_cell_snapshot_v1.o build/phase_wide_v0.o build/qbl_step_wide_v0.o build/world_core_v0.o -o build/test_cp19
+build/test_cp0_cp1
+exhaustive ordered-pair cases: 524800
+u64 corridor successful steps before overflow: 91
+PASS CP0 ABI + CP1 balanced-refinement kernel
+build/test_cp2
+inspection boundary trace: BQQBBBQBQBBQBBLB
+exhaustive CP2 inspection cases: 786240
+deterministic generated CP2 cases: 250000
+PASS CP2 primitive admission inspection
+build/test_cp3
+CP3 exhaustive differential states: 386880
+CP3 generated differential states: 250000
+CP3 canonical trace: BQQBBBQBQBBQBBL then B -> (89,144)
+CP3 no-cadence control: transition 64 is B; L occurs at 15 and 45
+PASS CP3 atomic primitive custody transition
+build/test_cp4
+CP4 canonical packed word: 69 65 96 35 (15 primitives)
+CP4 generated differential states: 300000
+CP4 64-prefix replay: PASS; transition 64 remains B
+PASS: CP4 exact packed primitive-word custody
+build/test_cp5
+CP5 differential local-Orthad states: 55800
+CP5 canonical local Orthad: first axis latches i/4895
+CP5 trace independence: PASS
+CP5 wordless snapshot continuation: PASS
+PASS CP5 transient primitive -> retained local Orthad mutation
+build/test_cp6
+CP6 deterministic native snapshot prefixes: 81
+CP6 canonical sizes: transition15=176 transition45=216 bytes
+CP6 destroy/load continuation: transition45 + 19 == transition64
+CP6 corruption/truncation/failure atomicity: PASS
+PASS CP6 canonical wordless snapshot and restoration
+build/test_cp7
+CP7 canonical cause ordering: PASS
+CP7 fixed-capacity SoA identity and generation: PASS
+CP7 atomic validation/commit and no-work behavior: PASS
+CP7 additive wide fold and explicit rejection: PASS
+CP7 Xi world-admission port: NOT_DERIVED and inert
+PASS CP7 one-zone world-core skeleton
+build/test_cp8
+CP8 no-work local cell stability: PASS
+CP8 joint Phase+world commit: PASS
+CP8 world-fault and phase-fault rollback: PASS
+CP8 independent local progression depths: PASS
+CP8 primitive receipt has no gameplay interpretation: PASS
+PASS CP8 local-causal Phase world transaction
+build/test_cp9
+CP9 pair no-work stability: PASS
+CP9 canonical two-cell commit with autonomous B/Q: PASS
+CP9 participant fault rolls back both cells: PASS
+CP9 stale-version rejection precedes local mutation: PASS
+CP9 participant-order invariance and scoped coordination IDs: PASS
+PASS CP9 hierarchical causal pair coordination
+build/test_cp10
+CP10 regional no-work stability: PASS
+CP10 four-cell autonomous B/Q/B/L frontier: PASS
+CP10 canonical participant ordering: PASS
+CP10 stale/fault rollback across entire frontier: PASS
+CP10 disjoint frontier commutativity: PASS
+CP10 inactive-cell isolation and duplicate rejection: PASS
+PASS CP10 bounded regional active-frontier transaction
+build/test_cp11
+CP11 assembly/reference wide differential through 623 transitions: PASS
+CP11 deterministic limb demands at 155/313/469 and max exhaustion at 624: PASS
+CP11 u64-to-wide retry commits the original cause exactly once: PASS
+CP11 retained Orthad products extend beyond u128: PASS
+CP11 regional provisioning failure rolls back the complete frontier: PASS
+PASS CP11 fixed-width exhaustion and wide retained storage
+build/test_cp12
+CP12 combined wide Phase/world snapshot roundtrip: PASS
+CP12 destroy/load/continue equivalence through 520 commits: PASS
+CP12 corruption/truncation rejection and decode atomicity: PASS
+CP12 valid-checksum semantic corruption rejection: PASS
+CP12 independent cell streaming without regional save barrier: PASS
+CP12 wordless local receipt with no global tick/coordinator state: PASS
+PASS CP12 combined local-cell persistence
+build/test_cp13
+CP13 canonical immutable effect ordering: PASS
+CP13 source-region and source-cell version tags: PASS
+CP13 stale presentation result discard without simulation mutation: PASS
+CP13 future-version result remains pending: PASS
+CP13 render/audio/stream records share one deterministic pipeline: PASS
+CP13 capacity and invalid-effect failure atomicity: PASS
+PASS CP13 version-tagged presentation effect pipeline
+build/test_cp14
+CP14 stream-effect registration boundary: PASS
+CP14 exact source-version inheritance without address retention: PASS
+CP14 external arrival order and deterministic replay: PASS
+CP14 duplicate completion idempotence: PASS
+CP14 mismatch and capacity failure atomicity: PASS
+CP14 scoped admission IDs with no global cadence: PASS
+PASS CP14 deterministic impure-completion admission stream
+build/test_cp15
+CP15 streamed-zone bootstrap emits one versioned asset request: PASS
+CP15 completion admission alone has no simulation authority: PASS
+CP15 stale completion cannot activate an advanced local cell: PASS
+CP15 activation world fault rolls back Phase and preserves retry: PASS
+CP15 duplicate activation is exactly-once and idempotent: PASS
+CP15 complete streamed-world slice replays deterministically: PASS
+PASS CP15 narrow playable streamed-world data slice
+build/test_cp16
+CP16 completion admission leaves both simulation cells unchanged: PASS
+CP16 source remains locally active while destination streaming is pending: PASS
+CP16 atomic actor handoff preserves health and stable traveler identity: PASS
+CP16 stale destination completion rejects before either handoff mutation: PASS
+CP16 provisioning fault rolls back both cells and retries the same completion: PASS
+CP16 duplicate handoff is exactly-once and deterministic replay matches: PASS
+PASS CP16 two-zone streamed traversal transaction
+build/test_cp17
+CP17 empty origin snapshot and eviction leave active simulation unchanged: PASS
+CP17 active zone continues while origin is nonresident: PASS
+CP17 restore reproduces exact origin Phase/world state: PASS
+CP17 corrupt snapshot rejection is atomic: PASS
+CP17 explicit return handoff preserves health and stable traveler identity: PASS
+CP17 provisioning fault rolls back both cells and retries the same return cause: PASS
+CP17 duplicate return is idempotent and deterministic replay matches: PASS
+PASS CP17 evictable origin and deterministic return journey
+build/test_cp18
+CP18 bounded route advances with nonactive members nonresident: PASS
+CP18 stale guard and nonparticipant isolation: PASS
+CP18 corrupt retained-slot snapshot rejection is atomic: PASS
+CP18 provisioning fault rolls back route and retries same cause: PASS
+CP18 duplicate handoff idempotence and deterministic replay: PASS
+PASS CP18 retained multi-zone route custody
+build/test_cp19
+CP19 branching graph advances while inactive branches are nonresident: PASS
+CP19 edge input order canonicalizes to stable scoped edge admission: PASS
+CP19 nonedge and stale guards precede pair mutation; nonparticipants stay isolated: PASS
+CP19 corrupt retained-node snapshot rejection is atomic: PASS
+CP19 provisioning fault rolls back graph and retries the same edge cause: PASS
+CP19 duplicate handoff idempotence, graph validation, and deterministic replay: PASS
+PASS CP19 branching route graph custody

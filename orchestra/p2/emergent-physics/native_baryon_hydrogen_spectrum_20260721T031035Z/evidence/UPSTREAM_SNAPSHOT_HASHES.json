@@ -1,0 +1,13 @@
+{
+  "upstream_snapshots/01_light_identification_summary.json": "0261eea5b1339d951147e38e5d00ac27ba834a8615316c58cadbc12bd4385f55",
+  "upstream_snapshots/02_area_biform_summary.json": "ad6d284a917ac6fd0c5823429c11e700d0ab33cd4f2b85a26ea22204a32737c1",
+  "upstream_snapshots/03_first_L_cascade_summary.json": "cbe8c924876efe8716f2201266afe5074f8c3b17fedbb81c576ecba6bd866b59",
+  "upstream_snapshots/04_pre_large_scale_summary.json": "2c0df71216456eaf4fb0cf3ce794bf6d97144ed88fa157f68b98f5b4de4a8eab",
+  "upstream_snapshots/05_four_predeep_summary.json": "9fab6ee19b6430fe00cf3d7bf11fa122c24d502373c5ac532cfa31fc12b30393",
+  "upstream_snapshots/06_native_operator_summary.json": "d3b1bad8e8a7559e4c965167a75cb5646a0305e219a2704e69cf7c43d9ece4da",
+  "upstream_snapshots/07_native_lepton_summary.json": "54b2f09ff9634079f3c79143d04d8fc3f106dfa61f93ecf22a4681f39876f7c3",
+  "upstream_snapshots/08_native_search_summary.json": "4604f8b953dafd949ef6eff55a3a803a1ef149c69223c4418f205f39c170d818",
+  "upstream_snapshots/09_native_color_flux_summary.json": "3cc8d46c3781bcbf20a2f7ca6c5779fca3b6d01a68a35163033edd1c3e120f38",
+  "upstream_snapshots/10_first_generation_summary.json": "3799f93c9a8224b4e6917528c6ddf72c720b405b3a3243f1bea25e1f793357de",
+  "upstream_snapshots/11_color_singlet_summary.json": "17babb50d5acb43a3578014c8c1fdbd2c61df9c0edcd42a273f79c3da1e32418"
+}

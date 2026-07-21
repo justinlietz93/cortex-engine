@@ -1,0 +1,5 @@
+{
+  "compiled": false,
+  "lean_binary": null,
+  "verdict": "NOT EXECUTED \u2014 Lean 4 is not installed in the execution container; theorem source is included and all corresponding arithmetic obligations are executed in SymPy/Jupyter."
+}

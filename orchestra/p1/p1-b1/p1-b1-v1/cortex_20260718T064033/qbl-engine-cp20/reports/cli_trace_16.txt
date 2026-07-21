@@ -1,0 +1,19 @@
+start  A=0 k=0 quarter_turns=0 q=(1,1)
+transition=1 primitive=B A=0 k=0 quarter_turns=0 q=(1,2) j=1
+transition=2 primitive=Q A=0 k=1 quarter_turns=1 q=(1,2) j=2
+transition=3 primitive=Q A=0 k=2 quarter_turns=2 q=(1,2) j=3
+transition=4 primitive=B A=0 k=2 quarter_turns=2 q=(2,3) j=3
+transition=5 primitive=B A=0 k=2 quarter_turns=2 q=(3,5) j=3
+transition=6 primitive=B A=0 k=2 quarter_turns=2 q=(5,8) j=3
+transition=7 primitive=Q A=0 k=3 quarter_turns=3 q=(5,8) j=4
+transition=8 primitive=B A=0 k=3 quarter_turns=3 q=(8,13) j=4
+transition=9 primitive=Q A=0 k=4 quarter_turns=4 q=(8,13) j=5
+transition=10 primitive=B A=0 k=4 quarter_turns=4 q=(13,21) j=5
+transition=11 primitive=B A=0 k=4 quarter_turns=4 q=(21,34) j=5
+transition=12 primitive=Q A=0 k=5 quarter_turns=5 q=(21,34) j=6
+transition=13 primitive=B A=0 k=5 quarter_turns=5 q=(34,55) j=6
+transition=14 primitive=B A=0 k=5 quarter_turns=5 q=(55,89) j=6
+transition=15 primitive=L A=1 k=0 quarter_turns=5 q=(55,89) j=7
+transition=16 primitive=B A=1 k=0 quarter_turns=5 q=(89,144) j=7
+word=BQQBBBQBQBBQBBLB
+final  A=1 k=0 quarter_turns=5 q=(89,144)

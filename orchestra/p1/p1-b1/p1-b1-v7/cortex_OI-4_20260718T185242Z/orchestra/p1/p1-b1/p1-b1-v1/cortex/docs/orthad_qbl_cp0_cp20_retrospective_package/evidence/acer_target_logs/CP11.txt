@@ -1,0 +1,561 @@
+(base) justin@justin-Aspire-A315-24P:/media/justin/IronWolf/git/cortex$ cd qbl-engine-cp11
+chmod +x scripts/validate_cp11_target.sh
+./scripts/validate_cp11_target.sh
+rm -rf build
+mkdir -p build
+cc -c -fPIC asm/x86_64/qbl_b_u64.S -o build/qbl_b_u64.o
+cc -c -fPIC asm/x86_64/qbl_inspect_u64.S -o build/qbl_inspect_u64.o
+cc -c -fPIC asm/x86_64/qbl_step_u64.S -o build/qbl_step_u64.o
+cc -c -fPIC asm/x86_64/qbl_step_wide_v0.S -o build/qbl_step_wide_v0.o
+./scripts/audit_kernel_object.sh build/qbl_b_u64.o
+PASS: no undefined symbols, external calls, or syscalls
+symbols: qbl_b_u64 qbl_kernel_abi_version qbl_kernel_pair_align qbl_kernel_pair_size qbl_kernel_pair_u_offset qbl_kernel_pair_v_offset 
+./scripts/audit_kernel_object.sh build/qbl_inspect_u64.o
+PASS: no undefined symbols, external calls, or syscalls
+symbols: qbl_inspect_u64 qbl_kernel_inspection_align qbl_kernel_inspection_can_b_offset qbl_kernel_inspection_candidate_product_hi_offset qbl_kernel_inspection_candidate_product_lo_offset qbl_kernel_inspection_can_q_offset qbl_kernel_inspection_capacity_exponent_offset qbl_kernel_inspection_current_product_hi_offset qbl_kernel_inspection_current_product_lo_offset qbl_kernel_inspection_global_position_offset qbl_kernel_inspection_next_u_offset qbl_kernel_inspection_next_v_offset qbl_kernel_inspection_phase_positions_offset qbl_kernel_inspection_primitive_offset qbl_kernel_inspection_reason_offset qbl_kernel_inspection_size qbl_kernel_inspection_terminal_position_offset qbl_kernel_inspect_state_align qbl_kernel_inspect_state_domain_offset qbl_kernel_inspect_state_local_position_offset qbl_kernel_inspect_state_quarter_turns_offset qbl_kernel_inspect_state_size qbl_kernel_inspect_state_u_offset qbl_kernel_inspect_state_v_offset 
+./scripts/audit_kernel_object.sh build/qbl_step_u64.o
+PASS: no undefined symbols, external calls, or syscalls
+internal assembly calls: 7
+symbols: qbl_kernel_orthad_axis_align qbl_kernel_orthad_axis_current_product_hi_offset qbl_kernel_orthad_axis_current_product_lo_offset qbl_kernel_orthad_axis_flags_offset qbl_kernel_orthad_axis_origin_product_hi_offset qbl_kernel_orthad_axis_origin_product_lo_offset qbl_kernel_orthad_axis_phase_quadrant_offset qbl_kernel_orthad_axis_size qbl_kernel_orthad_local_state_align qbl_kernel_orthad_local_state_axes_offset qbl_kernel_orthad_local_state_axis_capacity_offset qbl_kernel_orthad_local_state_axis_count_offset qbl_kernel_orthad_local_state_domain_offset qbl_kernel_orthad_local_state_local_position_offset qbl_kernel_orthad_local_state_quarter_turns_offset qbl_kernel_orthad_local_state_size qbl_kernel_orthad_local_state_u_offset qbl_kernel_orthad_local_state_v_offset qbl_kernel_retained_state_align qbl_kernel_retained_state_domain_offset qbl_kernel_retained_state_local_position_offset qbl_kernel_retained_state_quarter_turns_offset qbl_kernel_retained_state_size qbl_kernel_retained_state_u_offset qbl_kernel_retained_state_v_offset qbl_kernel_retained_state_word_bytes_offset qbl_kernel_retained_state_word_capacity_offset qbl_kernel_retained_state_word_length_offset qbl_kernel_transition_after_capacity_exponent_offset qbl_kernel_transition_after_global_position_offset qbl_kernel_transition_after_phase_positions_offset qbl_kernel_transition_after_product_hi_offset qbl_kernel_transition_after_product_lo_offset qbl_kernel_transition_align qbl_kernel_transition_before_capacity_exponent_offset qbl_kernel_transition_before_global_position_offset qbl_kernel_transition_before_phase_positions_offset qbl_kernel_transition_before_product_hi_offset qbl_kernel_transition_before_product_lo_offset qbl_kernel_transition_primitive_offset qbl_kernel_transition_reason_offset qbl_kernel_transition_size qbl_kernel_transition_state_changed_offset qbl_ranges_overlap_internal qbl_step_orthad_local_u64 qbl_step_record_u64 qbl_step_u64 
+./scripts/audit_kernel_object.sh build/qbl_step_wide_v0.o
+PASS: no undefined symbols, external calls, or syscalls
+internal assembly calls: 5
+symbols: qbl_step_wide_v0 
+./scripts/audit_snapshot_schema.sh
+PASS: snapshot schema contains custody + retained Orthad only
+forbidden persistent history fields: absent
+./scripts/audit_world_authority.sh .
+PASS: world-core has no imported QBL/Xi scheduler or persistent word dependency
+PASS: no-work and inert world-admission boundaries are present
+./scripts/audit_local_causality.sh .
+PASS: local cells advance only from admitted work; no global cadence is imported
+PASS: B/Q/L remains a transient receipt and has no gameplay interpretation
+PASS: production coupled state contains no persistent primitive word
+./scripts/audit_hierarchical_causality.sh .
+PASS: cross-cell coordination is version-guarded, staged, and atomic
+PASS: coordination IDs are scoped evidence, not a global simulation tick
+PASS: coordinator admits work but never selects or dispatches B/Q/L
+./scripts/audit_active_frontier.sh .
+PASS: bounded active frontiers are version-guarded, canonicalized, staged, and atomic
+PASS: inactive cells remain outside the transaction working set
+PASS: regional coordination admits work without selecting or dispatching B/Q/L
+./scripts/audit_wide_storage.sh .
+PASS: wide pair/product storage is caller-provisioned and allocation-free
+PASS: provisioning demand is advisory and authoritative state remains rollback-safe
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/reference/qbl_reference.c -o build/qbl_reference.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp0_cp1.c build/qbl_b_u64.o build/qbl_reference.o -o build/test_cp0_cp1
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp2.c build/qbl_inspect_u64.o build/qbl_reference.o -o build/test_cp2
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp3.c build/qbl_inspect_u64.o build/qbl_step_u64.o build/qbl_reference.o -o build/test_cp3
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp4.c build/qbl_step_u64.o build/qbl_reference.o -o build/test_cp4
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp5.c build/qbl_step_u64.o build/qbl_reference.o -o build/test_cp5
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -fPIC -c native/persistence/qbl_snapshot.c -o build/qbl_snapshot.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp6.c build/qbl_step_u64.o build/qbl_snapshot.o -o build/test_cp6
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/world_core_v0.c -o build/world_core_v0.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp7.c build/world_core_v0.o -o build/test_cp7
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_world_cell_v0.c -o build/phase_world_cell_v0.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp8.c build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o -o build/test_cp8
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_causal_pair_v0.c -o build/phase_causal_pair_v0.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp9.c build/phase_causal_pair_v0.o build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o -o build/test_cp9
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_causal_region_v0.c -o build/phase_causal_region_v0.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp10.c build/phase_causal_region_v0.o build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o -o build/test_cp10
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_wide_v0.c -o build/phase_wide_v0.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/reference/qbl_wide_reference.c -o build/qbl_wide_reference.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tests/test_cp11.c build/phase_wide_v0.o build/qbl_step_wide_v0.o build/qbl_wide_reference.o build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o -o build/test_cp11
+build/test_cp0_cp1
+exhaustive ordered-pair cases: 524800
+u64 corridor successful steps before overflow: 91
+PASS CP0 ABI + CP1 balanced-refinement kernel
+build/test_cp2
+inspection boundary trace: BQQBBBQBQBBQBBLB
+exhaustive CP2 inspection cases: 786240
+deterministic generated CP2 cases: 250000
+PASS CP2 primitive admission inspection
+build/test_cp3
+CP3 exhaustive differential states: 386880
+CP3 generated differential states: 250000
+CP3 canonical trace: BQQBBBQBQBBQBBL then B -> (89,144)
+CP3 no-cadence control: transition 64 is B; L occurs at 15 and 45
+PASS CP3 atomic primitive custody transition
+build/test_cp4
+CP4 canonical packed word: 69 65 96 35 (15 primitives)
+CP4 generated differential states: 300000
+CP4 64-prefix replay: PASS; transition 64 remains B
+PASS: CP4 exact packed primitive-word custody
+build/test_cp5
+CP5 differential local-Orthad states: 55800
+CP5 canonical local Orthad: first axis latches i/4895
+CP5 trace independence: PASS
+CP5 wordless snapshot continuation: PASS
+PASS CP5 transient primitive -> retained local Orthad mutation
+build/test_cp6
+CP6 deterministic native snapshot prefixes: 81
+CP6 canonical sizes: transition15=176 transition45=216 bytes
+CP6 destroy/load continuation: transition45 + 19 == transition64
+CP6 corruption/truncation/failure atomicity: PASS
+PASS CP6 canonical wordless snapshot and restoration
+build/test_cp7
+CP7 canonical cause ordering: PASS
+CP7 fixed-capacity SoA identity and generation: PASS
+CP7 atomic validation/commit and no-work behavior: PASS
+CP7 additive wide fold and explicit rejection: PASS
+CP7 Xi world-admission port: NOT_DERIVED and inert
+PASS CP7 one-zone world-core skeleton
+build/test_cp8
+CP8 no-work local cell stability: PASS
+CP8 joint Phase+world commit: PASS
+CP8 world-fault and phase-fault rollback: PASS
+CP8 independent local progression depths: PASS
+CP8 primitive receipt has no gameplay interpretation: PASS
+PASS CP8 local-causal Phase world transaction
+build/test_cp9
+CP9 pair no-work stability: PASS
+CP9 canonical two-cell commit with autonomous B/Q: PASS
+CP9 participant fault rolls back both cells: PASS
+CP9 stale-version rejection precedes local mutation: PASS
+CP9 participant-order invariance and scoped coordination IDs: PASS
+PASS CP9 hierarchical causal pair coordination
+build/test_cp10
+CP10 regional no-work stability: PASS
+CP10 four-cell autonomous B/Q/B/L frontier: PASS
+CP10 canonical participant ordering: PASS
+CP10 stale/fault rollback across entire frontier: PASS
+CP10 disjoint frontier commutativity: PASS
+CP10 inactive-cell isolation and duplicate rejection: PASS
+PASS CP10 bounded regional active-frontier transaction
+build/test_cp11
+CP11 assembly/reference wide differential through 623 transitions: PASS
+CP11 deterministic limb demands at 155/313/469 and max exhaustion at 624: PASS
+CP11 u64-to-wide retry commits the original cause exactly once: PASS
+CP11 retained Orthad products extend beyond u128: PASS
+CP11 regional provisioning failure rolls back the complete frontier: PASS
+PASS CP11 fixed-width exhaustion and wide retained storage
+cc -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp0_cp1.c \
+	build/qbl_b_u64.o build/qbl_reference.o -o build/test_cp0_cp1_sanitized
+cc -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp2.c \
+	build/qbl_inspect_u64.o build/qbl_reference.o -o build/test_cp2_sanitized
+cc -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp3.c \
+	build/qbl_inspect_u64.o build/qbl_step_u64.o build/qbl_reference.o \
+	-o build/test_cp3_sanitized
+cc -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp4.c \
+	build/qbl_step_u64.o build/qbl_reference.o \
+	-o build/test_cp4_sanitized
+cc -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp5.c \
+	build/qbl_step_u64.o build/qbl_reference.o \
+	-o build/test_cp5_sanitized
+cc -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp6.c \
+	build/qbl_step_u64.o build/qbl_snapshot.o \
+	-o build/test_cp6_sanitized
+cc -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp7.c \
+	build/world_core_v0.o -o build/test_cp7_sanitized
+cc -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp8.c \
+	build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o \
+	-o build/test_cp8_sanitized
+cc -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp9.c \
+	build/phase_causal_pair_v0.o build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o \
+	-o build/test_cp9_sanitized
+cc -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp10.c \
+	build/phase_causal_region_v0.o build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o \
+	-o build/test_cp10_sanitized
+cc -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp11.c \
+	build/phase_wide_v0.o build/qbl_step_wide_v0.o build/qbl_wide_reference.o build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o \
+	-o build/test_cp11_sanitized
+ASAN_OPTIONS=detect_leaks=1 build/test_cp0_cp1_sanitized
+exhaustive ordered-pair cases: 524800
+u64 corridor successful steps before overflow: 91
+PASS CP0 ABI + CP1 balanced-refinement kernel
+ASAN_OPTIONS=detect_leaks=1 build/test_cp2_sanitized
+inspection boundary trace: BQQBBBQBQBBQBBLB
+exhaustive CP2 inspection cases: 786240
+deterministic generated CP2 cases: 250000
+PASS CP2 primitive admission inspection
+ASAN_OPTIONS=detect_leaks=1 build/test_cp3_sanitized
+CP3 exhaustive differential states: 386880
+CP3 generated differential states: 250000
+CP3 canonical trace: BQQBBBQBQBBQBBL then B -> (89,144)
+CP3 no-cadence control: transition 64 is B; L occurs at 15 and 45
+PASS CP3 atomic primitive custody transition
+ASAN_OPTIONS=detect_leaks=1 build/test_cp4_sanitized
+CP4 canonical packed word: 69 65 96 35 (15 primitives)
+CP4 generated differential states: 300000
+CP4 64-prefix replay: PASS; transition 64 remains B
+PASS: CP4 exact packed primitive-word custody
+ASAN_OPTIONS=detect_leaks=1 build/test_cp5_sanitized
+CP5 differential local-Orthad states: 55800
+CP5 canonical local Orthad: first axis latches i/4895
+CP5 trace independence: PASS
+CP5 wordless snapshot continuation: PASS
+PASS CP5 transient primitive -> retained local Orthad mutation
+ASAN_OPTIONS=detect_leaks=1 build/test_cp6_sanitized
+CP6 deterministic native snapshot prefixes: 81
+CP6 canonical sizes: transition15=176 transition45=216 bytes
+CP6 destroy/load continuation: transition45 + 19 == transition64
+CP6 corruption/truncation/failure atomicity: PASS
+PASS CP6 canonical wordless snapshot and restoration
+ASAN_OPTIONS=detect_leaks=1 build/test_cp7_sanitized
+CP7 canonical cause ordering: PASS
+CP7 fixed-capacity SoA identity and generation: PASS
+CP7 atomic validation/commit and no-work behavior: PASS
+CP7 additive wide fold and explicit rejection: PASS
+CP7 Xi world-admission port: NOT_DERIVED and inert
+PASS CP7 one-zone world-core skeleton
+ASAN_OPTIONS=detect_leaks=1 build/test_cp8_sanitized
+CP8 no-work local cell stability: PASS
+CP8 joint Phase+world commit: PASS
+CP8 world-fault and phase-fault rollback: PASS
+CP8 independent local progression depths: PASS
+CP8 primitive receipt has no gameplay interpretation: PASS
+PASS CP8 local-causal Phase world transaction
+ASAN_OPTIONS=detect_leaks=1 build/test_cp9_sanitized
+CP9 pair no-work stability: PASS
+CP9 canonical two-cell commit with autonomous B/Q: PASS
+CP9 participant fault rolls back both cells: PASS
+CP9 stale-version rejection precedes local mutation: PASS
+CP9 participant-order invariance and scoped coordination IDs: PASS
+PASS CP9 hierarchical causal pair coordination
+ASAN_OPTIONS=detect_leaks=1 build/test_cp10_sanitized
+CP10 regional no-work stability: PASS
+CP10 four-cell autonomous B/Q/B/L frontier: PASS
+CP10 canonical participant ordering: PASS
+CP10 stale/fault rollback across entire frontier: PASS
+CP10 disjoint frontier commutativity: PASS
+CP10 inactive-cell isolation and duplicate rejection: PASS
+PASS CP10 bounded regional active-frontier transaction
+ASAN_OPTIONS=detect_leaks=1 build/test_cp11_sanitized
+CP11 assembly/reference wide differential through 623 transitions: PASS
+CP11 deterministic limb demands at 155/313/469 and max exhaustion at 624: PASS
+CP11 u64-to-wide retry commits the original cause exactly once: PASS
+CP11 retained Orthad products extend beyond u128: PASS
+CP11 regional provisioning failure rolls back the complete frontier: PASS
+PASS CP11 fixed-width exhaustion and wide retained storage
+   Compiling qbl-abi v0.1.0 (/media/justin/IronWolf/git/cortex/qbl-engine-cp11/crates/qbl-abi)
+   Compiling qbl-kernel v0.1.0 (/media/justin/IronWolf/git/cortex/qbl-engine-cp11/crates/qbl-kernel)
+   Compiling world-core v0.1.0 (/media/justin/IronWolf/git/cortex/qbl-engine-cp11/crates/world-core)
+   Compiling qbl-reference v0.1.0 (/media/justin/IronWolf/git/cortex/qbl-engine-cp11/crates/qbl-reference)
+   Compiling qbl-persistence v0.1.0 (/media/justin/IronWolf/git/cortex/qbl-engine-cp11/crates/qbl-persistence)
+   Compiling world-cli v0.1.0 (/media/justin/IronWolf/git/cortex/qbl-engine-cp11/crates/world-cli)
+   Compiling phase-world v0.1.0 (/media/justin/IronWolf/git/cortex/qbl-engine-cp11/crates/phase-world)
+   Compiling phase-wide v0.1.0 (/media/justin/IronWolf/git/cortex/qbl-engine-cp11/crates/phase-wide)
+   Compiling qbl-cli v0.1.0 (/media/justin/IronWolf/git/cortex/qbl-engine-cp11/crates/qbl-cli)
+   Compiling phase-region v0.1.0 (/media/justin/IronWolf/git/cortex/qbl-engine-cp11/crates/phase-region)
+   Compiling phase-causal v0.1.0 (/media/justin/IronWolf/git/cortex/qbl-engine-cp11/crates/phase-causal)
+   Compiling phase-wide-cli v0.1.0 (/media/justin/IronWolf/git/cortex/qbl-engine-cp11/crates/phase-wide-cli)
+   Compiling phase-region-cli v0.1.0 (/media/justin/IronWolf/git/cortex/qbl-engine-cp11/crates/phase-region-cli)
+   Compiling phase-world-cli v0.1.0 (/media/justin/IronWolf/git/cortex/qbl-engine-cp11/crates/phase-world-cli)
+   Compiling phase-causal-cli v0.1.0 (/media/justin/IronWolf/git/cortex/qbl-engine-cp11/crates/phase-causal-cli)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.99s
+     Running unittests src/lib.rs (target/debug/deps/phase_causal-0d0aaa9a1cd6e8aa)
+
+running 7 tests
+test tests::pair_commit_preserves_local_qbl_autonomy ... ok
+test tests::coordination_ids_are_scoped_not_global ... ok
+test tests::no_work_preserves_cells_and_coordinator ... ok
+test tests::second_participant_fault_rolls_back_both ... ok
+test tests::participant_argument_order_does_not_change_result ... ok
+test tests::stale_version_rejects_before_any_local_step ... ok
+test tests::unrelated_cell_is_not_touched ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/phase_causal_cli-0ce694c7d9f1ca05)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/phase_region-7e16f7d1b5c5287d)
+
+running 7 tests
+test tests::duplicate_participant_is_rejected ... ok
+test tests::disjoint_frontiers_commute_and_leave_inactive_cell_untouched ... ok
+test tests::no_work_preserves_region_and_coordination_id ... ok
+test tests::stale_version_rejects_before_any_participant_steps ... ok
+test tests::participant_argument_order_is_canonical ... ok
+test tests::participant_fault_rolls_back_entire_frontier ... ok
+test tests::four_cell_frontier_preserves_each_local_qbl_choice ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/phase_region_cli-1f9332f0352d8c13)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/phase_wide-09122c3c871e2ad0)
+
+running 2 tests
+test tests::regional_provisioning_fault_rolls_back_every_participant ... ok
+test tests::provisioning_retry_is_exactly_once ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/phase_wide_cli-476059ea0c8082ca)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/phase_world-a5fc409d6bed70a2)
+
+running 7 tests
+test tests::local_cells_accumulate_independent_progression_depths ... ok
+test tests::active_axis_is_nonzero_when_l_is_committed ... ok
+test tests::one_local_cause_commits_phase_and_world_once ... ok
+test tests::primitive_receipt_does_not_change_world_intent_meaning ... ok
+test tests::world_fault_rolls_back_the_staged_phase ... ok
+test tests::phase_capacity_fault_prevents_world_commit ... ok
+test tests::no_work_changes_neither_phase_nor_world ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/phase_world_cli-90fb4ccb94e75698)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/qbl_abi-e0b1f91aa323e7ca)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/qbl_cli-330ee41bf378d08b)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/qbl_kernel-173440400973b89f)
+
+running 6 tests
+test tests::canonical_cp3_trace_and_no_fixed_64_event ... ok
+test tests::canonical_cp4_packed_history ... ok
+test tests::native_wordless_snapshot_roundtrip ... ok
+test tests::terminal_crossing_uses_current_anchor ... ok
+test tests::transient_primitive_mutates_local_orthad_without_word ... ok
+test tests::assembly_matches_reference_on_bounded_cp2_surface ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/lib.rs (target/debug/deps/qbl_persistence-49ade79a2ecf4b72)
+
+running 6 tests
+test tests::crc64_standard_vector ... ok
+test tests::snapshot_at_45_continues_to_the_uninterrupted_64_state ... ok
+test tests::spare_axis_capacity_is_not_authoritative_state ... ok
+test tests::native_and_rust_codecs_are_byte_exact_for_prefixes ... ok
+test tests::every_single_byte_corruption_is_rejected ... ok
+test tests::atomic_file_replace_and_process_style_resume ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/lib.rs (target/debug/deps/qbl_reference-b93fb31ee8991ad5)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/world_cli-8c31cd2f53ac7c70)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/world_core-4e480bf53676a39c)
+
+running 9 tests
+test tests::canonical_input_permutations_produce_identical_worlds ... ok
+test tests::exclusive_conflict_faults_without_partial_mutation ... ok
+test tests::additive_health_uses_one_wide_fold_and_is_permutation_invariant ... ok
+test tests::full_zone_spawn_is_explicit_rejection_without_key_consumption ... ok
+test tests::intent_without_cause_is_a_fault_and_state_is_unchanged ... ok
+test tests::no_work_does_not_advance_state ... ok
+test tests::stale_handle_is_invalid_after_slot_reuse ... ok
+test tests::xi_port_is_inert_and_not_derived ... ok
+test tests::zone_key_is_collision_free_at_v0_bounds ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests phase_causal
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests phase_region
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests phase_wide
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests phase_world
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests qbl_abi
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests qbl_kernel
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests qbl_persistence
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests qbl_reference
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests world_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Compiling phase-wide-cli v0.1.0 (/media/justin/IronWolf/git/cortex/qbl-engine-cp11/crates/phase-wide-cli)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.21s
+     Running `target/debug/phase-wide-cli corridor`
+commits=500
+pair_limb_limit=4
+limb_demands=[(155, 2), (313, 3), (469, 4)]
+v_highest_limb=00000000000020a5
+persistent_word_present=false
+retry_duplicated_world_commit=false
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_benchmark.c build/qbl_b_u64.o build/qbl_reference.o -o build/qbl-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_inspect_benchmark.c build/qbl_inspect_u64.o build/qbl_reference.o -o build/qbl-inspect-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_step_benchmark.c build/qbl_step_u64.o build/qbl_reference.o -o build/qbl-step-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_record_benchmark.c build/qbl_step_u64.o build/qbl_reference.o -o build/qbl-record-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_orthad_benchmark.c build/qbl_step_u64.o build/qbl_reference.o -o build/qbl-orthad-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_snapshot_benchmark.c build/qbl_step_u64.o build/qbl_snapshot.o -o build/qbl-snapshot-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_world_benchmark.c build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o -o build/phase-world-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_causal_benchmark.c build/phase_causal_pair_v0.o build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o -o build/phase-causal-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_region_benchmark.c build/phase_causal_region_v0.o build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o -o build/phase-region-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_wide_benchmark.c build/phase_wide_v0.o build/qbl_step_wide_v0.o build/world_core_v0.o -o build/phase-wide-benchmark
+build/qbl-benchmark
+{
+  "iterations": 20000000,
+  "assembly_seconds": 0.037992108,
+  "assembly_ns_per_call": 1.899605,
+  "assembly_calls_per_second": 526425119.659,
+  "reference_seconds": 0.043615888,
+  "reference_ns_per_call": 2.180794,
+  "kernel_checksum": 12960659502553441152,
+  "reference_checksum": 12960659502553441152
+}
+build/qbl-inspect-benchmark
+{
+  "iterations": 20000000,
+  "assembly_seconds": 0.329600546,
+  "assembly_ns_per_inspection": 16.480027,
+  "assembly_inspections_per_second": 60679511.132,
+  "reference_seconds": 0.397883192,
+  "reference_ns_per_inspection": 19.894160,
+  "assembly_checksum": 5254850253418383808,
+  "reference_checksum": 5254850253418383808
+}
+build/qbl-step-benchmark
+{
+  "iterations_per_primitive": 20000000,
+  "b_nanoseconds_per_step": 32.289732,
+  "q_nanoseconds_per_step": 31.634605,
+  "l_nanoseconds_per_step": 31.283659,
+  "b_steps_per_second": 30969597.394,
+  "q_steps_per_second": 31610952.126,
+  "l_steps_per_second": 31965569.961,
+  "sink": 20000000
+}
+build/qbl-record-benchmark
+{
+  "iterations_per_primitive": 10000000,
+  "b_nanoseconds_per_recorded_step": 48.145053,
+  "q_nanoseconds_per_recorded_step": 47.240166,
+  "l_nanoseconds_per_recorded_step": 47.055252,
+  "b_recorded_steps_per_second": 20770566.111,
+  "q_recorded_steps_per_second": 21168426.750,
+  "l_recorded_steps_per_second": 21251612.711,
+  "sink": 0
+}
+build/qbl-orthad-benchmark
+{
+  "iterations_per_primitive": 10000000,
+  "b_nanoseconds_per_orthad_step": 84.475360,
+  "q_nanoseconds_per_orthad_step": 84.052830,
+  "l_nanoseconds_per_orthad_step": 95.790620,
+  "b_steps_per_second": 11837771.449,
+  "q_steps_per_second": 11897279.394,
+  "l_steps_per_second": 10439435.467,
+  "sink": 0
+}
+build/qbl-snapshot-benchmark
+{
+  "iterations": 200000,
+  "snapshot_bytes": 216,
+  "encode_ns": 1400.229,
+  "decode_ns": 1456.739,
+  "sink": 0
+}
+build/phase-world-benchmark
+{
+  "iterations": 6400000,
+  "seconds": 7.115552318,
+  "nanoseconds_per_local_commit": 1111.805050,
+  "local_commits_per_second": 899438.261,
+  "sink": 9171379239245968512
+}
+build/phase-causal-benchmark
+{
+  "iterations": 640000,
+  "seconds": 2.761862590,
+  "nanoseconds_per_pair_commit": 4315.410297,
+  "pair_commits_per_second": 231727.676,
+  "sink": 0
+}
+build/phase-region-benchmark
+{
+  "iterations": 320000,
+  "participants_per_frontier": 4,
+  "seconds": 1.494111733,
+  "nanoseconds_per_frontier_commit": 4669.099166,
+  "frontier_commits_per_second": 214174.076,
+  "participant_commits_per_second": 856696.304,
+  "sink": 0
+}
+build/phase-wide-benchmark
+{
+  "iterations": 1000000,
+  "seconds": 1.773942330,
+  "nanoseconds_per_wide_local_commit": 1773.942330,
+  "wide_local_commits_per_second": 563716.183,
+  "sink": 3787616722967352839
+}
+(base) justin@justin-Aspire-A315-24P:/media/justin/IronWolf/git/cortex/qbl-engine-cp11$

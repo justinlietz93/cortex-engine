@@ -1,0 +1,4 @@
+stage,causal_index,completed_phases,native_event,matter_status
+first_L,15,+i,rank-two interface and first U(1) light host,wall opened but no completed sign kink
+second_L,45,+i|-i,exact half-turn sign wall closes,first localized chiral fermion zero mode; this is the first electron-like matter stage
+third_L,103,+i|-i|-i,same-chirality retained sector repeats while the original wall persists,"first larger electroweak/family replication stage, not the first fermion"

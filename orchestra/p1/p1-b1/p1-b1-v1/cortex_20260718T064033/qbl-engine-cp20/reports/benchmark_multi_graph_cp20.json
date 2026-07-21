@@ -1,0 +1,9 @@
+{
+  "iterations": 50000,
+  "travelers_per_iteration": 2,
+  "same_edge_requests_per_iteration": 2,
+  "seconds": 0.944490663,
+  "nanoseconds_per_conflict_and_handoff": 18889.813260,
+  "complete_conflicts_per_second": 52938.586,
+  "sink": 0
+}

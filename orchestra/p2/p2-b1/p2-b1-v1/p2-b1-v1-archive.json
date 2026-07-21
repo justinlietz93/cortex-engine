@@ -1,0 +1,53 @@
+{
+  "schema_version": 3,
+  "event_id": "691fd0ae85aa46dca585640d8a1b3c45",
+  "event_type": "coordinate_created",
+  "recorded_at": "2026-07-21T00:38:36-05:00",
+  "coordinate": {
+    "phase": 2,
+    "branch": 1,
+    "version": 1,
+    "phase_dir": "p2"
+  },
+  "coordinate_authority": "STRUCTURAL BOOTSTRAP",
+  "archive_action": "continue",
+  "placement": ".",
+  "source_agent": "Operator",
+  "guardian_subject": null,
+  "auditor_revision": false,
+  "result": "Package produced",
+  "next_agent": "Guardian",
+  "next_guardian_subject": "Operator",
+  "next_auditor_revision": false,
+  "project_status": "in_progress",
+  "next_state": {
+    "active_agent": "Guardian",
+    "guardian_subject": "Operator",
+    "auditor_revision": false,
+    "status": "in_progress",
+    "last_coordinate": {
+      "phase": 2,
+      "branch": 1,
+      "version": 1,
+      "phase_dir": "p2"
+    },
+    "last_event_id": "691fd0ae85aa46dca585640d8a1b3c45",
+    "last_manifest": "p2/p2-b1/p2-b1-v1/p2-b1-v1-archive.json"
+  },
+  "handoff": "Send the Operator package and response to Guardian",
+  "operator_note": null,
+  "files": [
+    {
+      "path": "emergent-physics-ledger-clean_20260721T053257Z.zip",
+      "type": "file",
+      "size": 26813834,
+      "sha256": "74a03fe1a594b02860aa3478bbebd2c925d6b811d33768779dadbcc4b1606f9a"
+    },
+    {
+      "path": "p2-b1-v1-operator-response.md",
+      "type": "file",
+      "size": 1233,
+      "sha256": "059d3c3ff9fa1f9f7c1f80610f1e604307824c84911bef654ab29fa7b07471ed"
+    }
+  ]
+}

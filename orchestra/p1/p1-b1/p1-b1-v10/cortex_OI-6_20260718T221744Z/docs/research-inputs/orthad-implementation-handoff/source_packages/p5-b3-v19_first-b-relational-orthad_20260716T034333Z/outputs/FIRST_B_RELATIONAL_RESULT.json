@@ -1,0 +1,99 @@
+{
+  "B": {
+    "next_pair": [
+      "1",
+      "2"
+    ],
+    "primitive_pair": [
+      "1",
+      "1"
+    ]
+  },
+  "P0": {
+    "chart_minus": {
+      "0": "1",
+      "1": "0"
+    },
+    "chart_plus": {
+      "0": "0",
+      "1": "1"
+    },
+    "edges": [
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "transfer_minus_to_plus": {
+      "0": "1",
+      "1": "0"
+    },
+    "transfer_plus_to_minus": {
+      "0": "1",
+      "1": "0"
+    },
+    "values": [
+      "0",
+      "1"
+    ]
+  },
+  "P1": {
+    "accepted": true,
+    "chart_minus": {
+      "0": "1",
+      "1": "0",
+      "1/2": "1/2"
+    },
+    "chart_plus": {
+      "0": "0",
+      "1": "1",
+      "1/2": "1/2"
+    },
+    "edges": [
+      [
+        "0",
+        "1/2"
+      ],
+      [
+        "0",
+        "1"
+      ],
+      [
+        "1/2",
+        "1"
+      ]
+    ],
+    "midpoint": "1/2",
+    "transfer_minus_to_plus": {
+      "0": "1",
+      "1": "0",
+      "1/2": "1/2"
+    },
+    "transfer_plus_to_minus": {
+      "0": "1",
+      "1": "0",
+      "1/2": "1/2"
+    },
+    "values": [
+      "0",
+      "1/2",
+      "1"
+    ]
+  },
+  "checks": {
+    "P0_lawful": true,
+    "corrupted_prior_rejected": true,
+    "first_B_accepted": true,
+    "initial_transfers_mutual_inverse": true,
+    "minus_chart_unique": true,
+    "plus_chart_unique": true,
+    "unique_new_determination": true,
+    "updated_transfer_order_two": true
+  },
+  "computed_verdict": "PASS",
+  "negative_control": {
+    "accepted": false,
+    "reason": "invalid prior pointed order"
+  },
+  "research_scope": "first-B pointed-order primary relation and derived atlas maps"
+}

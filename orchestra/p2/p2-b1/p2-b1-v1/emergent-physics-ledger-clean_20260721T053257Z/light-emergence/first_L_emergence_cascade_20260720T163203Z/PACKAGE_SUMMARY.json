@@ -1,0 +1,14 @@
+{
+  "package": "first_L_emergence_cascade_20260720T163203Z",
+  "scope": "read-only exact-recurrence study of dependent emergent geometry, QGT, J/M operator descent, contact structure, pointer retention, and CF08 domain-wall spinor readout",
+  "runtime_basis": "Cortex OI-7.5 exact recurrence",
+  "main_result": "L15 opens the interface geometry; L45 retains the exact +i|-i half-turn kink; Q descends to J, B descends to M refinement, L completes M retention, and B-wedge-Q supplies Berry curvature",
+  "all_gates_pass": true,
+  "physical_time_policy": "primitive causal index is dependency order only; no tick counter is identified as physical time",
+  "entry_points": {
+    "report": "FIRST_L_EMERGENCE_CASCADE_REPORT.md",
+    "reproduce": "REPRODUCE.sh",
+    "summary": "results/summary.json",
+    "gate_matrix": "results/gate_matrix.json"
+  }
+}

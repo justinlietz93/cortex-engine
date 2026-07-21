@@ -1,0 +1,10 @@
+{
+  "deepest_n_squared_gap": 9.561730128859505,
+  "deepest_sqrt_n_rms": 0.6328441758416008,
+  "gap_loglog_intercept": 1.8314134949223855,
+  "gap_loglog_slope": -1.9105778192072487,
+  "interpretation": "The native relation gap follows the discrete second-difference scale and the geometric profile narrows under retained refinement. These are measured consequences of the exact B/chart operator and exact layer coordinates.",
+  "relative_distance_to_pi_squared": 0.031194185675352017,
+  "rms_loglog_intercept": -0.5694968910880184,
+  "rms_loglog_slope": -0.4764652386198812
+}

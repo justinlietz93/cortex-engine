@@ -1,0 +1,8 @@
+status=OK code=0
+next=B reason=B_FINAL_CROSSING
+A=0 k=5 quarter_turns=5 u=34 v=55
+N=6 j=6 capacity=2^12
+can_b=1 can_q=0 terminal=1
+candidate=(55,89)
+current_product=1870
+candidate_product=4895

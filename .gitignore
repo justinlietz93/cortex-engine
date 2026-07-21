@@ -51,3 +51,13 @@ __pycache__/
 
 # Dev files
 cortex-dev/
+
+# Research directories / files
+orchestra/.project-handoff/activity.jsonl
+orchestra/.project-handoff/events.jsonl
+*.sqlite3-wal
+orchestra/.project-handoff/state.json
+*.sqlite3-shm
+.gitignore
+orchestra/.project-handoff/search.sqlite3-wal
+orchestra/.project-handoff/search.sqlite3

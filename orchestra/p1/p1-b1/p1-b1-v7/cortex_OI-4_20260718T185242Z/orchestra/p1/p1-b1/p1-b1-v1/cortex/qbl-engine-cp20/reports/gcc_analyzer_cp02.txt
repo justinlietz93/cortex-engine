@@ -1,0 +1,4 @@
+inspection boundary trace: BQQBBBQBQBBQBBLB
+exhaustive CP2 inspection cases: 786240
+deterministic generated CP2 cases: 250000
+PASS CP2 primitive admission inspection

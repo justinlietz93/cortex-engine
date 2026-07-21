@@ -1,0 +1,2 @@
+PASS: world-core has no imported QBL/Xi scheduler or persistent word dependency
+PASS: no-work and inert world-admission boundaries are present

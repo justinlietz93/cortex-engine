@@ -1,0 +1,15 @@
+{
+  "transitions": 15,
+  "observed_prefix": "BQQBBBQBQBBQBBL",
+  "custody": {
+    "A": 1,
+    "k": 0,
+    "quarter_turns": 5,
+    "u": 55,
+    "v": 89
+  },
+  "axes": [
+    {"index": 0, "flags": "latched", "phase_quadrant": 1, "origin_product": 1, "current_product": 4895},
+    {"index": 1, "flags": "active", "phase_quadrant": 0, "origin_product": 4895, "current_product": 4895}
+  ]
+}

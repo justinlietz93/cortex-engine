@@ -1,0 +1,59 @@
+The retained lifted state is
+
+[
+\widehat{\Xi}_t.
+]
+
+The Orthad is denoted either by the corner-wrapped form
+
+[
+\boxed{\llcorner \widehat{\Xi}_t \urcorner}
+]
+
+or by the functional form
+
+[
+\boxed{\mathcal O(\widehat{\Xi}_t)}.
+]
+
+Here, (\mathcal O) is the dual-chart structure. It consumes the current lifted state (\widehat{\Xi}_t) and mutates its own two counter-oriented charts and both directed transfers from that state:
+
+[
+\mathcal O(\widehat{\Xi}_t)
+===========================
+
+\begin{pmatrix}
+\Omega_t^+ & T_t^{-\to+}\
+T_t^{+\to-} & \Omega_t^-
+\end{pmatrix}.
+]
+
+The Orthad is therefore not the lifted state itself and does not wrap it as an external controller. It is the dual-chart operation carried by the lifted state:
+
+[
+\widehat{\Xi}_t
+\longmapsto
+\mathcal O(\widehat{\Xi}_t).
+]
+
+During an atomic primitive tick,
+
+[
+\widehat{\Xi}*t
+\xrightarrow{,U_t,}
+\widehat{\Xi}*{t+1},
+\qquad
+U_t\in{B,Q,L},
+]
+
+the same evolving lifted state drives the corresponding Orthad mutation:
+
+[
+\mathcal O(\widehat{\Xi}*t)
+\xrightarrow{,U_t,}
+\mathcal O(\widehat{\Xi}*{t+1}).
+]
+
+In plain language:
+
+> The Orthad is (\llcorner\widehat{\Xi}\urcorner), or equivalently (\mathcal O(\widehat{\Xi})). The calligraphic (\mathcal O) denotes the two counter-oriented charts and their directed transfers. It consumes the lifted state (\widehat{\Xi}) and mutates its own chart structure with that state at every QBL primitive step.

@@ -1,0 +1,12 @@
+[package]
+name = "phase-traversal-cli"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+phase-traversal = { path = "../phase-traversal" }
+phase-completions = { path = "../phase-completions" }
+phase-wide = { path = "../phase-wide" }
+world-core = { path = "../world-core" }

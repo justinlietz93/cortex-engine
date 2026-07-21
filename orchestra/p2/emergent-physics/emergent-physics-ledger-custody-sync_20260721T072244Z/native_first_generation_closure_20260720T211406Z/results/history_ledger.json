@@ -1,0 +1,160 @@
+{
+  "current_stage": "native_first_generation_closure_20260720T211406Z",
+  "custody_rule": "Preserve accepted passing results. Record only narrow supersessions in SUPERSESSION_LEDGER.md. Do not silently reopen prior gates.",
+  "entries": [
+    {
+      "accepted_result": "First post-L B/Q electromagnetic curvature cell; transverse metric split; gauge-invariant holonomy; zero infrared mass intercept.",
+      "order": 1,
+      "snapshot_files": [
+        {
+          "file": "summary.json",
+          "sha256": "0261eea5b1339d951147e38e5d00ac27ba834a8615316c58cadbc12bd4385f55"
+        }
+      ],
+      "stage": "01_light_identification",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "First-L area bi-form; 65 independent closed currents; exact Gauss closure; Q converts static area support into holonomy.",
+      "order": 2,
+      "snapshot_files": [
+        {
+          "file": "summary.json",
+          "sha256": "ad6d284a917ac6fd0c5823429c11e700d0ab33cd4f2b85a26ea22204a32737c1"
+        }
+      ],
+      "stage": "02_area_biform",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "CF00-CF09 emergence cascade; QGT/contact host; retained records; first completed kink and chiral wall readout.",
+      "order": 3,
+      "snapshot_files": [
+        {
+          "file": "summary.json",
+          "sha256": "cbe8c924876efe8716f2201266afe5074f8c3b17fedbb81c576ecba6bd866b59"
+        }
+      ],
+      "stage": "03_first_L_cascade",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Exact packet frequency ladder and propagation; radiation requires open L interface plus B then Q; first matter wall at L45.",
+      "order": 4,
+      "snapshot_files": [
+        {
+          "file": "summary.json",
+          "sha256": "2c0df71216456eaf4fb0cf3ce794bf6d97144ed88fa157f68b98f5b4de4a8eab"
+        }
+      ],
+      "stage": "04_pre_large_scale",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Exact Maxwell transfer, Coulomb branch, CF16 neutral mixing, and emission/absorption exchange.",
+      "order": 5,
+      "snapshot_files": [
+        {
+          "file": "PACKAGE_SUMMARY.txt",
+          "sha256": "811a0e52c438932204271e305c61957fc4259f769fe99e15f9a1fb23e241c8dd"
+        },
+        {
+          "file": "summary.json",
+          "sha256": "9fab6ee19b6430fe00cf3d7bf11fa122c24d502373c5ac532cfa31fc12b30393"
+        }
+      ],
+      "stage": "05_four_predeep",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Q=J, B metric-gradient, B+L degenerate positive M; native Clifford/domain-wall kernel and L103 scalar operator.",
+      "order": 6,
+      "snapshot_files": [
+        {
+          "file": "PACKAGE_SUMMARY.txt",
+          "sha256": "8fa332f389c5889516bb46b8f306ab80362b70d084ed843f58758a9a13a92c49"
+        },
+        {
+          "file": "summary.json",
+          "sha256": "d3b1bad8e8a7559e4c965167a75cb5646a0305e219a2704e69cf7c43d9ece4da"
+        }
+      ],
+      "stage": "06_native_operator",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "X_L=-1, X_eR=-2, complete minimal lepton charges, exact y_e=3/sqrt(130).",
+      "order": 7,
+      "snapshot_files": [
+        {
+          "file": "PACKAGE_SUMMARY.txt",
+          "sha256": "b6f2c38de4d01a1b1cf1ee50984a27c40f16c4c16f394c48366b812230b2c3ce"
+        },
+        {
+          "file": "hypercharge_representation.json",
+          "sha256": "9c3292c30954e2fcb73b4907bea1de61928a4781fed946d34c8761ad645f06a1"
+        },
+        {
+          "file": "summary.json",
+          "sha256": "54b2f09ff9634079f3c79143d04d8fc3f106dfa61f93ecf22a4681f39876f7c3"
+        },
+        {
+          "file": "yukawa_coefficient.json",
+          "sha256": "81f9858748de8cd728c25822d1c930b7f77b35ed1b4f641915325380ac79fd65"
+        }
+      ],
+      "stage": "07_native_lepton",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Index-one B/chart operator and endpoint SU(2)->SU(3)->SU(4) tower; L220 central X=diag(-1,1/3,1/3,1/3).",
+      "order": 8,
+      "snapshot_files": [
+        {
+          "file": "PACKAGE_SUMMARY.txt",
+          "sha256": "21831ebbaa4d96de948eda6834686405c1a650bbc5a14e7f5813d8e648ab165f"
+        },
+        {
+          "file": "summary.json",
+          "sha256": "4604f8b953dafd949ef6eff55a3a803a1ef149c69223c4418f205f39c170d818"
+        }
+      ],
+      "stage": "08_endpoint_symmetry_search",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Independent SU(2)_pole x SU(3)_color, lepton/quark left-doublet charges, connected positive-tension color filament.",
+      "order": 9,
+      "snapshot_files": [
+        {
+          "file": "PACKAGE_SUMMARY.txt",
+          "sha256": "1b7a52f575d3b4742db4a23c77c219a289006ffb08969e784b41a354ec395e98"
+        },
+        {
+          "file": "kernel_representation_decomposition.json",
+          "sha256": "08037a72c5820fcd3e45c981a4638f7abd892c7262c01a9eec454d345cdcdf20"
+        },
+        {
+          "file": "l220_index_representation.json",
+          "sha256": "6e3ee00627493788d0c020bee93f9abcbff00faaa44f0c6be8c8e04345a6cc99"
+        },
+        {
+          "file": "summary.json",
+          "sha256": "3cc8d46c3781bcbf20a2f7ca6c5779fca3b6d01a68a35163033edd1c3e120f38"
+        }
+      ],
+      "stage": "09_native_color_flux",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Complete first-generation charge representation, exact Yukawa neutrality, exact local/global anomaly cancellation, and universal 3/sqrt(130) unit-normal baseline.",
+      "order": 10,
+      "stage": "native_first_generation_closure_20260720T211406Z",
+      "status": "accepted-current",
+      "supersedes": [
+        "native_color_flux note that another independent weak-singlet generator was required"
+      ]
+    }
+  ],
+  "schema": "native-emergence-history-ledger-v1"
+}

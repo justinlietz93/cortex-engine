@@ -1,0 +1,16 @@
+306fd52e74fca6746e12acc750f232de15e71da917756a1270d74c91f5eb7368  ./.gitignore
+a2719ea62ad6046e240c3eef2d6abafe89413166a46dfb3268358d1a379ff343  ./Cargo.lock
+47f234d20745f8166f6b66e8fd2d2cd11c05cc487545f4c5e2677d0d626bd67d  ./Cargo.toml
+4fd6172775fa13115051258bd340ffdeac1030bd8b5c68e783854f8c6d3cac9c  ./Makefile
+1d038971a80d822faea7588adbcf2db3e29d1cad4acfde51df2d5a2c21a4016f  ./README.md
+f55aa771eeac00034661418a4a9d58264711cd584fe0ede3abec3fc1209d659a  ./crates/orthad-arithmetic/Cargo.toml
+e0ba9c4a6378211727cb4c481c89ea19d6436ed1a6537da85320542e77c448ae  ./crates/orthad-arithmetic/src/lib.rs
+8f86bca414d71ec1485ef6654fce6dee37ee723ddb3039a5f25bd0439ba87da6  ./crates/orthad-core/Cargo.toml
+3d2656ae7facfc770428f7d6f753ff2aed4d461d9e3fcd05bff2f32e74398449  ./crates/orthad-core/src/canonical.rs
+7d44e9656f4952744f841af7d8b501af3d136f7b1922cfa40eee4f772831509d  ./crates/orthad-core/src/lib.rs
+21d797bef8344f5b9f66c4f9eb0b56e11e692b7d0bb037081803345ebaeb10c9  ./crates/orthad-core/src/runner.rs
+a1d0756a1d3ae0ba21d420500016dc428801dff12eda6b4dbe8ed94e6628a60f  ./crates/orthad-core/src/sha256.rs
+c69b65a729a07eb856f23c905ee8ad1cebcbb1ee30cbaa7a4840724fc0b5e551  ./crates/orthad-core/src/state.rs
+49dc211c2e7b675b3d290e01e8416c018593a405aed295e19c980d6b5717faea  ./crates/orthad-core/src/tests.rs
+868d4094356e97a74da5a19c20316e94e61454f39433522356ac6f375d1906b4  ./crates/orthad-core/src/word.rs
+393a099d56b56be66152ac3db3b013272c669993c4e356c458e9c0bacd40633d  ./rust-toolchain.toml

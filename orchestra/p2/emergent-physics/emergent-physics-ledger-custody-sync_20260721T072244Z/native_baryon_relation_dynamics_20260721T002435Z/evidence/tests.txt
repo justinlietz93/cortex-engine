@@ -1,0 +1,16 @@
+test_baryon_color_singlet (test_baryon_relation_dynamics.NativeBaryonRelationDynamicsTests.test_baryon_color_singlet) ... ok
+test_excess_mode_is_target_zero_mode (test_baryon_relation_dynamics.NativeBaryonRelationDynamicsTests.test_excess_mode_is_target_zero_mode) ... ok
+test_kronecker_sum_ground_rule (test_baryon_relation_dynamics.NativeBaryonRelationDynamicsTests.test_kronecker_sum_ground_rule) ... ok
+test_negative_controls_cost_positive (test_baryon_relation_dynamics.NativeBaryonRelationDynamicsTests.test_negative_controls_cost_positive) ... ok
+test_recurrence_l_events (test_baryon_relation_dynamics.NativeBaryonRelationDynamicsTests.test_recurrence_l_events) ... ok
+test_target_nullity_and_interior_uniqueness (test_baryon_relation_dynamics.NativeBaryonRelationDynamicsTests.test_target_nullity_and_interior_uniqueness) ... ok
+test_all_gates_pass (test_package_results.PackageResultsTests.test_all_gates_pass) ... ok
+test_figures_folder (test_package_results.PackageResultsTests.test_figures_folder) ... ok
+test_history_snapshots (test_package_results.PackageResultsTests.test_history_snapshots) ... ok
+test_summary (test_package_results.PackageResultsTests.test_summary) ... ok
+test_symbolic_audit (test_package_results.PackageResultsTests.test_symbolic_audit) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.014s
+
+OK

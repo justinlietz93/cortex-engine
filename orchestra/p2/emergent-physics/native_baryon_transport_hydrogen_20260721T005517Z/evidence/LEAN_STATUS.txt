@@ -1,0 +1,4 @@
+Lean 4 status: NOT EXECUTED
+Reason: `lean`/`lake` were unavailable in the package-construction environment.
+The theorem-shaped file is included at formal/NativeBaryonTransportHydrogen.lean.
+No compiled-Lean claim is made.

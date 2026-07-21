@@ -1,0 +1,60 @@
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_benchmark.c build/qbl_b_u64.o build/qbl_reference.o -o build/qbl-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_inspect_benchmark.c build/qbl_inspect_u64.o build/qbl_reference.o -o build/qbl-inspect-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_step_benchmark.c build/qbl_step_u64.o build/qbl_reference.o -o build/qbl-step-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_record_benchmark.c build/qbl_step_u64.o build/qbl_reference.o -o build/qbl-record-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_orthad_benchmark.c build/qbl_step_u64.o build/qbl_reference.o -o build/qbl-orthad-benchmark
+build/qbl-benchmark
+{
+  "iterations": 20000000,
+  "assembly_seconds": 0.032678063,
+  "assembly_ns_per_call": 1.633903,
+  "assembly_calls_per_second": 612031380.195,
+  "reference_seconds": 0.034459672,
+  "reference_ns_per_call": 1.722984,
+  "kernel_checksum": 12960659502553441152,
+  "reference_checksum": 12960659502553441152
+}
+build/qbl-inspect-benchmark
+{
+  "iterations": 20000000,
+  "assembly_seconds": 0.249589059,
+  "assembly_ns_per_inspection": 12.479453,
+  "assembly_inspections_per_second": 80131717.633,
+  "reference_seconds": 0.345667763,
+  "reference_ns_per_inspection": 17.283388,
+  "assembly_checksum": 5254850253418383808,
+  "reference_checksum": 5254850253418383808
+}
+build/qbl-step-benchmark
+{
+  "iterations_per_primitive": 20000000,
+  "b_nanoseconds_per_step": 44.001702,
+  "q_nanoseconds_per_step": 43.549353,
+  "l_nanoseconds_per_step": 42.754483,
+  "b_steps_per_second": 22726393.732,
+  "q_steps_per_second": 22962453.524,
+  "l_steps_per_second": 23389360.156,
+  "sink": 20000000
+}
+build/qbl-record-benchmark
+{
+  "iterations_per_primitive": 10000000,
+  "b_nanoseconds_per_recorded_step": 50.626909,
+  "q_nanoseconds_per_recorded_step": 50.608681,
+  "l_nanoseconds_per_recorded_step": 51.009698,
+  "b_recorded_steps_per_second": 19752341.625,
+  "q_recorded_steps_per_second": 19759456.010,
+  "l_recorded_steps_per_second": 19604115.203,
+  "sink": 0
+}
+build/qbl-orthad-benchmark
+{
+  "iterations_per_primitive": 10000000,
+  "b_nanoseconds_per_orthad_step": 93.744293,
+  "q_nanoseconds_per_orthad_step": 93.225134,
+  "l_nanoseconds_per_orthad_step": 113.647992,
+  "b_steps_per_second": 10667315.990,
+  "q_steps_per_second": 10726720.938,
+  "l_steps_per_second": 8799099.623,
+  "sink": 0
+}

@@ -1,0 +1,36 @@
+{
+  "baryon_mean_native_coordinate": 0.03616998191377643,
+  "baryon_rms_internal_radius": 0.10294554438931273,
+  "color_layers": [
+    1,
+    2,
+    3
+  ],
+  "composite_first_excitation_gap": 0.0018917271634913992,
+  "composite_interior_kernel_dimension": 1,
+  "flattened_operator_removed_kernel_dimension": 42228,
+  "ground_state": "chi_1 tensor chi_2 tensor chi_3",
+  "individual_interior_dimensions": [
+    18,
+    34,
+    69
+  ],
+  "individual_interior_kernel_dimensions": [
+    1,
+    1,
+    1
+  ],
+  "individual_relation_gaps": [
+    0.02210506992646369,
+    0.007130038276596189,
+    0.0018917271634913992
+  ],
+  "individual_target_dimensions": [
+    20,
+    36,
+    71
+  ],
+  "middle_coordinate_status": "No independent middle-position coordinate exists in the full lifted state. The three chiral profiles are uniquely fixed by the three native target kernels.",
+  "operator": "K_B = K_1 tensor I tensor I + I tensor K_2 tensor I + I tensor I tensor K_3, with K_a = D_a D_a^T and endpoint poles removed",
+  "operator_origin": "Exact B/chart noncommutation on the retained Orthad; no external kinetic operator is introduced."
+}

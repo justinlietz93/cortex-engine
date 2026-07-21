@@ -1,0 +1,93 @@
+{
+  "branch1_classification": {
+    "chart_support_identity": false,
+    "class": "CONDITIONAL DOWNSTREAM",
+    "custody_mediated_boundary_readout": true,
+    "literal_chart_identity": false,
+    "orthad_only_map": false,
+    "recurrence_constraint": true
+  },
+  "cf14": {
+    "class": "CURRENT-CANON RESULT",
+    "cost_density": false,
+    "endpoint_fixed_path": false
+  },
+  "cf15": {
+    "class": "CONDITIONAL DOWNSTREAM",
+    "discrete_ancestor": true,
+    "zero_cost_projector": false
+  },
+  "cf18": {
+    "active_projection_noninjective_witness": true,
+    "beta_function_derived": false,
+    "class": "CONDITIONAL DOWNSTREAM"
+  },
+  "cf19": {
+    "class": "RECOVERED",
+    "role": "historical pre-Orthad provenance only"
+  },
+  "conservation_trace": [
+    {
+      "old_edges": 55,
+      "old_minus_map_entries": 11,
+      "old_points": 11,
+      "state": "after_L"
+    },
+    {
+      "old_edges": 55,
+      "old_minus_map_entries": 11,
+      "old_points": 11,
+      "state": "after_post_L_B"
+    },
+    {
+      "old_edges": 55,
+      "old_minus_map_entries": 11,
+      "old_points": 11,
+      "state": "after_post_L_Q"
+    }
+  ],
+  "hierarchy_projection": [
+    {
+      "A": 0,
+      "layer_count": 1,
+      "one_plus_log2_ratio": 1,
+      "phase_positions": 6,
+      "residual": 0
+    },
+    {
+      "A": 1,
+      "layer_count": 2,
+      "one_plus_log2_ratio": 2,
+      "phase_positions": 12,
+      "residual": 0
+    },
+    {
+      "A": 2,
+      "layer_count": 3,
+      "one_plus_log2_ratio": 3,
+      "phase_positions": 24,
+      "residual": 0
+    },
+    {
+      "A": 3,
+      "layer_count": 4,
+      "one_plus_log2_ratio": 4,
+      "phase_positions": 48,
+      "residual": 0
+    },
+    {
+      "A": 4,
+      "layer_count": 5,
+      "one_plus_log2_ratio": 5,
+      "phase_positions": 96,
+      "residual": 0
+    },
+    {
+      "A": 5,
+      "layer_count": 6,
+      "one_plus_log2_ratio": 6,
+      "phase_positions": 192,
+      "residual": 0
+    }
+  ]
+}

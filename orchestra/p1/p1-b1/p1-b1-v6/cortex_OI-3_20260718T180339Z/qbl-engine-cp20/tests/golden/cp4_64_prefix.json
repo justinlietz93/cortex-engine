@@ -1,0 +1,22 @@
+{
+  "encoding": {
+    "unused": 0,
+    "B": 1,
+    "Q": 2,
+    "L": 3,
+    "bits_per_primitive": 2,
+    "slot_order": "least-significant slot first"
+  },
+  "length": 64,
+  "word": "BQQBBBQBQBBQBBLBQBQBBQBQBBQBQBQBBQBQBBQBQBBBLQBQBBQBQBBQBQBBQBQB",
+  "packed_hex": "69659675669965669965569b65965966",
+  "l_positions_one_based": [15, 45],
+  "transition_64": "B",
+  "final_state": {
+    "domain": 2,
+    "local_position": 8,
+    "quarter_turns": 24,
+    "u": 63245986,
+    "v": 102334155
+  }
+}

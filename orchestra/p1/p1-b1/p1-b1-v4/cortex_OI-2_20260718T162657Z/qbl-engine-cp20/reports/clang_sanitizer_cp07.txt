@@ -1,0 +1,33 @@
+clang -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp0_cp1.c \
+	build/qbl_b_u64.o build/qbl_reference.o -o build/test_cp0_cp1_sanitized
+clang -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp2.c \
+	build/qbl_inspect_u64.o build/qbl_reference.o -o build/test_cp2_sanitized
+clang -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp3.c \
+	build/qbl_inspect_u64.o build/qbl_step_u64.o build/qbl_reference.o \
+	-o build/test_cp3_sanitized
+clang -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp4.c \
+	build/qbl_step_u64.o build/qbl_reference.o \
+	-o build/test_cp4_sanitized
+clang -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp5.c \
+	build/qbl_step_u64.o build/qbl_reference.o \
+	-o build/test_cp5_sanitized
+clang -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp6.c \
+	build/qbl_step_u64.o build/qbl_snapshot.o \
+	-o build/test_cp6_sanitized
+clang -std=c11 -O1 -g -Wall -Wextra -Werror -Iinclude \
+	-fsanitize=address,undefined native/tests/test_cp7.c \
+	build/world_core_v0.o -o build/test_cp7_sanitized
+ASAN_OPTIONS=detect_leaks=1 build/test_cp0_cp1_sanitized
+AddressSanitizer:DEADLYSIGNAL
+=================================================================
+==5939==ERROR: AddressSanitizer: SEGV on unknown address 0xffffffffff700450 (pc 0x561797fda5c8 bp 0x000000000007 sp 0x7edd305f2e70 T0)
+==5939==The signal is caused by a READ memory access.
+AddressSanitizer:DEADLYSIGNAL
+AddressSanitizer: nested bug in the same thread, aborting.
+make: *** [Makefile:149: sanitizer] Error 1

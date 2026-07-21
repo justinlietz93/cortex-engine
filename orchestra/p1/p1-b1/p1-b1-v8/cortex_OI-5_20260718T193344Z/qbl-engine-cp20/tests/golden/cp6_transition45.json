@@ -1,0 +1,44 @@
+{
+  "checkpoint": "CP6",
+  "transition_prefix": 45,
+  "format_magic": "QBLSNP01",
+  "format_version": 1,
+  "snapshot_bytes": 216,
+  "stored_word_bytes": 0,
+  "u": 317811,
+  "v": 514229,
+  "domain": 2,
+  "local_position": 0,
+  "quarter_turns": 16,
+  "axis_count": 3,
+  "checksum_crc64_ecma": "746e30568bb9fee6",
+  "axes": [
+    {
+      "index": 0,
+      "origin_product_lo": 1,
+      "origin_product_hi": 0,
+      "current_product_lo": 4895,
+      "current_product_hi": 0,
+      "phase_quadrant": 1,
+      "flags": 2
+    },
+    {
+      "index": 1,
+      "origin_product_lo": 4895,
+      "origin_product_hi": 0,
+      "current_product_lo": 163427632719,
+      "current_product_hi": 0,
+      "phase_quadrant": 3,
+      "flags": 2
+    },
+    {
+      "index": 2,
+      "origin_product_lo": 163427632719,
+      "origin_product_hi": 0,
+      "current_product_lo": 163427632719,
+      "current_product_hi": 0,
+      "phase_quadrant": 0,
+      "flags": 1
+    }
+  ]
+}

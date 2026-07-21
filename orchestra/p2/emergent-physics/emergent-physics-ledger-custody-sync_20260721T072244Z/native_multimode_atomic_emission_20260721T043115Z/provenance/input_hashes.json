@@ -1,0 +1,14 @@
+{
+  "accepted_atomic_envelope_sha256": "b5dd34b21d8a989ebef29c229cd8f470fd6adbec7075d9c8b1904df65bf32cd5",
+  "cortex_engine_archive": {
+    "filename": "latest-cortex_OI-6_20260718T221744Z(1).zip",
+    "sha256": "ad1f9d9b0c17b4e720d4546fab24c0aa6834142de66e3cc1de6640c41d16f770",
+    "source_modified": false
+  },
+  "emergent_physics_archive": {
+    "filename": "emergent-physics(2).zip",
+    "sha256": "a9a326cb0d6fe650cbbf09abc32a872f5ab5ca40cb3f1e4555a55fb74a26c1ae",
+    "source_modified": false
+  },
+  "upstream_baryon_hydrogen_canon_sha256": "0220315fbb358e43a05755edf8af47561e074301c17df0bfa4234cac813de5ec"
+}

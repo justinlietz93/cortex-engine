@@ -1,0 +1,10 @@
+{
+  "iterations": 20000000,
+  "assembly_seconds": 0.028985244,
+  "assembly_ns_per_call": 1.449262,
+  "assembly_calls_per_second": 690006266.637,
+  "reference_seconds": 0.029954001,
+  "reference_ns_per_call": 1.497700,
+  "kernel_checksum": 12960659502553441152,
+  "reference_checksum": 12960659502553441152
+}

@@ -1,0 +1,9 @@
+[package]
+name = "phase-completions"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+phase-effects = { path = "../phase-effects" }

@@ -1,0 +1,79 @@
+{
+  "all_exact_checks_pass": true,
+  "baryon": {
+    "casimir_eigenvalues": {
+      "0": 1,
+      "3": 16,
+      "6": 10
+    },
+    "generator_action_exact_zero": true,
+    "invariant_nullspace_dimension": 1,
+    "norm": "1",
+    "pair_correlations": [
+      "-2/3",
+      "-2/3",
+      "-2/3"
+    ],
+    "symmetric_rgb_casimir_expectation": "6"
+  },
+  "center": {
+    "baryon_center_phase": "1",
+    "meson_center_phase": "1",
+    "omega_cubed": "1"
+  },
+  "charges": {
+    "udd": "0",
+    "uud": "1",
+    "uud_plus_e": "0"
+  },
+  "color_burdens": {
+    "components": [
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "sqrt(3)/3"
+      ],
+      [
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "sqrt(3)/3"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-2*sqrt(3)/3"
+      ]
+    ],
+    "norms": [
+      "4/3",
+      "4/3",
+      "4/3"
+    ],
+    "sum_exact_zero": true
+  },
+  "meson": {
+    "casimir_eigenvalues": {
+      "0": 1,
+      "3": 8
+    },
+    "generator_action_exact_zero": true,
+    "invariant_nullspace_dimension": 1,
+    "norm": "1",
+    "pair_correlation": "-4/3"
+  }
+}

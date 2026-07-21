@@ -1,0 +1,132 @@
+{
+  "checkpoints": [
+    {
+      "A": 1,
+      "layer_sizes": [
+        11,
+        2
+      ],
+      "relation_counts": {
+        "chart_point_entries": 13,
+        "directed_cross_placements": 44,
+        "total_points": 13,
+        "total_relation_entries": 100,
+        "transfer_entries_each_direction": 13,
+        "within_edges": 56
+      },
+      "tick": 15,
+      "transfer_square_residual": 0,
+      "word_length": 15
+    },
+    {
+      "A": 2,
+      "layer_sizes": [
+        11,
+        20,
+        2
+      ],
+      "relation_counts": {
+        "chart_point_entries": 33,
+        "directed_cross_placements": 564,
+        "total_points": 33,
+        "total_relation_entries": 810,
+        "transfer_entries_each_direction": 33,
+        "within_edges": 246
+      },
+      "tick": 45,
+      "transfer_square_residual": 0,
+      "word_length": 45
+    }
+  ],
+  "checks": [
+    {
+      "actual": 15,
+      "expected": 15,
+      "name": "first_L_tick",
+      "pass": true
+    },
+    {
+      "actual": 45,
+      "expected": 45,
+      "name": "second_L_tick",
+      "pass": true
+    },
+    {
+      "actual": [
+        11,
+        2
+      ],
+      "expected": [
+        11,
+        2
+      ],
+      "name": "first_layer_sizes",
+      "pass": true
+    },
+    {
+      "actual": [
+        11,
+        20,
+        2
+      ],
+      "expected": [
+        11,
+        20,
+        2
+      ],
+      "name": "second_layer_sizes",
+      "pass": true
+    },
+    {
+      "actual": 100,
+      "expected": 100,
+      "name": "first_relation_total",
+      "pass": true
+    },
+    {
+      "actual": 810,
+      "expected": 810,
+      "name": "second_relation_total",
+      "pass": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "second_transfer_square_residual",
+      "pass": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "name": "state45_A",
+      "pass": true
+    },
+    {
+      "actual": [
+        317811,
+        514229
+      ],
+      "expected": [
+        317811,
+        514229
+      ],
+      "name": "state45_q",
+      "pass": true
+    },
+    {
+      "actual": 16,
+      "expected": 16,
+      "name": "state45_quarter_turns",
+      "pass": true
+    },
+    {
+      "actual": "BQQBBBQBQBBQBBLBQBQBBQBQBBQBQBQBBQBQBBQBQBBBL",
+      "expected": "BQQBBBQBQBBQBBLBQBQBBQBQBBQBQBQBBQBQBBQBQBBBL",
+      "name": "word45",
+      "pass": true
+    }
+  ],
+  "computed_verdict": "PASS",
+  "passed": 11,
+  "total": 11
+}

@@ -1,0 +1,24 @@
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_benchmark.c build/qbl_b_u64.o build/qbl_reference.o -o build/qbl-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_inspect_benchmark.c build/qbl_inspect_u64.o build/qbl_reference.o -o build/qbl-inspect-benchmark
+build/qbl-benchmark
+{
+  "iterations": 20000000,
+  "assembly_seconds": 0.027501503,
+  "assembly_ns_per_call": 1.375075,
+  "assembly_calls_per_second": 727232980.685,
+  "reference_seconds": 0.042742082,
+  "reference_ns_per_call": 2.137104,
+  "kernel_checksum": 12960659502553441152,
+  "reference_checksum": 12960659502553441152
+}
+build/qbl-inspect-benchmark
+{
+  "iterations": 20000000,
+  "assembly_seconds": 0.233261387,
+  "assembly_ns_per_inspection": 11.663069,
+  "assembly_inspections_per_second": 85740723.131,
+  "reference_seconds": 0.316671935,
+  "reference_ns_per_inspection": 15.833597,
+  "assembly_checksum": 5254850253418383808,
+  "reference_checksum": 5254850253418383808
+}

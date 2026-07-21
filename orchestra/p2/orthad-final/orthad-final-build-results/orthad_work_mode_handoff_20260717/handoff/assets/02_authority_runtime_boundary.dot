@@ -1,0 +1,17 @@
+digraph G {
+  graph [rankdir=TB, bgcolor="white", pad="0.25", nodesep="0.35", ranksep="0.5", fontname="DejaVu Sans"];
+  node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=10, margin="0.11,0.07"];
+  edge [color="#4b5f73", penwidth=1.35, arrowsize=0.7];
+  rules [label="Active authority\nORTHAD_RATIFIED_RULES_v1.2", fillcolor="#e9f2ff", color="#315b8a"];
+  law [label="Supporting law + trunk\nQBL v2.3 / trunk v6.3", fillcolor="#eef5ff", color="#315b8a"];
+  x [label="Primitive state X_t\nself-selects B > Q > L", fillcolor="#eaf8ee", color="#2d7a45"];
+  local [label="Validated CP20 retained engine\nlocal active-axis Orthad + worldgraph", fillcolor="#eaf8ee", color="#2d7a45"];
+  dual [label="Full dual-chart closure status\nrequires exact superseding artifact", fillcolor="#fff6df", color="#9a6a00"];
+  ext [label="External math / projections\nidentify or test only\nno feedback into recurrence", fillcolor="#f6f6f6", color="#777777"];
+  rules -> law;
+  law -> x;
+  x -> local;
+  law -> dual [style=dashed];
+  ext -> local [style=dashed, label="validate"];
+  ext -> dual [style=dashed, label="may validate after generation"];
+}

@@ -1,0 +1,94 @@
+{
+  "cell_reports": [
+    {
+      "cell": 1,
+      "errors": 0,
+      "has_inline_figure": true,
+      "has_numeric_result": true,
+      "has_threshold": true,
+      "has_verdict": true
+    },
+    {
+      "cell": 2,
+      "errors": 0,
+      "has_inline_figure": true,
+      "has_numeric_result": true,
+      "has_threshold": true,
+      "has_verdict": true
+    },
+    {
+      "cell": 3,
+      "errors": 0,
+      "has_inline_figure": true,
+      "has_numeric_result": true,
+      "has_threshold": true,
+      "has_verdict": true
+    },
+    {
+      "cell": 4,
+      "errors": 0,
+      "has_inline_figure": true,
+      "has_numeric_result": true,
+      "has_threshold": true,
+      "has_verdict": true
+    },
+    {
+      "cell": 5,
+      "errors": 0,
+      "has_inline_figure": true,
+      "has_numeric_result": true,
+      "has_threshold": true,
+      "has_verdict": true
+    },
+    {
+      "cell": 6,
+      "errors": 0,
+      "has_inline_figure": true,
+      "has_numeric_result": true,
+      "has_threshold": true,
+      "has_verdict": true
+    },
+    {
+      "cell": 7,
+      "errors": 0,
+      "has_inline_figure": true,
+      "has_numeric_result": true,
+      "has_threshold": true,
+      "has_verdict": true
+    },
+    {
+      "cell": 8,
+      "errors": 0,
+      "has_inline_figure": true,
+      "has_numeric_result": true,
+      "has_threshold": true,
+      "has_verdict": true
+    },
+    {
+      "cell": 9,
+      "errors": 0,
+      "has_inline_figure": true,
+      "has_numeric_result": true,
+      "has_threshold": true,
+      "has_verdict": true
+    },
+    {
+      "cell": 10,
+      "errors": 0,
+      "has_inline_figure": true,
+      "has_numeric_result": true,
+      "has_threshold": true,
+      "has_verdict": true
+    },
+    {
+      "cell": 11,
+      "errors": 0,
+      "has_inline_figure": true,
+      "has_numeric_result": true,
+      "has_threshold": true,
+      "has_verdict": true
+    }
+  ],
+  "claim_code_cells": 11,
+  "computed_verdict": "PASS"
+}

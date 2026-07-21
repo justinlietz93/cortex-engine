@@ -1,0 +1,14 @@
+operation,per_second
+Raw B,559162729.858
+Inspect,61992696.523
+Orthad B,11963398.065
+Local commit,815302.554
+Wide commit,535711.065
+Pair commit,209030.516
+4-cell frontier,193843.273
+Streamed slice,55059.697
+Traversal,31910.75
+Return journey,22618.954
+Route,26927.438
+Graph branch,25015.045
+Conflict + handoff,56689.126

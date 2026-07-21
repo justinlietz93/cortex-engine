@@ -1,0 +1,7 @@
+metric,count
+Rust unit tests,102
+Native checkpoint test programs,20
+Native assert() calls,721
+Static audit scripts,16
+Rust library crates,18
+Rust CLI crates,15

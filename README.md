@@ -5,6 +5,8 @@ multi-traveler graph occupancy.
 
 [RETROSPECTIVE FOR CP0 -> CP20](/docs/orthad_qbl_cp0_cp20_retrospective_package/)
 
+[ORTHAD INTEGRATION STATUS](/docs/ORTHAD_INTEGRATION_STATUS.md)
+
 ## Current architecture
 
 ```text
@@ -144,6 +146,7 @@ There are no crates.io dependencies.
 ## Mathematical boundary
 
 The implemented Orthad component remains the recovered local active-axis
-kernel. CP20 does not invent the still-underived primary pairing, opposed-chart
-matrices, directed-transfer recurrences, or any mapping from asset completion to
-QBL primitive selection.
+kernel. The full lifted object and complete Orthad recurrence are now accepted
+current-canon results and are **READY FOR INTEGRATION** through an exact,
+versioned post-CP20 revision. CP20 itself remains the validated pre-integration
+baseline and does not map asset completion to QBL primitive selection.

@@ -1,0 +1,2 @@
+Cargo and rustc are unavailable in the packaging container.
+The phase-world and phase-world-cli sources are included but require Acer target validation.

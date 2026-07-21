@@ -1,0 +1,11 @@
+{
+  "package": "orthad_area_biform_check_20260720T155518Z",
+  "result": "PASS",
+  "declared_gates": 17,
+  "main_finding": "The CF09 light curvature is an exact rank-one bi-form polarization over a native hierarchy of independent closed string-current channels.",
+  "first_L_independent_channels": 65,
+  "second_L_independent_channels": 493,
+  "third_L_independent_channels": 2271,
+  "first_interface_cycles_retained_through_L103": 65,
+  "external_runtime_dependencies_for_probe": 0
+}

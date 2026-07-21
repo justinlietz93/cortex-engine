@@ -1,0 +1,6 @@
+CP18 bounded route advances with nonactive members nonresident: PASS
+CP18 stale guard and nonparticipant isolation: PASS
+CP18 corrupt retained-slot snapshot rejection is atomic: PASS
+CP18 provisioning fault rolls back route and retries same cause: PASS
+CP18 duplicate handoff idempotence and deterministic replay: PASS
+PASS CP18 retained multi-zone route custody

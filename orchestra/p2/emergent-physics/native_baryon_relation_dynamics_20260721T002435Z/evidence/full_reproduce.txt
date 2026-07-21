@@ -1,0 +1,159 @@
+{
+  "baryon_rms_internal_radius": 0.10294554438931273,
+  "color_profile_dimensions": [
+    20,
+    36,
+    71
+  ],
+  "color_profile_source_n": [
+    19,
+    35,
+    70
+  ],
+  "combined_ground_dimension": 1,
+  "composite_relation_gap": 0.0018917271634913992,
+  "cortex_engine_modified": false,
+  "flattened_degeneracy_removed": 42228,
+  "gates_passed": 8,
+  "gates_total": 8,
+  "individual_relation_gaps": [
+    0.02210506992646369,
+    0.007130038276596189,
+    0.0018917271634913992
+  ],
+  "l_events": [
+    15,
+    45,
+    103,
+    220,
+    455
+  ],
+  "main_result": "The full retained B/chart relation operator already supplies the composite kinetic/localization structure. The L220 color singlet has a unique lifted chiral relation ground state and a nonzero first internal gap; no external kinetic operator or middle-position ansatz is required.",
+  "scaling": {
+    "deepest_n_squared_gap": 9.561730128859505,
+    "deepest_sqrt_n_rms": 0.6328441758416008,
+    "gap_loglog_intercept": 1.8314134949223855,
+    "gap_loglog_slope": -1.9105778192072487,
+    "interpretation": "The native relation gap follows the discrete second-difference scale and the geometric profile narrows under retained refinement. These are measured consequences of the exact B/chart operator and exact layer coordinates.",
+    "relative_distance_to_pi_squared": 0.031194185675352017,
+    "rms_loglog_intercept": -0.5694968910880184,
+    "rms_loglog_slope": -0.4764652386198812
+  },
+  "title": "Native baryon relation dynamics"
+}
+{
+  "all_generic_ranks_equal_n_minus_2": true,
+  "all_source_nullities_two": true,
+  "all_symbolic_excess_residuals_zero": true,
+  "all_target_nullities_three": true,
+  "baryon_pair_correlations": [
+    "-2/3",
+    "-2/3",
+    "-2/3"
+  ],
+  "color_singlet_generator_actions_zero": true,
+  "color_singlet_kernel_dimension": 1,
+  "defect_checks": [
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 1,
+      "n": 3,
+      "rank_generic": 1,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 2,
+      "n": 4,
+      "rank_generic": 2,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 3,
+      "n": 5,
+      "rank_generic": 3,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 4,
+      "n": 6,
+      "rank_generic": 4,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 5,
+      "n": 7,
+      "rank_generic": 5,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 6,
+      "n": 8,
+      "rank_generic": 6,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 7,
+      "n": 9,
+      "rank_generic": 7,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 8,
+      "n": 10,
+      "rank_generic": 8,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 9,
+      "n": 11,
+      "rank_generic": 9,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "excess_residual_zero": true,
+      "expected_rank": 10,
+      "n": 12,
+      "rank_generic": 10,
+      "source_nullity": 2,
+      "target_nullity": 3
+    }
+  ],
+  "kronecker_sum_kernel_rule": "dim ker(K1 boxplus K2 boxplus K3) = product dim ker(Ka) for positive-semidefinite Ka",
+  "kronecker_sum_result_for_chiral_interiors": 1,
+  "status": true
+}
+test_baryon_color_singlet (test_baryon_relation_dynamics.NativeBaryonRelationDynamicsTests.test_baryon_color_singlet) ... ok
+test_excess_mode_is_target_zero_mode (test_baryon_relation_dynamics.NativeBaryonRelationDynamicsTests.test_excess_mode_is_target_zero_mode) ... ok
+test_kronecker_sum_ground_rule (test_baryon_relation_dynamics.NativeBaryonRelationDynamicsTests.test_kronecker_sum_ground_rule) ... ok
+test_negative_controls_cost_positive (test_baryon_relation_dynamics.NativeBaryonRelationDynamicsTests.test_negative_controls_cost_positive) ... ok
+test_recurrence_l_events (test_baryon_relation_dynamics.NativeBaryonRelationDynamicsTests.test_recurrence_l_events) ... ok
+test_target_nullity_and_interior_uniqueness (test_baryon_relation_dynamics.NativeBaryonRelationDynamicsTests.test_target_nullity_and_interior_uniqueness) ... ok
+test_all_gates_pass (test_package_results.PackageResultsTests.test_all_gates_pass) ... ok
+test_figures_folder (test_package_results.PackageResultsTests.test_figures_folder) ... ok
+test_history_snapshots (test_package_results.PackageResultsTests.test_history_snapshots) ... ok
+test_summary (test_package_results.PackageResultsTests.test_summary) ... ok
+test_symbolic_audit (test_package_results.PackageResultsTests.test_symbolic_audit) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.014s
+
+OK
+/mnt/data/research_next/native_baryon_relation_dynamics_20260721T002435Z/notebooks/native_baryon_relation_dynamics.ipynb
+PASS executed 6 claim cells

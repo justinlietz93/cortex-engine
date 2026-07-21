@@ -1,0 +1,9 @@
+{
+  "all_pass": true,
+  "multimode_star_hamiltonian_hermitian": true,
+  "s_to_pz_x_polarization_exact_zero": true,
+  "s_to_pz_z_angular_factor": "sqrt(3)/3",
+  "s_to_pz_z_is_sqrt3_over_3": true,
+  "s_to_s_z_dipole_exact_zero": true,
+  "single_mode_exchange_square_identity": true
+}

@@ -1,0 +1,15 @@
+{
+  "expected_color_correlation": "-4/3",
+  "generator_action_max_residual": 0.0,
+  "invariant_subspace_dimension": 1,
+  "negative_control_rr_casimir_expectation": 2.0,
+  "projector_commutator_max_residual": 0.0,
+  "projector_idempotence_residual": 3.3306690738754696e-16,
+  "q_qbar_color_correlation": -1.3333333333333337,
+  "quadratic_casimir_spectrum": {
+    "0": 1,
+    "3": 8
+  },
+  "representation_decomposition": "3 tensor 3bar = 1 direct-sum 8",
+  "singlet_vector": "(1/sqrt(3)) (|r rbar> + |g gbar> + |b bbar>)"
+}

@@ -1,0 +1,19 @@
+Native First-Generation Charge and Anomaly Closure
+
+Result: PASS
+Research gates: 8/8
+
+Main result:
+The existing native SU(2)_pole x SU(3)_color x X representation and the already-derived interface scalar orientation uniquely fix the complete first-generation charge spectrum without adding an arbitrary generator.
+
+Exact weights:
+X_L=-1, X_Q=1/3, X_Phi=1,
+X_eR=-2, X_dR=-2/3, X_uR=4/3, optional X_nuR=0.
+
+All SU(3)^3, SU(3)^2 U(1), SU(2)^2 U(1), U(1)^3, and gravity^2 U(1) anomalies vanish exactly. The weak-doublet count is 4 and therefore even.
+
+Minimal unit-normal wall coupling:
+y_e = y_d = y_u = 3/sqrt(130).
+
+History custody:
+CURRENT_CANON.md, RESEARCH_HISTORY_LEDGER.md, SUPERSESSION_LEDGER.md, upstream snapshots, and a machine-readable history ledger are included.

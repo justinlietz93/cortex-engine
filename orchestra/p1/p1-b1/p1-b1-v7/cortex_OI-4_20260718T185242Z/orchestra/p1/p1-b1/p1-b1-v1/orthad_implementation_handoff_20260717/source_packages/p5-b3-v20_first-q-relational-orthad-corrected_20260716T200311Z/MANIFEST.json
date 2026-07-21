@@ -1,0 +1,252 @@
+{
+  "active_rule_sha256": "b0a6a4a389c9a90f335c6da90e2b7314773c78b7d85c5f48e7a603d4255bf1d1",
+  "files": [
+    {
+      "path": "ARTIFACT_REPORT.md",
+      "role": "supporting",
+      "sha256": "63f2769c39c41d0875880760be50b89b69fc3930b30c77014a8b59246c477e34",
+      "size_bytes": 870
+    },
+    {
+      "path": "BUILD_INSTRUCTIONS.md",
+      "role": "supporting",
+      "sha256": "56712703705a1ad6e5c4e7a7e1fdd3c1ad130c8ca23f72f6d1231cbf17fc66d2",
+      "size_bytes": 661
+    },
+    {
+      "path": "CLAIM_REGISTER.md",
+      "role": "authoritative",
+      "sha256": "91c6d843aef532d212cfe2b5e25453fbc5e3e2a8a87c37c73c6c4a0e218687ed",
+      "size_bytes": 2292
+    },
+    {
+      "path": "FINDINGS.md",
+      "role": "authoritative",
+      "sha256": "e458fdeb978ef2c3e7751529fe3272f57b481059e57f48a33ae1525fec98a293",
+      "size_bytes": 929
+    },
+    {
+      "path": "FIRST_Q_RELATIONAL_ORTHAD_DERIVATION.md",
+      "role": "authoritative",
+      "sha256": "6a02b979fa109c688b9f124d885f514c647e6300f8828d48227d60b803cbad90",
+      "size_bytes": 5238
+    },
+    {
+      "path": "ORTHAD_013_PROVENANCE.md",
+      "role": "authoritative",
+      "sha256": "181a83c09c3694bc1f19dd896550186b1a7dc1c82460cad79b815a274639bc03",
+      "size_bytes": 827
+    },
+    {
+      "path": "PACKAGE_METADATA.json",
+      "role": "supporting",
+      "sha256": "69068d1ab8310ed44daebfa4e2c318cdbc1c29d9929742c42a966edbf0765651",
+      "size_bytes": 706
+    },
+    {
+      "path": "figures/V20Q002_whole_active_transport.png",
+      "role": "generated",
+      "sha256": "a359c6acc604aa7ea13d5ac551a354a3d8c80fb9125bda0fb69b46859f2669d9",
+      "size_bytes": 78675
+    },
+    {
+      "path": "figures/V20Q003_P2.png",
+      "role": "generated",
+      "sha256": "bcc96cc1642ecbb520dc18d83ef4fd1a421e9dbb99a40364817ac51646ff4c17",
+      "size_bytes": 42333
+    },
+    {
+      "path": "figures/V20Q004_plus_commuting.png",
+      "role": "generated",
+      "sha256": "021907ea0027f95863fd5eb00b18f604102bcc2533b6828172c811baaddfc979",
+      "size_bytes": 21781
+    },
+    {
+      "path": "figures/V20Q005_minus_commuting.png",
+      "role": "generated",
+      "sha256": "e7a5f3a8e81194a2f8fe24a5f74b3ae17d0fb04738d768a03304f12e7e063cdd",
+      "size_bytes": 60689
+    },
+    {
+      "path": "figures/V20Q006_transfers.png",
+      "role": "generated",
+      "sha256": "4f41e4618d25552ac1e7f5af0ebd8c71a451547ec300f8655b022b348d3f319d",
+      "size_bytes": 20680
+    },
+    {
+      "path": "figures/V20Q007_naturality.png",
+      "role": "generated",
+      "sha256": "f950e64e7196d0449b91d347529f983c3a9213d2a9f0eff80d0f2072db1c46f1",
+      "size_bytes": 25915
+    },
+    {
+      "path": "figures/V20Q008_retention.png",
+      "role": "generated",
+      "sha256": "7fe76e27809ae4ca958a0d0d170156168515106a3c1a8e3d1e64c8c191b2d62a",
+      "size_bytes": 50036
+    },
+    {
+      "path": "figures/V20Q009_corrupted_prior.png",
+      "role": "generated",
+      "sha256": "0170e374b47d856401b36bdcdc137a56493653dcc73a029b480d22128c65f502",
+      "size_bytes": 35686
+    },
+    {
+      "path": "figures/V20Q010_same_primitive.png",
+      "role": "generated",
+      "sha256": "ecbe96561273d6a8ecc063faf2d4c74666ea5a4e54f34117aefbfc1032c8294c",
+      "size_bytes": 39567
+    },
+    {
+      "path": "figures/V20Q011_Q_not_transfer.png",
+      "role": "generated",
+      "sha256": "2cf8307c96124940ea104479d740315cb7b429bdb89c3ae9d78c5048993769d8",
+      "size_bytes": 39009
+    },
+    {
+      "path": "inputs/ARTIFACT_FINDINGS.md",
+      "role": "input",
+      "sha256": "4333b1565113c4fbb84a1e6330ac3fbaf559dd20b9ce1edc912b5466162b2ace",
+      "size_bytes": 1218
+    },
+    {
+      "path": "inputs/ARTIFACT_VALIDITY_REPORT.md",
+      "role": "input",
+      "sha256": "9e8864a7fe4cb5dbfe8a52c200db3f3b21ff696bf2bcbc5046ca2522545ec479",
+      "size_bytes": 1305
+    },
+    {
+      "path": "inputs/ASSUMPTION_LOCK.md",
+      "role": "input",
+      "sha256": "78e231b1b3ddfb8f3a1cae65299ec227856b133a325f809817380279d1fcfbc9",
+      "size_bytes": 694
+    },
+    {
+      "path": "inputs/AUDIT_RESULTS.md",
+      "role": "input",
+      "sha256": "94599e472625d3d21fdf1dfc25f10dc522bb159c75358b0336151f2c7bf5e067",
+      "size_bytes": 1751
+    },
+    {
+      "path": "inputs/BOUNDED_SOURCE_EXCERPTS.md",
+      "role": "input",
+      "sha256": "3988ff65a0aaa965f57cf9ba43b4aff2e7e77b5da252be6dc1fcf0ac06ed5b1e",
+      "size_bytes": 2111
+    },
+    {
+      "path": "inputs/MATHEMATICAL_FINDINGS.md",
+      "role": "input",
+      "sha256": "90a22e36b6109af08a850c2b262fa4c6218649c8cbb0c71bf4c196479278ac21",
+      "size_bytes": 3087
+    },
+    {
+      "path": "inputs/OUTGOING_INSTRUCTIONS.md",
+      "role": "input",
+      "sha256": "1de4125a30a982935f14a4abf8ed4533999c8ae383f5fbcf3247f64f2888babb",
+      "size_bytes": 1759
+    },
+    {
+      "path": "inputs/PROVENANCE_FINDINGS.md",
+      "role": "input",
+      "sha256": "ea2a023481cdb351a521415b694d2ed88a294f22fdb4989f17b45235ed1d23a3",
+      "size_bytes": 1163
+    },
+    {
+      "path": "inputs/p5-b3-v20_GAURDIAN_RATIFICATION.md",
+      "role": "input",
+      "sha256": "2f9c0eb71f33de6b42b770f9349a1b60f5851759e4eb4069280940dd0f983242",
+      "size_bytes": 4329
+    },
+    {
+      "path": "lab-journal.md",
+      "role": "supporting",
+      "sha256": "f23d725b77f564bf22800029fa297b0f842bf7405933e6dcfe746b7faa41056b",
+      "size_bytes": 1027
+    },
+    {
+      "path": "notebooks/20260716T200311Z_First_Q_Relational_Orthad_executed.ipynb",
+      "role": "generated",
+      "sha256": "46ac21581dfec7fbccfeb1e3e095b33a6b320d3939854d94bf593699bd11e5e0",
+      "size_bytes": 307520
+    },
+    {
+      "path": "notebooks/20260716T200311Z_First_Q_Relational_Orthad_source.ipynb",
+      "role": "supporting",
+      "sha256": "a4d4deb349bedb88e7572b88305a3390ab4af133b0bb647110607c4ddc607383",
+      "size_bytes": 22696
+    },
+    {
+      "path": "outputs/CLAIM_REGISTER.csv",
+      "role": "generated",
+      "sha256": "8fc4a3b8ce343b98f2b254cfcf3f28166021abee56315bad3edcc0263e6815d8",
+      "size_bytes": 2106
+    },
+    {
+      "path": "outputs/CLAIM_REGISTER.json",
+      "role": "generated",
+      "sha256": "dff173be56a879b685baae9e324045f8de3facfbba6ea98154ffd8b5af7c19c8",
+      "size_bytes": 3026
+    },
+    {
+      "path": "outputs/EVIDENCE_CLASS_VALIDATION.json",
+      "role": "generated",
+      "sha256": "deeea5f87b38e8eb162ceb8237f0aae9dae20c91d80e9eb5569bc4351df7a4e2",
+      "size_bytes": 219
+    },
+    {
+      "path": "outputs/FIRST_Q_DEPENDENCY_TABLE.json",
+      "role": "generated",
+      "sha256": "6a6322f5aa9e0f3db43abeb8bf63bd633d8b3e86e4a1d358248eee161a680730",
+      "size_bytes": 1093
+    },
+    {
+      "path": "outputs/FIRST_Q_RELATIONAL_RESULT.json",
+      "role": "generated",
+      "sha256": "7d0e26e13408ec58f566c6d40fc184860f0158cade8a74ef08d1728fae63c83e",
+      "size_bytes": 4236
+    },
+    {
+      "path": "outputs/FIRST_Q_STEP_TRACE.json",
+      "role": "generated",
+      "sha256": "7cdf1a9b9335b448c2566adb4b52d6d200ae236c9be8722948c9d0735bb35031",
+      "size_bytes": 4114
+    },
+    {
+      "path": "outputs/NOTEBOOK_QUALITY.json",
+      "role": "generated",
+      "sha256": "d541abb6f633a1cc19fece4fd61faa3de248efb7f63477625e1be6b3ed1c75ef",
+      "size_bytes": 3013
+    },
+    {
+      "path": "requirements.txt",
+      "role": "supporting",
+      "sha256": "2133c2c96ed86440289f97c0a3bb625362c6e8cbb089812e4da8cb919eea45a3",
+      "size_bytes": 58
+    },
+    {
+      "path": "scripts/build_deterministic_zip.py",
+      "role": "supporting",
+      "sha256": "f9e66e74ca5cc4fb1feda76dc5d3265a00758ba97eb785c3bf3a7d3b13fc241c",
+      "size_bytes": 727
+    },
+    {
+      "path": "scripts/generate_figures.py",
+      "role": "supporting",
+      "sha256": "24bac9112a1e7d26103833b57f0be393f55324cce204db7d38eb547e46359474",
+      "size_bytes": 4163
+    },
+    {
+      "path": "scripts/verify_evidence_classes.py",
+      "role": "supporting",
+      "sha256": "6d9159391fb336000ea8a249076eb4b6a4d1a4877feb4fcbe057b839518bae53",
+      "size_bytes": 2924
+    },
+    {
+      "path": "src/first_q_relational_orthad.py",
+      "role": "authoritative",
+      "sha256": "8c0021e98ae104752185b063f6e5acf342caeacd1253a1d2807ec91a9122d2ca",
+      "size_bytes": 10076
+    }
+  ],
+  "package": "p5-b3-v20_first-q-relational-orthad-corrected_20260716T200311Z"
+}

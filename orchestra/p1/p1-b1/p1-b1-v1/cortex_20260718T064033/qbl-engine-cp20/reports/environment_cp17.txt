@@ -1,0 +1,3 @@
+Packaging host: x86_64 Linux container
+C compilers: GCC and Clang
+Rust toolchain: unavailable on packaging host; target validation pending

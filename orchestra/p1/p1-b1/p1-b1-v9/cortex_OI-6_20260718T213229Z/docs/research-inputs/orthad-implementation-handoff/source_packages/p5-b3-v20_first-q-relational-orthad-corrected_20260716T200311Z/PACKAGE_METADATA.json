@@ -1,0 +1,15 @@
+{
+  "active_rule_sha256": "b0a6a4a389c9a90f335c6da90e2b7314773c78b7d85c5f48e7a603d4255bf1d1",
+  "auditor_correction_sha256": "8bf213419ede452ab9be7692f4fdc5029595fd13ca0036bef79759dc8b88fbb8",
+  "branch": "b3",
+  "guardian_certificate_sha256": "2f9c0eb71f33de6b42b770f9349a1b60f5851759e4eb4069280940dd0f983242",
+  "interaction": "p5-b3-v20",
+  "original_v20_sha256": "2964cb8394b9a6a0863c7ee7dee5729e945e416d58733d6c7a41b9527cb31e31",
+  "package": "p5-b3-v20_first-q-relational-orthad-corrected_20260716T200311Z",
+  "phase": "p5",
+  "post_L_whole_object_Q_formula": "OPEN",
+  "ratification_claimed": false,
+  "status": "bounded correction",
+  "theorem_scope": "complete first-Q only",
+  "version": "v20"
+}

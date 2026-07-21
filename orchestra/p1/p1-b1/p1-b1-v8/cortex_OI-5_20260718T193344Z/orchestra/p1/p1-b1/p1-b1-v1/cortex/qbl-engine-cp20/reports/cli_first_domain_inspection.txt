@@ -1,0 +1,17 @@
+index=0 A=0 k=0 q=(1,1) j=1 capacity=2^1 next=B reason=B_NEXT_WITHIN_CAPACITY
+index=1 A=0 k=0 q=(1,2) j=1 capacity=2^1 next=Q reason=Q_B_BLOCKED_POSITION_AVAILABLE
+index=2 A=0 k=1 q=(1,2) j=2 capacity=2^2 next=Q reason=Q_B_BLOCKED_POSITION_AVAILABLE
+index=3 A=0 k=2 q=(1,2) j=3 capacity=2^6 next=B reason=B_NEXT_WITHIN_CAPACITY
+index=4 A=0 k=2 q=(2,3) j=3 capacity=2^6 next=B reason=B_NEXT_WITHIN_CAPACITY
+index=5 A=0 k=2 q=(3,5) j=3 capacity=2^6 next=B reason=B_NEXT_WITHIN_CAPACITY
+index=6 A=0 k=2 q=(5,8) j=3 capacity=2^6 next=Q reason=Q_B_BLOCKED_POSITION_AVAILABLE
+index=7 A=0 k=3 q=(5,8) j=4 capacity=2^8 next=B reason=B_NEXT_WITHIN_CAPACITY
+index=8 A=0 k=3 q=(8,13) j=4 capacity=2^8 next=Q reason=Q_B_BLOCKED_POSITION_AVAILABLE
+index=9 A=0 k=4 q=(8,13) j=5 capacity=2^10 next=B reason=B_NEXT_WITHIN_CAPACITY
+index=10 A=0 k=4 q=(13,21) j=5 capacity=2^10 next=B reason=B_NEXT_WITHIN_CAPACITY
+index=11 A=0 k=4 q=(21,34) j=5 capacity=2^10 next=Q reason=Q_B_BLOCKED_POSITION_AVAILABLE
+index=12 A=0 k=5 q=(21,34) j=6 capacity=2^12 next=B reason=B_FINAL_CROSSING
+index=13 A=0 k=5 q=(34,55) j=6 capacity=2^12 next=B reason=B_FINAL_CROSSING
+index=14 A=0 k=5 q=(55,89) j=6 capacity=2^12 next=L reason=L_DOMAIN_SATURATED
+index=15 A=1 k=0 q=(55,89) j=7 capacity=2^14 next=B reason=B_NEXT_WITHIN_CAPACITY
+word=BQQBBBQBQBBQBBLB

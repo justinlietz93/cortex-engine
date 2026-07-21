@@ -1,0 +1,4 @@
+word_length=15
+word=BQQBBBQBQBBQBBL
+packed_hex=69659635
+final A=1 k=0 quarter_turns=5 q=(55,89)

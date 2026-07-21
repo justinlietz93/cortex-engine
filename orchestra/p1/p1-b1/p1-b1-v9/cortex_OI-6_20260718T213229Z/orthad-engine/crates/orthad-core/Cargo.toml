@@ -1,0 +1,20 @@
+[package]
+name = "orthad-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+orthad-arithmetic = { path = "../orthad-arithmetic" }
+orthad-read-contract = { path = "../orthad-read-contract" }
+
+[dev-dependencies]
+cortex-port = { path = "../cortex-port" }
+cortex-world-admission = { path = "../cortex-world-admission" }
+
+[lib]
+path = "src/lib.rs"
+
+[lints]
+workspace = true

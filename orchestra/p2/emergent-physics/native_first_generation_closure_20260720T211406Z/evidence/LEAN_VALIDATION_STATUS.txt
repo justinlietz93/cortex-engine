@@ -1,0 +1,6 @@
+Lean 4 toolchain status: unavailable in the package-construction container.
+
+Formal artifact included: formal/FirstGenerationClosure.lean
+Expected dependency: Mathlib
+Execution status in this environment: NOT RUN
+Independent exact validation: SymPy audit PASS; pytest exact-rational checks PASS.

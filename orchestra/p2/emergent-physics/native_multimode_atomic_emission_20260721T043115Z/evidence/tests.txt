@@ -1,0 +1,13 @@
+test_exact_envelope_reconstruction (test_native_multimode_atomic_emission.NativeMultimodeAtomicEmissionTests.test_exact_envelope_reconstruction) ... ok
+test_exchange_hamiltonian_is_hermitian (test_native_multimode_atomic_emission.NativeMultimodeAtomicEmissionTests.test_exchange_hamiltonian_is_hermitian) ... ok
+test_zero_field_initial_state_is_normalized (test_native_multimode_atomic_emission.NativeMultimodeAtomicEmissionTests.test_zero_field_initial_state_is_normalized) ... ok
+test_all_research_gates_pass (test_package_results.PackageResultTests.test_all_research_gates_pass) ... ok
+test_conservation_residuals (test_package_results.PackageResultTests.test_conservation_residuals) ... ok
+test_required_figures_exist (test_package_results.PackageResultTests.test_required_figures_exist) ... ok
+test_spontaneous_emission_is_near_complete_at_L (test_package_results.PackageResultTests.test_spontaneous_emission_is_near_complete_at_L) ... ok
+test_symbolic_audit (test_package_results.PackageResultTests.test_symbolic_audit) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.980s
+
+OK

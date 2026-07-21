@@ -1,0 +1,13 @@
+Native baryon transport and first hydrogen-like bound state
+
+The complete epsilon-times-relation baryon formed at L220 remains byte-exact through 3515 subsequent B/Q/L transitions. At L455, L923, L1860, and L3735, the full weighted cross-relation field to the active host is retained exactly when that host becomes completed, with zero exact relation-energy drift.
+
+Projecting the already-derived wall-parallel transport axis and interface-normal mass axis onto the unique baryon relation ground gives E_B(P)^2 = M_B^2 + P^2 with M_B = 0.9430935761049339 native units and maximum residual 2.22e-16.
+
+The accepted charge-+1 uud state and charge--1 electron, coupled through the already-derived native U(1) Coulomb geometry, produce a neutral normalizable ground state at -0.0005319169801259247, a native Bohr radius 67.59620989855105, discrete 2s/2p levels, a nonzero 1s-to-2p dipole, and a native light-packet harmonic matching the transition to relative detuning 2.446e-7.
+
+10/10 research gates passed.
+16/16 tests passed.
+Independent SymPy audit passed.
+Executed no-I/O notebook passed.
+Cortex Engine source unchanged.

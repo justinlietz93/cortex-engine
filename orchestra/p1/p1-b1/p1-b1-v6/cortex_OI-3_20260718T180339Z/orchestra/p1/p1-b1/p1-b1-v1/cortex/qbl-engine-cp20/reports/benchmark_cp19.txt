@@ -1,0 +1,19 @@
+CP19 packaging-host benchmark status
+
+- All benchmark binaries built successfully.
+- CP0-CP16 benchmark binaries executed before the host command budget ended.
+- CP17 and CP18 benchmark binaries were executed directly and passed.
+- CP19 branching-graph benchmark was executed directly and passed.
+- The target validation script runs the complete benchmark suite again.
+
+CP19 graph benchmark:
+{
+  "iterations": 50000,
+  "graph_nodes": 5,
+  "graph_edges": 4,
+  "branch_handoffs_per_iteration": 2,
+  "seconds": 2.159026916,
+  "nanoseconds_per_two_handoff_branch": 43180.538320,
+  "complete_branches_per_second": 23158.581,
+  "sink": 0
+}

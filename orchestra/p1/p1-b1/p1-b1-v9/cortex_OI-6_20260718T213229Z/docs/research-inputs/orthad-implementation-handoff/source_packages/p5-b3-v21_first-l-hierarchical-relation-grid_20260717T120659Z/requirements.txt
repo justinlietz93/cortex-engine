@@ -1,0 +1,5 @@
+matplotlib
+nbclient
+nbformat
+numpy
+jupyter

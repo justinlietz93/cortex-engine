@@ -1,0 +1,21 @@
+{
+  "accepted_v20_package_sha256": "73fc706f20a5c4a189f7c3ac0b72ef131a8a6f4d72a7c42544096928a6ad30bc",
+  "active_rule_file": "ORTHAD_RATIFIED_RULES_v1.2.md",
+  "active_rule_sha256": "b0a6a4a389c9a90f335c6da90e2b7314773c78b7d85c5f48e7a603d4255bf1d1",
+  "active_rule_version": "v1.2",
+  "all_depth_L_recurrence": "OPEN",
+  "auditor_handoff_sha256": "a4746bf04a67adca7a0a09d4f0eafa0d359b092f2781920e0466f701dd705864",
+  "branch": "b3",
+  "guardian_certificate_sha256": "be1b5608064a4de151be4e4dfad250de0c9f0fcc75fb08d3af0bafbfce1e08ac",
+  "interaction": "p5-b3-v21",
+  "package": "p5-b3-v21_first-l-hierarchical-relation-grid_20260717T120659Z",
+  "phase": "p5",
+  "ratification_claimed": false,
+  "research_scope": [
+    "complete first L",
+    "first post-L B",
+    "first post-L Q",
+    "bounded downstream comparisons"
+  ],
+  "version": "v21"
+}

@@ -1,0 +1,103 @@
+[
+  {
+    "evidence": {
+      "endpoint_signs": [
+        1,
+        -1,
+        -1
+      ],
+      "normalized_orientation": "-1"
+    },
+    "gate": "G1_runtime_wall_orientation",
+    "status": "PASS"
+  },
+  {
+    "evidence": {
+      "Q_charged": "-1",
+      "Y_L": "-1",
+      "Y_eR": "-2"
+    },
+    "gate": "G2_unique_lepton_hypercharge",
+    "status": "PASS"
+  },
+  {
+    "evidence": {
+      "Q_eL": "-1",
+      "Q_eR": "-1",
+      "Q_nuL": "0"
+    },
+    "gate": "G3_residual_charge_spectrum",
+    "status": "PASS"
+  },
+  {
+    "evidence": {
+      "-Y_L+Y_Phi+Y_eR": "0"
+    },
+    "gate": "G4_yukawa_gauge_invariance",
+    "status": "PASS"
+  },
+  {
+    "evidence": {
+      "chiralities": [
+        "-1",
+        "+1"
+      ],
+      "kernel_residual": "exact zero"
+    },
+    "gate": "G5_exact_native_chiral_zero_modes",
+    "status": "PASS"
+  },
+  {
+    "evidence": {
+      "eigenvalues": [
+        0.0,
+        120.65862977454688
+      ],
+      "rank": 1
+    },
+    "gate": "G6_native_physical_normal_mode",
+    "status": "PASS"
+  },
+  {
+    "evidence": {
+      "y_e": "3*sqrt(130)/130",
+      "y_e_squared": "9/130"
+    },
+    "gate": "G7_exact_native_yukawa_coefficient",
+    "status": "PASS"
+  },
+  {
+    "evidence": {
+      "max_abs_drift": 1.6653345369377348e-16,
+      "trials": 512
+    },
+    "gate": "G8_rephase_invariance",
+    "status": "PASS"
+  },
+  {
+    "evidence": {
+      "commutator": "exact zero",
+      "mass_spectrum": [
+        "-3*sqrt(130)/130",
+        "0",
+        "3*sqrt(130)/130"
+      ]
+    },
+    "gate": "G9_mass_charge_compatibility",
+    "status": "PASS"
+  },
+  {
+    "evidence": {
+      "reversed_Y_L": 1,
+      "reversed_Y_R": 2,
+      "reversed_charges": [
+        1,
+        0,
+        1
+      ],
+      "yukawa_magnitude": 0.26311740579210874
+    },
+    "gate": "G10_orientation_conjugation_control",
+    "status": "PASS"
+  }
+]

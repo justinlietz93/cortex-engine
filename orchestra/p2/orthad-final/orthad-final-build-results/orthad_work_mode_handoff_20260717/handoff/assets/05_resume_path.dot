@@ -1,0 +1,13 @@
+digraph G {
+  graph [rankdir=LR, bgcolor="white", pad="0.25", nodesep="0.4", ranksep="0.55", fontname="DejaVu Sans"];
+  node [shape=box, style="rounded,filled", fillcolor="#eef5ff", color="#315b8a", fontname="DejaVu Sans", fontsize=10];
+  edge [color="#53697f", penwidth=1.4, arrowsize=0.7];
+  i [label="1. Rule intake"];
+  s [label="2. State snapshot"];
+  c [label="3. Active context"];
+  d [label="4. Decision log"];
+  a [label="5. Next actions"];
+  v [label="6. Verify nested packages", fillcolor="#eaf8ee", color="#2d7a45"];
+  q [label="7. Ask unresolved owner decisions", fillcolor="#fff6df", color="#9a6a00"];
+  i -> s -> c -> d -> a -> v -> q;
+}

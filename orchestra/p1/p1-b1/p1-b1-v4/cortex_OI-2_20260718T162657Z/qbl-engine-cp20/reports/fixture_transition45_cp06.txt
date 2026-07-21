@@ -1,0 +1,3 @@
+snapshot_bytes=216
+stored_word_bytes=0
+A=2 k=0 quarter_turns=16 q=(317811,514229) axis_count=3

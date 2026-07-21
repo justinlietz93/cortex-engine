@@ -1,0 +1,15 @@
+[package]
+name = "cortex-world-admission"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+cortex-port = { path = "../cortex-port" }
+
+[dev-dependencies]
+orthad-read-contract = { path = "../orthad-read-contract" }
+
+[lints]
+workspace = true

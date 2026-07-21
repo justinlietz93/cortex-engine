@@ -1,0 +1,46 @@
+{
+  "accepted_closure": {
+    "bound_state_closed": true,
+    "constructive_custody": "uud baryon (+1), chiral electron (-1), and accepted massless U(1) Gauss geometry generated or forced within the Phase Calculus / CF stack; external mathematics used for verification and recognition.",
+    "dipole_analytic": 56.41998569187821,
+    "dipole_numeric": 56.42082010873452,
+    "dipole_relative_error": 1.4789384401193602e-05,
+    "evidence_packages": [
+      "native_baryon_transport_hydrogen_20260721T005517Z",
+      "native_baryon_hydrogen_spectrum_20260721T031035Z"
+    ],
+    "maximum_relative_energy_error": 1.0895378025285193e-05,
+    "name": "Hydrogen Bound State Closure",
+    "neutral_total_charge": true,
+    "radiative_channel_closed": true,
+    "stage": 13,
+    "states": [
+      "1s",
+      "2s",
+      "2p"
+    ]
+  },
+  "all_checks_pass": true,
+  "input_archive": {
+    "path_name": "hydrogen-context.zip",
+    "sha256": "a51135c081ef050f9f72fd9e5aecc77fddc0bafa2e116a2ff5a11004da1abbd1"
+  },
+  "package_identity": {
+    "native_baryon_hydrogen_spectrum_20260721T031035Z": {
+      "archive_file_count": 60,
+      "archive_tree_digest": "bdede12925a055ee67088d6fa23324ded13da4be00d179b3ffb86e52f8331fda",
+      "byte_identical": true,
+      "uploaded_file_count": 60,
+      "uploaded_tree_digest": "bdede12925a055ee67088d6fa23324ded13da4be00d179b3ffb86e52f8331fda"
+    },
+    "native_baryon_transport_hydrogen_20260721T005517Z": {
+      "archive_file_count": 87,
+      "archive_tree_digest": "285448e0efec0e696abebc40c121cc80b1a8a5fd7cc559e9535fe2b9c8af14c8",
+      "byte_identical": true,
+      "uploaded_file_count": 87,
+      "uploaded_tree_digest": "285448e0efec0e696abebc40c121cc80b1a8a5fd7cc559e9535fe2b9c8af14c8"
+    }
+  },
+  "schema": "hydrogen-bound-state-ledger-verification-v1",
+  "timestamp_utc": "20260721T065204Z"
+}

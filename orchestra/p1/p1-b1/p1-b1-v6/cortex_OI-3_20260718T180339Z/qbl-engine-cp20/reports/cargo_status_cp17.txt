@@ -1,0 +1,3 @@
+Cargo is unavailable on the packaging host.
+Rust source, workspace manifests, unit tests, and CLI target surfaces are included.
+Run scripts/validate_cp17_target.sh on the Acer validation machine.

@@ -1,0 +1,42 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/qbl-abi",
+    "crates/qbl-kernel",
+    "crates/qbl-reference",
+    "crates/qbl-persistence",
+    "crates/world-core",
+    "crates/world-cli",
+    "crates/phase-world",
+    "crates/phase-world-cli",
+    "crates/phase-causal",
+    "crates/phase-causal-cli",
+    "crates/phase-region",
+    "crates/phase-region-cli",
+    "crates/phase-wide",
+    "crates/phase-wide-cli",
+    "crates/phase-cell-persistence",
+    "crates/phase-cell-cli",
+    "crates/phase-effects",
+    "crates/phase-effects-cli",
+    "crates/phase-completions",
+    "crates/phase-completions-cli",
+    "crates/phase-slice",
+    "crates/phase-slice-cli",
+    "crates/phase-traversal",
+    "crates/phase-traversal-cli",
+    "crates/phase-return",
+    "crates/phase-return-cli",
+    "crates/phase-route",
+    "crates/phase-route-cli",
+    "crates/phase-graph",
+    "crates/phase-graph-cli",
+    "crates/phase-multigraph",
+    "crates/phase-multigraph-cli",
+    "crates/qbl-cli",
+]
+
+[workspace.package]
+edition = "2021"
+license = "Proprietary"
+rust-version = "1.77"

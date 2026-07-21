@@ -1,0 +1,1 @@
+Cargo and rustc are not installed on the packaging host. Rust target validation is pending on the Acer via scripts/validate_cp14_target.sh.

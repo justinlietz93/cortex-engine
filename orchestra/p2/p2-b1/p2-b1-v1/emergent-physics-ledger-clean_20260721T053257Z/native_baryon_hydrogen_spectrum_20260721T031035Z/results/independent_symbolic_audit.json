@@ -1,0 +1,36 @@
+{
+  "all_exact_checks_pass": true,
+  "delta_spin_flavor": {
+    "I2_eigenvalue": "15/4",
+    "S2_eigenvalue": "15/4",
+    "norm": "1",
+    "permutation_symmetric": true
+  },
+  "epsilon_color": {
+    "all_eight_generators_annihilate": true,
+    "norm": "1"
+  },
+  "hydrogen": {
+    "E1": "-alpha**2*mu/2",
+    "E2": "-alpha**2*mu/8",
+    "E2_over_E1": "1/4",
+    "bohr_radius": "1/(alpha*mu)",
+    "dipole_1s_2p": "128*sqrt(2)/(243*alpha*mu)",
+    "dipole_nonzero_for_positive_mu_alpha": true,
+    "transition_gap": "3*alpha**2*mu/8",
+    "uud_charge": "1",
+    "uud_plus_e_charge": "0"
+  },
+  "proton_spin_flavor": {
+    "I2_eigenvalue": "3/4",
+    "S2_eigenvalue": "3/4",
+    "norm": "1",
+    "permutation_symmetric": true
+  },
+  "spin_channel_orthogonality": "0",
+  "wilson_dispersion": {
+    "energy_squared": "(M - cos(k) + 1)**2 + sin(k)**2",
+    "expected_curvature_exact": true,
+    "small_k_series": "M*k**2*(1/(2*M) + 1/(2*M**2)) + M"
+  }
+}

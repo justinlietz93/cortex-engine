@@ -1,0 +1,3 @@
+Packaging host: cargo and rustc are not installed.
+Status: Rust source and tests included; target-machine validation pending.
+Required command: ./scripts/validate_cp18_target.sh

@@ -1,0 +1,23 @@
+# Offline development and validation
+
+This directory is intentionally outside `orthad-engine/`. Nothing here is an
+engine dependency, Cargo build input, linked component, runtime surface, or
+source of recurrence authority.
+
+- `oi1_reference.py` is an independent exact-integer and exact-rational oracle
+  used only for offline differential validation.
+- `oi2_view_reference.py` is an independent ADR-0017 view model used to
+  exhaust finite point, relation, chart, transfer, receipt, and negative
+  controls.
+- `OI1_RUST_1_77_TARGET_RESULTS_20260718.md` records the native Rust target
+  result supplied for the timestamped OI-1 package.
+
+Run the optional offline oracle from the repository root:
+
+```bash
+python3 offline-dev-validation/oi1_reference.py
+python3 offline-dev-validation/oi2_view_reference.py
+```
+
+Production and target validation for the engine itself remain the Rust
+commands documented inside `orthad-engine/`.

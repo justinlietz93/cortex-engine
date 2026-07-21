@@ -1,0 +1,8 @@
+status=OK code=0
+next=B reason=B_NEXT_WITHIN_CAPACITY
+A=1 k=0 quarter_turns=5 u=55 v=89
+N=12 j=7 capacity=2^14
+can_b=1 can_q=1 terminal=0
+candidate=(89,144)
+current_product=4895
+candidate_product=12816

@@ -1,0 +1,5 @@
+observed_prefix=BQQBBBQBQBBQBBLBQBQBBQBQBBQBQBQBBQBQBBQBQBBBLQBQBBQBQBBQBQBBQBQB
+final A=2 k=8 quarter_turns=24 q=(63245986,102334155) axis_count=3
+axis=0 kind=latched phase=1 origin_hi=0x0000000000000000 origin_lo=0x0000000000000001 current_hi=0x0000000000000000 current_lo=0x000000000000131f
+axis=1 kind=latched phase=3 origin_hi=0x0000000000000000 origin_lo=0x000000000000131f current_hi=0x0000000000000000 current_lo=0x000000260d0bc64f
+axis=2 kind=active phase=0 origin_hi=0x0000000000000000 origin_lo=0x000000260d0bc64f current_hi=0x0000000000000000 current_lo=0x0016fe7434485676

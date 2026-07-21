@@ -1,0 +1,26 @@
+{
+  "antitriplet_phase": [
+    -0.5,
+    -0.8660254037844386
+  ],
+  "baryon_phase_residual_from_one": 2.482534153247273e-16,
+  "meson_phase_residual_from_one": 1.1102230246251565e-16,
+  "negative_control": "Center neutrality is necessary but not sufficient: the symmetric RGB state has triality zero yet total Casimir 6, while the antisymmetric epsilon state has Casimir 0.",
+  "omega": [
+    -0.5,
+    0.8660254037844386
+  ],
+  "omega_cubed_residual": 2.482534153247273e-16,
+  "triality": {
+    "3": 1,
+    "3bar": 2,
+    "3x3bar": 0,
+    "3x3x3": 0,
+    "single_quark": 1,
+    "two_quarks": 2
+  },
+  "triplet_phase": [
+    -0.5,
+    0.8660254037844386
+  ]
+}

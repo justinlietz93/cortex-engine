@@ -1,0 +1,28 @@
+{
+  "all_symbolic_gates_pass": true,
+  "hypercharge_solution": {
+    "Y_L": "-1",
+    "Y_R": "-2",
+    "q": "-1"
+  },
+  "kernel_left_residual": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "kernel_right_residual": [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+  ],
+  "left_chirality": "-1",
+  "right_chirality": "1",
+  "yukawa_exact": "3*sqrt(130)/130",
+  "yukawa_squared_exact": "9/130"
+}

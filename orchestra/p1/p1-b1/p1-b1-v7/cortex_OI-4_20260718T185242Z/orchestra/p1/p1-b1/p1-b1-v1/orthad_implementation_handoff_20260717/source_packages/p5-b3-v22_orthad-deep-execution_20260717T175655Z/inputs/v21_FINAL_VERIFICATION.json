@@ -1,0 +1,72 @@
+{
+  "active_rule_file": "ORTHAD_RATIFIED_RULES_v1.2.md",
+  "active_rule_sha256": "b0a6a4a389c9a90f335c6da90e2b7314773c78b7d85c5f48e7a603d4255bf1d1",
+  "artifact_corrections": {
+    "V21L004": "readable order-spaced eleven-determination chain figure",
+    "V21L009": "exact residual table; empty zero plot removed",
+    "V21L012": "metric-separated exact control table; incompatible-scale plot removed",
+    "V21L013": "typed dependency table; cumulative pass plot removed",
+    "V21L016": "exact boundary table; authored Boolean plot removed",
+    "V21L017": "exact missing-object table; all-zero plot removed",
+    "V21L020": "provenance table and runtime reference count; ordinal score plot removed"
+  },
+  "authoritative_result_json_files": {
+    "total": 7,
+    "unchanged": 7,
+    "verdict": "PASS"
+  },
+  "computed_verdict": "PASS",
+  "corrected_auditor_handoff_zip_sha256": "bec0d662697ce33468c7b94504ea06cdfc74f0772224b1475b035136a882a123",
+  "correction_scope": "artifact presentation only",
+  "deterministic_archive": {
+    "clean_extract_rebuild_byte_identical": true,
+    "direct_double_build_byte_identical": true,
+    "verdict": "PASS"
+  },
+  "exact_model": {
+    "passed_checks": 25,
+    "total_checks": 25,
+    "verdict": "PASS"
+  },
+  "figures": {
+    "claim_relevant_png_files": 14,
+    "regeneration_byte_identical": true,
+    "verdict": "PASS"
+  },
+  "first_L_blocks": {
+    "new_new": 1,
+    "new_old": 22,
+    "old_new": 22,
+    "old_old": 55
+  },
+  "guardian_ratification_input_sha256": "b2d0d34b9b99a06908a1c5859f9f48205562c3af7c48c57916835a4989ef5645",
+  "interaction": "p5-b3-v21",
+  "manifest": {
+    "clean_extract_after": "PASS",
+    "clean_extract_before": "PASS",
+    "recorded_files": 69
+  },
+  "negative_controls": {
+    "corrupted_old_recovery_difference": 10,
+    "lawful_prior_state_output_difference": 4,
+    "missing_mixed_residual": 1,
+    "verdict": "PASS",
+    "wrong_old_Q_residual": 110
+  },
+  "notebook": {
+    "claim_cells": 20,
+    "computed_pass_verdicts": 20,
+    "error_outputs": 0,
+    "exact_table_cells": 6,
+    "inline_figure_cells": 14,
+    "numeric_result_cells": 20,
+    "threshold_cells": 20,
+    "verdict": "PASS"
+  },
+  "old_layer_conservation_difference": 0,
+  "original_operator_zip_sha256": "f8724e35e531e70f5ea1b178a21ca4850819135dbe5bbcd3952fd86a05bf51ae",
+  "package": "p5-b3-v21_first-l-hierarchical-relation-grid_artifact-corrected_20260717T171946Z.zip",
+  "package_sha256": "d3fbcdac4acbc311226c31dc2c3921469e844d6f33de06e297453d6214b235b9",
+  "package_size_bytes": 2655773,
+  "scope": "v21 closes the first-L relation-grid realization and first post-L B/Q updates; the accepted generic recurrence supports later L events without depth-specific logic; no second-L rederivation was performed."
+}

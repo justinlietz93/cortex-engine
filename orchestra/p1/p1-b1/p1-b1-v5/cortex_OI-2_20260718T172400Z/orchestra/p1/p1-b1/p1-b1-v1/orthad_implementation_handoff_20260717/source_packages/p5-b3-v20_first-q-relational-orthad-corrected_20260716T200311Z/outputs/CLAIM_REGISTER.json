@@ -1,0 +1,72 @@
+[
+  {
+    "active_class": "CURRENT-CANON RESULT",
+    "claim_id": "V20Q001",
+    "statement": "Xi_1 self-selects Q and advances exactly to Xi_2=(0,(1,2),theta_0+pi/2,1,2,BQ), including the exact theta update."
+  },
+  {
+    "active_class": "CURRENT-CANON RESULT",
+    "claim_id": "V20Q002",
+    "statement": "Because the exact prior prefix is B and contains no L, P_1 is the whole active pairing sector; the first Q transports that complete active sector pointwise and edgewise by F_Q(z)=i z."
+  },
+  {
+    "active_class": "CURRENT-CANON RESULT",
+    "claim_id": "V20Q003",
+    "statement": "The exact first-Q common relation is P_2: 0 prec_Q i/2 prec_Q i, with all three incoming edges transported."
+  },
+  {
+    "active_class": "CURRENT-CANON RESULT",
+    "claim_id": "V20Q004",
+    "statement": "The commuting equation iota_{+,2} o F_Q = F_Q o iota_{+,1} uniquely forces the transported plus chart."
+  },
+  {
+    "active_class": "CURRENT-CANON RESULT",
+    "claim_id": "V20Q005",
+    "statement": "The commuting equation iota_{-,2} o F_Q = F_Q o iota_{-,1} uniquely forces the transported counter-oriented minus chart."
+  },
+  {
+    "active_class": "CURRENT-CANON RESULT",
+    "claim_id": "V20Q006",
+    "statement": "Both first-Q directed transfers are derived from the updated charts and have the typed finite action z -> i-z on D_2."
+  },
+  {
+    "active_class": "CURRENT-CANON RESULT",
+    "claim_id": "V20Q007",
+    "statement": "Both directed transfer naturality squares commute with exact mismatch count zero."
+  },
+  {
+    "active_class": "CURRENT-CANON RESULT",
+    "claim_id": "V20Q008",
+    "statement": "The first Q changes phase placement while preserving determination count, relation-edge count, and structural direction count."
+  },
+  {
+    "active_class": "CURRENT-CANON RESULT",
+    "claim_id": "V20Q009",
+    "statement": "The first-Q recurrence transports the actual incoming relation defect and does not repair it from primitive metadata."
+  },
+  {
+    "active_class": "CURRENT-CANON RESULT",
+    "claim_id": "V20Q010",
+    "statement": "Leaving the minus chart stale or applying inverse Q to it destroys the common transported carrier and is rejected."
+  },
+  {
+    "active_class": "CURRENT-CANON RESULT",
+    "claim_id": "V20Q011",
+    "statement": "Primitive Q is not the chart transfer: Q fails closure on D_2, while the derived transfer closes and squares to the identity."
+  },
+  {
+    "active_class": "CURRENT-CANON RESULT",
+    "claim_id": "V20Q012",
+    "statement": "The complete first-Q theorem follows from the computed state, relation, chart, transfer, naturality, retention, and negative-control outputs."
+  },
+  {
+    "active_class": "RULE",
+    "claim_id": "V20Q013",
+    "statement": "The same selected Q mutates both counter-oriented chart states and both typed transfers within one atomic tick."
+  },
+  {
+    "active_class": "RULE",
+    "claim_id": "V20Q014",
+    "statement": "One common relation remains generatively prior to both chart readings and both directed transfers."
+  }
+]

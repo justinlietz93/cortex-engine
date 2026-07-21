@@ -1,0 +1,15 @@
+{
+  "B_prime_events": 10,
+  "Q_prime_events": 25,
+  "range": "A=0..1000",
+  "simultaneous_events": [
+    {
+      "A": 17,
+      "B_A": "1132793",
+      "B_prime": true,
+      "Q_A": "786431",
+      "Q_prime": true,
+      "simultaneous": true
+    }
+  ]
+}

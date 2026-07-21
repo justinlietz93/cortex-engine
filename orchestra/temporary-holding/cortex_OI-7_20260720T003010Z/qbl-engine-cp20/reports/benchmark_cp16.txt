@@ -1,0 +1,164 @@
+mkdir -p build
+cc -c -fPIC asm/x86_64/qbl_b_u64.S -o build/qbl_b_u64.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/reference/qbl_reference.c -o build/qbl_reference.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_benchmark.c build/qbl_b_u64.o build/qbl_reference.o -o build/qbl-benchmark
+cc -c -fPIC asm/x86_64/qbl_inspect_u64.S -o build/qbl_inspect_u64.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_inspect_benchmark.c build/qbl_inspect_u64.o build/qbl_reference.o -o build/qbl-inspect-benchmark
+cc -c -fPIC asm/x86_64/qbl_step_u64.S -o build/qbl_step_u64.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_step_benchmark.c build/qbl_step_u64.o build/qbl_reference.o -o build/qbl-step-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_record_benchmark.c build/qbl_step_u64.o build/qbl_reference.o -o build/qbl-record-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_orthad_benchmark.c build/qbl_step_u64.o build/qbl_reference.o -o build/qbl-orthad-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -fPIC -c native/persistence/qbl_snapshot.c -o build/qbl_snapshot.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/qbl_snapshot_benchmark.c build/qbl_step_u64.o build/qbl_snapshot.o -o build/qbl-snapshot-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_world_cell_v0.c -o build/phase_world_cell_v0.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/world_core_v0.c -o build/world_core_v0.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_world_benchmark.c build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o -o build/phase-world-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_causal_pair_v0.c -o build/phase_causal_pair_v0.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_causal_benchmark.c build/phase_causal_pair_v0.o build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o -o build/phase-causal-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_causal_region_v0.c -o build/phase_causal_region_v0.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_region_benchmark.c build/phase_causal_region_v0.o build/phase_world_cell_v0.o build/world_core_v0.o build/qbl_step_u64.o -o build/phase-region-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_wide_v0.c -o build/phase_wide_v0.o
+cc -c -fPIC asm/x86_64/qbl_step_wide_v0.S -o build/qbl_step_wide_v0.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_wide_benchmark.c build/phase_wide_v0.o build/qbl_step_wide_v0.o build/world_core_v0.o -o build/phase-wide-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -fPIC -c native/persistence/phase_cell_snapshot_v1.c -o build/phase_cell_snapshot_v1.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_cell_snapshot_benchmark.c build/phase_cell_snapshot_v1.o build/phase_wide_v0.o build/qbl_step_wide_v0.o build/world_core_v0.o -o build/phase-cell-snapshot-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_effect_pipeline_v0.c -o build/phase_effect_pipeline_v0.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_effect_benchmark.c build/phase_effect_pipeline_v0.o -o build/phase-effect-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_completion_stream_v0.c -o build/phase_completion_stream_v0.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_completion_benchmark.c build/phase_completion_stream_v0.o -o build/phase-completion-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_streamed_slice_v0.c -o build/phase_streamed_slice_v0.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_slice_benchmark.c build/phase_streamed_slice_v0.o build/phase_completion_stream_v0.o build/phase_effect_pipeline_v0.o build/phase_wide_v0.o build/qbl_step_wide_v0.o build/world_core_v0.o -o build/phase-slice-benchmark
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude -c native/world/phase_zone_traversal_v0.c -o build/phase_zone_traversal_v0.o
+cc -std=c11 -O3 -Wall -Wextra -Werror -pedantic -Iinclude native/tools/phase_traversal_benchmark.c build/phase_zone_traversal_v0.o build/phase_completion_stream_v0.o build/phase_effect_pipeline_v0.o build/phase_wide_v0.o build/qbl_step_wide_v0.o build/world_core_v0.o -o build/phase-traversal-benchmark
+build/qbl-benchmark
+{
+  "iterations": 20000000,
+  "assembly_seconds": 0.027849589,
+  "assembly_ns_per_call": 1.392479,
+  "assembly_calls_per_second": 718143452.674,
+  "reference_seconds": 0.042741060,
+  "reference_ns_per_call": 2.137053,
+  "kernel_checksum": 12960659502553441152,
+  "reference_checksum": 12960659502553441152
+}
+build/qbl-inspect-benchmark
+{
+  "iterations": 20000000,
+  "assembly_seconds": 0.246720104,
+  "assembly_ns_per_inspection": 12.336005,
+  "assembly_inspections_per_second": 81063519.655,
+  "reference_seconds": 0.324013428,
+  "reference_ns_per_inspection": 16.200671,
+  "assembly_checksum": 5254850253418383808,
+  "reference_checksum": 5254850253418383808
+}
+build/qbl-step-benchmark
+{
+  "iterations_per_primitive": 20000000,
+  "b_nanoseconds_per_step": 26.884100,
+  "q_nanoseconds_per_step": 26.088486,
+  "l_nanoseconds_per_step": 26.627757,
+  "b_steps_per_second": 37196707.901,
+  "q_steps_per_second": 38331085.908,
+  "l_steps_per_second": 37554796.462,
+  "sink": 20000000
+}
+build/qbl-record-benchmark
+{
+  "iterations_per_primitive": 10000000,
+  "b_nanoseconds_per_recorded_step": 36.595152,
+  "q_nanoseconds_per_recorded_step": 35.476492,
+  "l_nanoseconds_per_recorded_step": 36.523639,
+  "b_recorded_steps_per_second": 27326024.174,
+  "q_recorded_steps_per_second": 28187679.807,
+  "l_recorded_steps_per_second": 27379527.941,
+  "sink": 0
+}
+build/qbl-orthad-benchmark
+{
+  "iterations_per_primitive": 10000000,
+  "b_nanoseconds_per_orthad_step": 64.664056,
+  "q_nanoseconds_per_orthad_step": 64.817804,
+  "l_nanoseconds_per_orthad_step": 81.917916,
+  "b_steps_per_second": 15464541.943,
+  "q_steps_per_second": 15427859.818,
+  "l_steps_per_second": 12207341.768,
+  "sink": 0
+}
+build/qbl-snapshot-benchmark
+{
+  "iterations": 200000,
+  "snapshot_bytes": 216,
+  "encode_ns": 1536.896,
+  "decode_ns": 1584.862,
+  "sink": 0
+}
+build/phase-world-benchmark
+{
+  "iterations": 6400000,
+  "seconds": 8.289745143,
+  "nanoseconds_per_local_commit": 1295.272679,
+  "local_commits_per_second": 772038.210,
+  "sink": 13534934130637520768
+}
+build/phase-causal-benchmark
+{
+  "iterations": 640000,
+  "seconds": 3.247823960,
+  "nanoseconds_per_pair_commit": 5074.724938,
+  "pair_commits_per_second": 197055.015,
+  "sink": 0
+}
+build/phase-region-benchmark
+{
+  "iterations": 320000,
+  "participants_per_frontier": 4,
+  "seconds": 1.687009796,
+  "nanoseconds_per_frontier_commit": 5271.905612,
+  "frontier_commits_per_second": 189684.731,
+  "participant_commits_per_second": 758738.926,
+  "sink": 0
+}
+build/phase-wide-benchmark
+{
+  "iterations": 1000000,
+  "seconds": 2.004698642,
+  "nanoseconds_per_wide_local_commit": 2004.698642,
+  "wide_local_commits_per_second": 498828.093,
+  "sink": 3787616722967352839
+}
+build/phase-cell-snapshot-benchmark
+{
+  "iterations": 200000,
+  "snapshot_bytes": 1552,
+  "encode_ns": 12348.058,
+  "decode_ns": 12508.250,
+  "sink": 171
+}
+build/phase-effect-benchmark
+{
+  "iterations": 1000000,
+  "effects_per_iteration": 3,
+  "seconds": 0.195074969,
+  "nanoseconds_per_emit_and_three_consumes": 195.074969,
+  "effect_records_per_second": 15378702.944,
+  "sink": 0
+}
+build/phase-completion-benchmark
+{
+  "iterations": 1000000,
+  "completions_per_iteration": 3,
+  "seconds": 0.161299802,
+  "nanoseconds_per_register_and_admit_triplet": 161.299802,
+  "completion_admissions_per_second": 18598906.898,
+  "sink": 0
+}
+build/phase-slice-benchmark
+{
+  "iterations": 200000,
+  "seconds": 3.980139102,
+  "nanoseconds_per_complete_slice": 19900.695510,
+  "complete_slices_per_second": 50249.500,
+  "sink": 17257158864050888896
+}
+build/phase-traversal-benchmark

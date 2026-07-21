@@ -1,0 +1,22 @@
+cc -std=c11 -O0 -Wall -Wextra -Werror -pedantic -fanalyzer -Iinclude \
+	-c native/persistence/qbl_snapshot.c -o build/qbl_snapshot_analyzed.o
+cc -std=c11 -O0 -Wall -Wextra -Werror -pedantic -fanalyzer -Iinclude \
+	-c native/tests/test_cp6.c -o build/test_cp6_analyzed.o
+cc -std=c11 -O0 -Wall -Wextra -Werror -pedantic -fanalyzer -Iinclude \
+	-c native/world/world_core_v0.c -o build/world_core_v0_analyzed.o
+cc -std=c11 -O0 -Wall -Wextra -Werror -pedantic -fanalyzer -Iinclude \
+	-c native/world/phase_world_cell_v0.c -o build/phase_world_cell_v0_analyzed.o
+cc -std=c11 -O0 -Wall -Wextra -Werror -pedantic -fanalyzer -Iinclude \
+	-c native/world/phase_causal_pair_v0.c -o build/phase_causal_pair_v0_analyzed.o
+cc -std=c11 -O0 -Wall -Wextra -Werror -pedantic -fanalyzer -Iinclude \
+	-c native/world/phase_causal_region_v0.c -o build/phase_causal_region_v0_analyzed.o
+cc -std=c11 -O0 -Wall -Wextra -Werror -pedantic -fanalyzer -Iinclude \
+	-c native/world/phase_wide_v0.c -o build/phase_wide_v0_analyzed.o
+cc -std=c11 -O0 -Wall -Wextra -Werror -pedantic -fanalyzer -Iinclude \
+	-c native/persistence/phase_cell_snapshot_v1.c -o build/phase_cell_snapshot_v1_analyzed.o
+cc -std=c11 -O0 -Wall -Wextra -Werror -pedantic -fanalyzer -Iinclude \
+	-c native/world/phase_effect_pipeline_v0.c -o build/phase_effect_pipeline_v0_analyzed.o
+cc -std=c11 -O0 -Wall -Wextra -Werror -pedantic -fanalyzer -Iinclude \
+	-c native/world/phase_completion_stream_v0.c -o build/phase_completion_stream_v0_analyzed.o
+cc -std=c11 -O0 -Wall -Wextra -Werror -pedantic -fanalyzer -Iinclude \
+	-c native/world/phase_streamed_slice_v0.c -o build/phase_streamed_slice_v0_analyzed.o

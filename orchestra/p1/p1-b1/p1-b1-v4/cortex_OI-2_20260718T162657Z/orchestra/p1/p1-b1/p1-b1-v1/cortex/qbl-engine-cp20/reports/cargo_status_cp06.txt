@@ -1,0 +1,6 @@
+Cargo and rustc were not installed in the packaging environment.
+Rust source is included and target validation must run:
+
+cargo test --workspace
+cargo run -p qbl-cli -- snapshot-save 45 /tmp/qbl-cp6.snap
+cargo run -p qbl-cli -- snapshot-resume /tmp/qbl-cp6.snap 19

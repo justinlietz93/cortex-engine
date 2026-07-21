@@ -1,0 +1,14 @@
+CP4 PACKAGE QA
+markdown_missing_links=0
+notebook_pass_cells=5/5
+file_count_before_manifest=146
+rust_toolchain=unavailable
+lean_toolchain=unavailable
+native_gcc=PASS
+native_clang=PASS
+asan_ubsan=PASS
+gcc_analyzer=PASS
+object_audit=PASS
+canonical_word=BQQBBBQBQBBQBBL
+canonical_packed_hex=69659635
+transition_64=B

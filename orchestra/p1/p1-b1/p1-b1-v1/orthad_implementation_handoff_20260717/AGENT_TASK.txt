@@ -1,0 +1,33 @@
+[CURRENT STATE]
+
+You have already studied high-performance Xi/QBL engine patterns.
+
+The attached material supplies the accepted Orthad mathematics.
+
+The target is one standalone raw lifted-object engine.
+
+Cortex is not the target and its world semantics are outside this build.
+
+[REASONING TASK]
+
+1. Determine one exact retained state type for Xi, the ordered completed layers, and the active layer.
+
+2. Implement the accepted B, Q, and L updates without changing the mathematics.
+
+3. Expose the common primary relation as exact same-layer and cross-layer queries.
+
+4. Expose the plus chart, minus chart, and both typed directed transfers as exact queries.
+
+5. Keep completed layers unchanged under every later B and Q.
+
+6. Add deterministic fingerprints, snapshots, restoration, and replay continuation.
+
+7. Compare the implementation with every finite Python oracle.
+
+8. Compare primitive and layer checkpoints with v22.
+
+9. Add negative controls that fail when any relation, chart, transfer, or retained descriptor is corrupted.
+
+10. Package one working standalone engine with its public API, CLI inspector, tests, and benchmark.
+
+Report: the complete implementation package. Do not return another architecture proposal in place of code.

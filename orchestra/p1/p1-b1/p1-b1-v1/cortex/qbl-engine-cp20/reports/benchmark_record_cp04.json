@@ -1,0 +1,10 @@
+{
+  "iterations_per_primitive": 10000000,
+  "b_nanoseconds_per_recorded_step": 58.180281,
+  "q_nanoseconds_per_recorded_step": 57.649252,
+  "l_nanoseconds_per_recorded_step": 57.527908,
+  "b_recorded_steps_per_second": 17187953.993,
+  "q_recorded_steps_per_second": 17346278.898,
+  "l_recorded_steps_per_second": 17382867.369,
+  "sink": 0
+}

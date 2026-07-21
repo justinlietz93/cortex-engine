@@ -1,0 +1,3 @@
+Cargo and rustc are unavailable in the packaging environment.
+The CP7 Rust crates are source-complete but require target validation on the Acer.
+Native C11 reference semantics, GCC/Clang optimized builds, GCC sanitizers, static analysis, and the independent notebook passed.

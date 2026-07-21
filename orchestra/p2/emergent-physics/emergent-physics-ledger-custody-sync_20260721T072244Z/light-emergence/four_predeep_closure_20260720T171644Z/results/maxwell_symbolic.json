@@ -1,0 +1,7 @@
+{
+  "B(theta)": "B_y*cos(theta) + E_x*sin(theta)",
+  "E(theta)": "-B_y*sin(theta) + E_x*cos(theta)",
+  "dB_dtheta_minus_E": "0",
+  "dE_dtheta_plus_B": "0",
+  "energy_residual": "0"
+}

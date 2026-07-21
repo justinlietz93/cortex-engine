@@ -1,0 +1,166 @@
+{
+  "cells": [
+    {
+      "claim_cell": 1,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    },
+    {
+      "claim_cell": 2,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    },
+    {
+      "claim_cell": 3,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    },
+    {
+      "claim_cell": 4,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    },
+    {
+      "claim_cell": 5,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    },
+    {
+      "claim_cell": 6,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    },
+    {
+      "claim_cell": 7,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    },
+    {
+      "claim_cell": 8,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    },
+    {
+      "claim_cell": 9,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    },
+    {
+      "claim_cell": 10,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    },
+    {
+      "claim_cell": 11,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    },
+    {
+      "claim_cell": 12,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    },
+    {
+      "claim_cell": 13,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    },
+    {
+      "claim_cell": 14,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    },
+    {
+      "claim_cell": 15,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    },
+    {
+      "claim_cell": 16,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    },
+    {
+      "claim_cell": 17,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    },
+    {
+      "claim_cell": 18,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    },
+    {
+      "claim_cell": 19,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    },
+    {
+      "claim_cell": 20,
+      "errors": 0,
+      "inline_figure": true,
+      "numeric_result": true,
+      "threshold": true,
+      "verdict": true
+    }
+  ],
+  "claim_cells": 20,
+  "computed_verdict": "PASS"
+}

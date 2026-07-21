@@ -1,0 +1,3 @@
+PASS: local cells advance only from admitted work; no global cadence is imported
+PASS: B/Q/L remains a transient receipt and has no gameplay interpretation
+PASS: production coupled state contains no persistent primitive word

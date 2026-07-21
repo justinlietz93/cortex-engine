@@ -1,0 +1,10 @@
+class,flavor,electric_charge,color_tensor
+meson,u_ubar,0,delta^a_b
+meson,d_dbar,0,delta^a_b
+meson,u_dbar,1,delta^a_b
+meson,d_ubar,-1,delta^a_b
+baryon,uuu,2,epsilon_abc
+baryon,uud,1,epsilon_abc
+baryon,udd,0,epsilon_abc
+baryon,ddd,-1,epsilon_abc
+atom-ready pair,uud + e-,0,epsilon_abc tensor color-singlet electron

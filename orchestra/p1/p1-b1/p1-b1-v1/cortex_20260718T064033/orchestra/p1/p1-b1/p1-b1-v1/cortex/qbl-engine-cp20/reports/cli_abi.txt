@@ -1,0 +1,5 @@
+abi_version=0x00010000
+pair_size=16
+pair_align=8
+u_offset=0
+v_offset=8

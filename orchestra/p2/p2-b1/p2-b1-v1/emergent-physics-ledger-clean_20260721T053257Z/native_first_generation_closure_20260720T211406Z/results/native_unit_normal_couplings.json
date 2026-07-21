@@ -1,0 +1,20 @@
+{
+  "color_amplitudes": [
+    "3*sqrt(130)/130",
+    "3*sqrt(130)/130",
+    "3*sqrt(130)/130"
+  ],
+  "color_independence_exact": true,
+  "exact_signed_amplitudes": {
+    "Phi": "3*sqrt(130)/130",
+    "tilde_Phi": "-3*sqrt(130)/130"
+  },
+  "minimal_native_wall_kernel": "three-layer chiral zero modes and the L103 interface-normal scalar from the accepted lepton package",
+  "result": "The minimal color-blind native wall kernel gives the universal unit-normal magnitude 3/sqrt(130) for e, d, and u channels; tilde-Phi reverses the signed amplitude but not its magnitude. This is an exact baseline degeneracy, not an inserted mass hierarchy.",
+  "squared_exact": "9/130",
+  "unit_normal_magnitudes": {
+    "y_d_each_color": "3*sqrt(130)/130",
+    "y_e": "3*sqrt(130)/130",
+    "y_u_each_color": "3*sqrt(130)/130"
+  }
+}

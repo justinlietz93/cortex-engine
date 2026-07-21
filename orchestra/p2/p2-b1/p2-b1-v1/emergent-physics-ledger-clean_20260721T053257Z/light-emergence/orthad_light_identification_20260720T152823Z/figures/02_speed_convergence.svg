@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="32" text-anchor="middle" font-family="sans-serif" font-size="20">Scale/phase handoff speed converges to 1/6</text>
+<line x1="90" y1="475" x2="870" y2="475" stroke="black"/>
+<line x1="90" y1="65" x2="90" y2="475" stroke="black"/>
+<text x="90.0" y="499" text-anchor="middle" font-family="monospace" font-size="12">0</text>
+<text x="80" y="479.0" text-anchor="end" font-family="monospace" font-size="12">0.164</text>
+<line x1="90" y1="475.0" x2="870" y2="475.0" stroke="#dddddd"/>
+<text x="246.0" y="499" text-anchor="middle" font-family="monospace" font-size="12">3</text>
+<text x="80" y="397.0" text-anchor="end" font-family="monospace" font-size="12">0.1717</text>
+<line x1="90" y1="393.0" x2="870" y2="393.0" stroke="#dddddd"/>
+<text x="402.0" y="499" text-anchor="middle" font-family="monospace" font-size="12">6</text>
+<text x="80" y="315.0" text-anchor="end" font-family="monospace" font-size="12">0.1795</text>
+<line x1="90" y1="311.0" x2="870" y2="311.0" stroke="#dddddd"/>
+<text x="558.0" y="499" text-anchor="middle" font-family="monospace" font-size="12">9</text>
+<text x="80" y="233.0" text-anchor="end" font-family="monospace" font-size="12">0.1872</text>
+<line x1="90" y1="229.0" x2="870" y2="229.0" stroke="#dddddd"/>
+<text x="714.0" y="499" text-anchor="middle" font-family="monospace" font-size="12">12</text>
+<text x="80" y="151.0" text-anchor="end" font-family="monospace" font-size="12">0.1949</text>
+<line x1="90" y1="147.0" x2="870" y2="147.0" stroke="#dddddd"/>
+<text x="870.0" y="499" text-anchor="middle" font-family="monospace" font-size="12">15</text>
+<text x="80" y="69.0" text-anchor="end" font-family="monospace" font-size="12">0.2027</text>
+<line x1="90" y1="65.0" x2="870" y2="65.0" stroke="#dddddd"/>
+<text x="450.0" y="538" text-anchor="middle" font-family="sans-serif" font-size="15">domain</text>
+<text x="24" y="280.0" text-anchor="middle" transform="rotate(-90 24 280.0)" font-family="sans-serif" font-size="15">omega/k</text>
+<polyline fill="none" stroke="#111111" stroke-width="2.2" points="90.000,93.276 142.000,286.066 194.000,369.888 246.000,409.123 298.000,428.122 350.000,437.472 402.000,442.110 454.000,444.420 506.000,445.573 558.000,446.149 610.000,446.436 662.000,446.580 714.000,446.652 766.000,446.688 818.000,446.706 870.000,446.715"/>
+<circle cx="90.000" cy="93.276" r="3" fill="#111111"/>
+<circle cx="142.000" cy="286.066" r="3" fill="#111111"/>
+<circle cx="194.000" cy="369.888" r="3" fill="#111111"/>
+<circle cx="246.000" cy="409.123" r="3" fill="#111111"/>
+<circle cx="298.000" cy="428.122" r="3" fill="#111111"/>
+<circle cx="350.000" cy="437.472" r="3" fill="#111111"/>
+<circle cx="402.000" cy="442.110" r="3" fill="#111111"/>
+<circle cx="454.000" cy="444.420" r="3" fill="#111111"/>
+<circle cx="506.000" cy="445.573" r="3" fill="#111111"/>
+<circle cx="558.000" cy="446.149" r="3" fill="#111111"/>
+<circle cx="610.000" cy="446.436" r="3" fill="#111111"/>
+<circle cx="662.000" cy="446.580" r="3" fill="#111111"/>
+<circle cx="714.000" cy="446.652" r="3" fill="#111111"/>
+<circle cx="766.000" cy="446.688" r="3" fill="#111111"/>
+<circle cx="818.000" cy="446.706" r="3" fill="#111111"/>
+<circle cx="870.000" cy="446.715" r="3" fill="#111111"/>
+<text x="860" y="85" text-anchor="end" font-family="sans-serif" font-size="13" fill="#111111">native omega/k</text>
+<polyline fill="none" stroke="#666666" stroke-width="2.2" points="90.000,446.724 870.000,446.724"/>
+<circle cx="90.000" cy="446.724" r="3" fill="#666666"/>
+<circle cx="870.000" cy="446.724" r="3" fill="#666666"/>
+<text x="860" y="105" text-anchor="end" font-family="sans-serif" font-size="13" fill="#666666">limit 1/6</text>
+</svg>
