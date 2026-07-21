@@ -36,7 +36,16 @@
     "research_action": "continue recurrence, recognize generated structures, read native invariants"
   },
   "current_stage": "native_multimode_atomic_emission_20260721T043115Z",
+  "dark_sector_status": {
+    "J": "Q",
+    "M": "B+L",
+    "equation_of_state_readout": "active",
+    "native_substrate": "detected",
+    "ratio_limit": "log_phi(2)"
+  },
   "entry_points": [
+    "autonomous_gravity_jm_observatory_20260721T092853Z/AUTONOMOUS_GRAVITY_JM_OBSERVATORY_REPORT.md",
+    "GRAVITY_LIGHT_NATIVE_MECHANISM.md",
     "CURRENT_STAGE.md",
     "CURRENT_CANON.md",
     "HYDROGEN_BOUND_STATE_CLOSURE.md",
@@ -51,8 +60,15 @@
     "ARCHIVE_VALIDATION_STATUS.txt",
     "ARCHIVE_MANIFEST_SHA256.txt"
   ],
+  "gravity_status": {
+    "first_capable_geometry_tick": 15,
+    "first_defect_factor": "10233665/3908808",
+    "first_dynamic_defect_tick": 22,
+    "first_light_tick": 17,
+    "mature_defect_quantum": "\u00b12 log(phi)"
+  },
   "history_policy": "Package bodies are evidence authority. Every accepted release synchronizes all top-level ledgers and pointers in one transaction.",
-  "latest_package": "native_multimode_atomic_emission_20260721T043115Z",
+  "latest_package": "autonomous_gravity_jm_observatory_20260721T092853Z",
   "latest_package_manifest_file_sha256": "ace844daa4ff88cb0fa6078c9773fb057386c6f3b7afeb050011da841d2b90d3",
   "latest_summary": {
     "all_gates_pass": true,

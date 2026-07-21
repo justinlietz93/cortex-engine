@@ -1,0 +1,62 @@
+{
+  "all_local_anomalies_zero": true,
+  "coefficients": {
+    "SU2^2_U1": "0",
+    "SU2_global_doublet_count": "4",
+    "SU2_global_doublet_parity": "0",
+    "SU3^2_U1": "0",
+    "SU3^3": "0",
+    "U1^3": "0",
+    "gravity^2_U1": "0"
+  },
+  "global_SU2_doublet_count": 4,
+  "global_SU2_parity_even": true,
+  "left_handed_weyl_inventory": [
+    {
+      "color_dim": 3,
+      "hypercharge": "1/3",
+      "name": "Q_L",
+      "su2_quadratic_index": "1/2",
+      "su3_cubic_index": 1,
+      "su3_quadratic_index": "1/2",
+      "weak_dim": 2
+    },
+    {
+      "color_dim": 3,
+      "hypercharge": "-4/3",
+      "name": "u_R^c",
+      "su2_quadratic_index": "0",
+      "su3_cubic_index": -1,
+      "su3_quadratic_index": "1/2",
+      "weak_dim": 1
+    },
+    {
+      "color_dim": 3,
+      "hypercharge": "2/3",
+      "name": "d_R^c",
+      "su2_quadratic_index": "0",
+      "su3_cubic_index": -1,
+      "su3_quadratic_index": "1/2",
+      "weak_dim": 1
+    },
+    {
+      "color_dim": 1,
+      "hypercharge": "-1",
+      "name": "L_L",
+      "su2_quadratic_index": "1/2",
+      "su3_cubic_index": 0,
+      "su3_quadratic_index": "0",
+      "weak_dim": 2
+    },
+    {
+      "color_dim": 1,
+      "hypercharge": "2",
+      "name": "e_R^c",
+      "su2_quadratic_index": "0",
+      "su3_cubic_index": 0,
+      "su3_quadratic_index": "0",
+      "weak_dim": 1
+    }
+  ],
+  "optional_nu_R_changes_no_anomaly": true
+}

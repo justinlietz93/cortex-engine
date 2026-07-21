@@ -51,3 +51,14 @@ The repository-query audit was reconciled against the accepted package bodies. T
 A future item is recorded only after reconciling the current canon, accepted package bodies, and indexed repository evidence. Any recovered accepted result is written into this ledger before the next research execution.
 
 Accepted closures are recognition predicates on autonomous lifted evolution. Repeated composites are supplied by continued recurrence. The molecular branch begins when the recurrence generates a second distinct hydrogen closure and the Orthad exposes its existing cross-relation with the first.
+
+
+## 20260721T092853Z: Autonomous Gravity and J/M Observatory
+
+- Exact assembly replay through L455.
+- First dynamic gravity defect closed at Q22.
+- First defect factor 10233665/3908808.
+- Mature defect law ±2 log(phi), max error 2.091e-12.
+- Persistent J=Q, M=B+L split measured.
+- Engine mutation: none.
+- Primitive injection: none.

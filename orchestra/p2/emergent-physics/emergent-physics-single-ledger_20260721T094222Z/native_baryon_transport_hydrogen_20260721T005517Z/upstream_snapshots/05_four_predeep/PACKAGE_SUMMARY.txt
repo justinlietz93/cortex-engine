@@ -1,0 +1,11 @@
+FOUR PRE-DEEP-RUN CLOSURE CHECKS: PASS
+18 physics gates PASS
+12 package/result tests PASS
+
+Check 1: Q is exact Maxwell E/B rotation; L retains field energy exactly.
+Check 2: L45 wall mode has Qem=-1 and sources a Coulomb 1/r field.
+Check 3: L103 supplies the first same-chirality two-mode host; the CF16 normal interface mode gives mass to the charged branch and leaves the neutral branch massless.
+Check 4: exchanged wall modes acquire -1; the charged mode absorbs and emits the generated light field with reciprocal probability and conserved energy.
+
+OI-7.5 anchor fingerprint:
+d5ffc5daffb55e5e629667195da572e1877052b5edc4b6f9d7d20cc6389659f1

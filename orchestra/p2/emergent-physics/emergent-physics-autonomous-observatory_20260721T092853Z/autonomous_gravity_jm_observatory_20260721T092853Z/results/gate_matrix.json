@@ -1,0 +1,13 @@
+{
+  "assembly_kernel_replay_completed": true,
+  "accepted_L_indices_reproduced": true,
+  "first_light_anchor_reproduced": true,
+  "first_post_light_desynchronization_is_Q22": true,
+  "first_burden_defect_nonzero": true,
+  "first_defect_exact_factor_matches": true,
+  "mature_timing_defects_converge_to_plus_minus_two_log_phi": true,
+  "jm_ratio_errors_strictly_decrease": true,
+  "jm_ratio_domain4_within_0_034_of_limit": true,
+  "engine_source_unchanged": true,
+  "primitive_input_not_exposed": true
+}

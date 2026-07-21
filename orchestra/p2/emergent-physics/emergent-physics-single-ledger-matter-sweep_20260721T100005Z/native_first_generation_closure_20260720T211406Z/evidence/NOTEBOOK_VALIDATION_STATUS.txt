@@ -1,0 +1,6 @@
+Notebook: notebooks/first_generation_closure.ipynb
+Execution: PASS
+Code cells: 6
+Per-cell requirement: each code cell prints PASS with exact/numeric values and emits an inline figure.
+I/O: no file I/O in notebook cells.
+Manifest note: the executed notebook is excluded from MANIFEST_SHA256.txt because Jupyter rewrites execution/display metadata on every valid rerun. Its source builder and executor are included in the manifest.

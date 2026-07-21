@@ -1,0 +1,157 @@
+{
+  "all_gates_pass": true,
+  "baryon": {
+    "expected_each_pair": "-2/3",
+    "generator_action_max_residual": 0.0,
+    "invariant_subspace_dimension": 1,
+    "negative_control_meaning": "The symmetric RGB combination is center-neutral but lies in the decuplet, not the singlet. Epsilon antisymmetry is load-bearing.",
+    "negative_control_symmetric_rgb_casimir_expectation": 6.000000000000002,
+    "pairwise_color_correlations": [
+      -0.6666666666666669,
+      -0.6666666666666669,
+      -0.6666666666666667
+    ],
+    "projector_commutator_max_residual": 0.0,
+    "projector_idempotence_residual": 3.3306690738754696e-16,
+    "quadratic_casimir_spectrum": {
+      "0": 1,
+      "3": 16,
+      "6": 10
+    },
+    "representation_decomposition": "3 tensor 3 tensor 3 = 1 direct-sum 8 direct-sum 8 direct-sum 10",
+    "singlet_vector": "(1/sqrt(6)) epsilon_abc |a b c>"
+  },
+  "center": {
+    "antitriplet_phase": [
+      -0.5,
+      -0.8660254037844386
+    ],
+    "baryon_phase_residual_from_one": 2.482534153247273e-16,
+    "meson_phase_residual_from_one": 1.1102230246251565e-16,
+    "negative_control": "Center neutrality is necessary but not sufficient: the symmetric RGB state has triality zero yet total Casimir 6, while the antisymmetric epsilon state has Casimir 0.",
+    "omega": [
+      -0.5,
+      0.8660254037844386
+    ],
+    "omega_cubed_residual": 2.482534153247273e-16,
+    "triality": {
+      "3": 1,
+      "3bar": 2,
+      "3x3bar": 0,
+      "3x3x3": 0,
+      "single_quark": 1,
+      "two_quarks": 2
+    },
+    "triplet_phase": [
+      -0.5,
+      0.8660254037844386
+    ]
+  },
+  "charges": {
+    "baryons": {
+      "ddd": "-1",
+      "udd": "0",
+      "uud": "1",
+      "uuu": "2"
+    },
+    "mesons": {
+      "d_dbar": "0",
+      "d_ubar": "-1",
+      "u_dbar": "1",
+      "u_ubar": "0"
+    }
+  },
+  "flux": {
+    "baryon_on_retained_chain": {
+      "calibrated_cost_law": "F_baryon = sigma_C times outer span",
+      "color_permutation_energy_spread": 3.552713678800501e-15,
+      "compact_gauss_closed": true,
+      "exact_cost_law": "F_baryon(x1,x2,x3) = C_F (x3-x1)",
+      "meaning": "Every epsilon color component has the same closed connected flux cost. The one-dimensional retained chain confines the outer span but does not select the middle-quark position.",
+      "middle_position_flat_direction": true
+    },
+    "compact_support_criterion": "A finite chain current with zero exterior support exists only when the total color burden sums to zero.",
+    "meson": {
+      "calibrated_cost_law": "F_meson(R) = sigma_C R",
+      "compact_gauss_closed": true,
+      "exact_cost_law": "F_meson(R) = C_F R = (4/3) R",
+      "sigma_C": 1.5610938576665823
+    },
+    "negative_controls": [
+      {
+        "compact_closure_possible": false,
+        "control": "single_quark",
+        "minimum_compact_gauss_residual": 0.5163977794943222,
+        "total_source_norm": 1.1547005383792517
+      },
+      {
+        "compact_closure_possible": false,
+        "control": "two_quarks",
+        "minimum_compact_gauss_residual": 0.5163977794943223,
+        "total_source_norm": 1.1547005383792517
+      },
+      {
+        "compact_closure_possible": false,
+        "control": "three_same_color",
+        "minimum_compact_gauss_residual": 1.5491933384829668,
+        "total_source_norm": 3.464101615137755
+      }
+    ]
+  },
+  "hydrogen_readiness": {
+    "atom_found": false,
+    "color_singlet_positive_baryon_channel": true,
+    "conditional_continuum_spectrum": "E_n = -mu alpha_native^2/(2 n^2), provided the accepted Coulomb readout and a positive same-unit reduced mass are coupled to the completed baryon propagator",
+    "coulomb_charge_product": "-1",
+    "coulomb_interaction_sign": "attractive",
+    "negative_unit_electron_channel_in_accepted_upstream": true,
+    "next_required_measurements": [
+      "construct a propagating localized uud color-singlet packet",
+      "derive its rest mass and spin in the same native units as the electron",
+      "measure alpha_native from the same U(1) readout",
+      "solve the coupled baryon-electron spectrum and verify radiative transitions"
+    ],
+    "structural_prerequisites_present": true,
+    "total_electric_charge": "0"
+  },
+  "main_findings": [
+    "The engine-derived endpoint triplet has a unique exact meson singlet in 3 x 3bar and a unique exact baryon singlet in 3 x 3 x 3.",
+    "The meson tensor is delta^a_b and the baryon tensor is epsilon_abc. Their total SU(3) Casimirs are exactly zero, with decompositions 1+8 and 1+8+8+10.",
+    "The native Z3 center gives triality one to a quark, two to an antiquark, and zero to meson and baryon singlets. Center neutrality alone is not sufficient; epsilon antisymmetry is required.",
+    "Meson and baryon color sources admit compact connected width-one Gauss-closed currents on the retained handoff chain. Nonzero-triality controls cannot close without exterior flux.",
+    "The exact first-generation color-singlet charge channels include uud with charge +1 and udd with charge 0.",
+    "Positive linear tension confines the composite outer span, but the current static model does not yet select a finite-radius dynamical baryon and leaves the middle position flat on the one-dimensional chain.",
+    "A neutral uud+electron channel with attractive Coulomb sign now exists structurally. A hydrogen atom has not yet been generated because the propagating baryon, common-unit mass/spin, and coupled spectrum remain to be built."
+  ],
+  "meson": {
+    "expected_color_correlation": "-4/3",
+    "generator_action_max_residual": 0.0,
+    "invariant_subspace_dimension": 1,
+    "negative_control_rr_casimir_expectation": 2.0,
+    "projector_commutator_max_residual": 0.0,
+    "projector_idempotence_residual": 3.3306690738754696e-16,
+    "q_qbar_color_correlation": -1.3333333333333337,
+    "quadratic_casimir_spectrum": {
+      "0": 1,
+      "3": 8
+    },
+    "representation_decomposition": "3 tensor 3bar = 1 direct-sum 8",
+    "singlet_vector": "(1/sqrt(3)) (|r rbar> + |g gbar> + |b bbar>)"
+  },
+  "next_native_targets": [
+    "derive a same-unit composite kinetic/propagation operator on the retained support graph",
+    "couple the native spinor sector to the epsilon color singlet and separate spin-1/2 uud/udd channels from spin-3/2 channels",
+    "measure the baryon rest spectrum and stability under exact retained evolution",
+    "then solve the first coupled uud-plus-electron Coulomb spectrum and radiative transitions"
+  ],
+  "package": "native_color_singlet_composites_20260720T231843Z",
+  "static_boundary": {
+    "baryon_middle_position_flat": true,
+    "baryon_outer_span_confined": true,
+    "compact_color_neutral_support": true,
+    "finite_radius_ground_state_selected_by_current_terms_alone": false,
+    "meson_cost_monotone_with_separation": true,
+    "positive_linear_confinement": true,
+    "reason": "The current package has the exact color tensor and static positive-tension support. It has no same-unit composite kinetic operator, short-distance core, or three-body spin-flavor term. Linear tension alone favors minimum span and leaves a one-dimensional baryon middle-position flat direction."
+  }
+}

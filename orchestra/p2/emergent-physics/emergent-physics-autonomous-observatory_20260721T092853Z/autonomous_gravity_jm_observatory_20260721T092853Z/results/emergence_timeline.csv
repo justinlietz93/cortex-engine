@@ -1,0 +1,12 @@
+order,tick_or_stage,native_event,recognition,status
+1,1,First B refinement,First M-limb event,exact kernel replay
+2,2,First Q quarter-turn,First J-limb event,exact kernel replay
+3,15,First L retained interface,First gravity-capable geometry,accepted + exact replay
+4,17,First post-L B-Q closure,First electromagnetic light cell,accepted
+5,22,First closure-duration desynchronization,First nonzero burden-depth defect,new exact readout
+6,45,"Second L, +i|-i wall",First chiral electron-like matter,accepted + exact replay
+7,103,Third L endpoint host,Native SU(2) host,accepted + exact replay
+8,220,Fourth L endpoint host,Native SU(3) color host,accepted + exact replay
+9,455,Fifth L endpoint host,Native SU(4) continuation,accepted + exact replay
+10,Stage 13,uud+ + electron + U(1) closure,Hydrogen bound state,accepted archive result
+11,Stage 14,Excited atom to native packet modes,Multimode atomic emission,accepted archive result

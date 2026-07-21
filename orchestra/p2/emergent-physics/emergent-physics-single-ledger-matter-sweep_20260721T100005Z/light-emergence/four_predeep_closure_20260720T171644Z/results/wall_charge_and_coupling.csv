@@ -1,0 +1,2 @@
+wall_energy,wall_chirality,Q_expectation_real,Q_expectation_imag,measured_Qem_charge,charge_variance,wall_IPR,CF09_g_squared_proxy,gauge_covariance_residual,gauge_action_residual,poisson_residual,coulomb_R2,yukawa_fitted_mass,coulomb_AIC_advantage
+-7.192326161725715e-17,-0.9999999999999988,0.0,-0.9999999999999988,-1.0,1.2212453270876722e-15,0.5739644970414187,1.7422680412371176,4.163336342344337e-17,1.1102230246251565e-16,5.551115123125783e-16,0.9977863551992672,7.27874421108804e-07,2.0000000017693935

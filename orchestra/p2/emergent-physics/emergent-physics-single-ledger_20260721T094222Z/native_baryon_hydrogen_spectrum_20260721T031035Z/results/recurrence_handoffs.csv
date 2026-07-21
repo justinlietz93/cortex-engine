@@ -1,0 +1,9 @@
+handoff_number,causal_index,completed_domain,q_phase_budget,endpoint_phase_re,endpoint_phase_im,epsilon_internal_fidelity,spin_flavor_internal_fidelity,electric_charge,color_casimir
+1,15,0,5,0.0,1.0,1.0,1.0,1.0,0.0
+2,45,1,11,-0.0,-1.0,1.0,1.0,1.0,0.0
+3,103,2,23,-0.0,-1.0,1.0,1.0,1.0,0.0
+4,220,3,47,-0.0,-1.0,1.0,1.0,1.0,0.0
+5,455,4,95,-0.0,-1.0,1.0,1.0,1.0,0.0
+6,923,5,191,-0.0,-1.0,1.0,1.0,1.0,0.0
+7,1860,6,383,-0.0,-1.0,1.0,1.0,1.0,0.0
+8,3735,7,767,-0.0,-1.0,1.0,1.0,1.0,0.0

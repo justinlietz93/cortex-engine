@@ -1,0 +1,123 @@
+{
+  "B_chart_chiral_operator": {
+    "events_checked": 264,
+    "gap_loglog_slope_n_ge_20": -0.9589515268967094,
+    "index": 1,
+    "selected_n10": {
+      "Q_commutator_residual": 0.0,
+      "chiral_anticommutator_residual": 0.0,
+      "chiral_index": 1,
+      "largest_singular": 1.9637589354168625,
+      "left_endpoint_residual": 0.0,
+      "rank": 8,
+      "right_endpoint_residual": 0.0,
+      "smallest_nonzero_singular": 0.26364946355842417,
+      "source_kernel": 2,
+      "target_kernel": 3
+    },
+    "source_kernel": 2,
+    "target_kernel": 3
+  },
+  "L_indices": [
+    15,
+    45,
+    103,
+    220,
+    455
+  ],
+  "QBL_norm_split": {
+    "B_min_positive_delta": 6.35143738520472e-117,
+    "L_exact_delta_values": [
+      "1"
+    ],
+    "Q_max_abs_delta": 0.0
+  },
+  "all_gates_pass": true,
+  "endpoint_symmetry_tower": [
+    {
+      "L_causal_index": 15,
+      "SU_closure_residual": 0.0,
+      "SU_minus_block_generator_count": 0,
+      "central_generator_singleton_normalized": "",
+      "commutant_real_dimension_u_blocks": 1,
+      "endpoint_modes": 1,
+      "minus_i_multiplicity": 0,
+      "plus_i_multiplicity": 1,
+      "traceless_degeneracy_algebra_dimension": 0
+    },
+    {
+      "L_causal_index": 45,
+      "SU_closure_residual": 0.0,
+      "SU_minus_block_generator_count": 0,
+      "central_generator_singleton_normalized": "-1;1",
+      "commutant_real_dimension_u_blocks": 2,
+      "endpoint_modes": 2,
+      "minus_i_multiplicity": 1,
+      "plus_i_multiplicity": 1,
+      "traceless_degeneracy_algebra_dimension": 1
+    },
+    {
+      "L_causal_index": 103,
+      "SU_closure_residual": 3.8459253727671276e-16,
+      "SU_minus_block_generator_count": 3,
+      "central_generator_singleton_normalized": "-1;0.5;0.5",
+      "commutant_real_dimension_u_blocks": 5,
+      "endpoint_modes": 3,
+      "minus_i_multiplicity": 2,
+      "plus_i_multiplicity": 1,
+      "traceless_degeneracy_algebra_dimension": 4
+    },
+    {
+      "L_causal_index": 220,
+      "SU_closure_residual": 5.985173094038516e-16,
+      "SU_minus_block_generator_count": 8,
+      "central_generator_singleton_normalized": "-1;0.333333333333;0.333333333333;0.333333333333",
+      "commutant_real_dimension_u_blocks": 10,
+      "endpoint_modes": 4,
+      "minus_i_multiplicity": 3,
+      "plus_i_multiplicity": 1,
+      "traceless_degeneracy_algebra_dimension": 9
+    },
+    {
+      "L_causal_index": 455,
+      "SU_closure_residual": 1.1588139791610847e-15,
+      "SU_minus_block_generator_count": 15,
+      "central_generator_singleton_normalized": "-1;0.25;0.25;0.25;0.25",
+      "commutant_real_dimension_u_blocks": 17,
+      "endpoint_modes": 5,
+      "minus_i_multiplicity": 4,
+      "plus_i_multiplicity": 1,
+      "traceless_degeneracy_algebra_dimension": 16
+    }
+  ],
+  "first_L": {
+    "H0_dimension": 1,
+    "H1_dimension": 0,
+    "H2_dimension": 0,
+    "boundary_1_rank": 12,
+    "boundary_2_rank": 65,
+    "boundary_of_boundary_max_abs": 0,
+    "post_L15": {
+      "cycle_rank": 65,
+      "nonzero_area_faces": 65,
+      "nonzero_edges": 77,
+      "vertices": 13
+    },
+    "pre_L14": {
+      "cycle_rank": 45,
+      "nonzero_area_faces": 0,
+      "nonzero_edges": 55,
+      "vertices": 11
+    },
+    "theorem": "At L15 the nonzero relation complex is a cone over the retained axis with the active endpoint as apex. Every non-tree edge has one nonzero triangle face, so all 65 cycles are filled."
+  },
+  "main_findings": [
+    "The first L creates a contractible area cone: exactly 65 nonzero faces fill exactly 65 nonzero relation cycles.",
+    "Q is a compact norm-preserving U(1) action; B and L are strictly retained-geometry increasing.",
+    "The failure of B refinement to commute with chart reversal defines a canonical graded Dirac-like operator with exact chiral index one for every nontrivial B event.",
+    "The B/chart operator is exactly U(1)-covariant and its lowest nonzero singular value closes toward zero with refinement.",
+    "Repeated -i endpoint modes generate an exact endpoint-quotient symmetry tower with 3 SU(2) generators at L103, 8 SU(3) generators at L220, and 15 SU(4) generators at L455.",
+    "At L220 the unique traceless central generator commuting with the threefold block is proportional to diag(-1,1/3,1/3,1/3)."
+  ],
+  "package": "external_native_emergence_search_20260720T201022Z"
+}

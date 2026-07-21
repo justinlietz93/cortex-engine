@@ -1,0 +1,65 @@
+{
+  "schema_version": 3,
+  "event_id": "35133b0e805247ab9b92d68f23e62e7c",
+  "event_type": "current_version_append",
+  "recorded_at": "2026-07-21T05:03:30-05:00",
+  "coordinate": {
+    "phase": 2,
+    "branch": 1,
+    "version": 1,
+    "phase_dir": "p2"
+  },
+  "coordinate_authority": null,
+  "archive_action": "continue",
+  "placement": ".",
+  "source_agent": "Guardian",
+  "guardian_subject": "Operator",
+  "auditor_revision": false,
+  "result": "Pass",
+  "next_agent": "Auditor",
+  "next_guardian_subject": null,
+  "next_auditor_revision": false,
+  "project_status": "in_progress",
+  "next_state": {
+    "active_agent": "Auditor",
+    "guardian_subject": null,
+    "auditor_revision": false,
+    "status": "in_progress",
+    "last_coordinate": {
+      "phase": 2,
+      "branch": 1,
+      "version": 1,
+      "phase_dir": "p2"
+    },
+    "last_event_id": "35133b0e805247ab9b92d68f23e62e7c",
+    "last_manifest": "p2/p2-b1/p2-b1-v1/p2-b1-v1-event-20260721T050330-35133b0e-archive.json"
+  },
+  "handoff": "Send the Guardian ratification, Operator package, and Operator response to Auditor",
+  "operator_note": null,
+  "files": [
+    {
+      "path": "emergent-physics-single-ledger_20260721T094222Z.zip",
+      "type": "file",
+      "size": 27526294,
+      "sha256": "9139e8e542e046b49ca8fb34681fcf59d8536afe4efb97b95bd0384e2745071d"
+    },
+    {
+      "path": "emergent-physics-autonomous-observatory_20260721T092853Z.zip",
+      "type": "file",
+      "size": 27551562,
+      "sha256": "d15b89279ad13f6646fa6c47a97fdf14b76d4b95a7c3a5aa1a506ed467377ce1"
+    },
+    {
+      "path": "emergent-physics-single-ledger-matter-sweep_20260721T100005Z.zip",
+      "type": "file",
+      "size": 27553773,
+      "sha256": "4620639237ac3f9e02735a3428dc1959655e2af0dfd3b182f57b9acf824ae4b1"
+    },
+    {
+      "path": "p2-b1-v1-guardian-response.md",
+      "type": "file",
+      "size": 4053,
+      "sha256": "bca032b23a4ecb3dc138bc575e4d4062f4f688ec845642350a79359e2ee821b3"
+    }
+  ]
+}

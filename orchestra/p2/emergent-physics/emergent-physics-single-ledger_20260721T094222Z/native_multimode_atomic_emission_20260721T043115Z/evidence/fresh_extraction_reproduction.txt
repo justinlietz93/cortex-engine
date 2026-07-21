@@ -1,0 +1,106 @@
+{
+  "all_gates_pass": true,
+  "atom": {
+    "p_energies": [
+      -0.00013297936617043677,
+      -5.8994947217685565e-05,
+      -2.7056668972406113e-05,
+      1.1524274795662516e-05
+    ],
+    "p_gaps_from_1s": [
+      0.0003989376139554879,
+      0.0004729220329082391,
+      0.0005048603111535185,
+      0.0005434412549215872
+    ],
+    "p_z_dipoles_from_1s": [
+      50.35488366261283,
+      -20.331447982003148,
+      16.04506072125598,
+      -16.867561920045127
+    ],
+    "s_energies": [
+      -0.0005319169801259247,
+      -0.0001329793248835565,
+      -5.8935134342205895e-05,
+      -2.5588021847872076e-05
+    ]
+  },
+  "conservation": {
+    "max_energy_residual": 1.951563910473908e-18,
+    "max_norm_residual": 3.219646771412954e-15
+  },
+  "constructive_source": "Exact lifted-object domain-16 source envelope, accepted native U(1) radial atom, accepted charge-current dipoles, and exact L retention.",
+  "envelope_sha256": "b5dd34b21d8a989ebef29c229cd8f470fd6adbec7075d9c8b1904df65bf32cd5",
+  "main_result": "An initially excited native 2p_z atom with zero incoming packet occupation transfers 99.8609307947% of its one-excitation burden into 64 exact domain-16 packet harmonics by the exact L handoff. Harmonic 25 is the largest emitted mode, and the multimode spectral centroid remains locked to the generated 1s-to-2p gap.",
+  "multimode_emission": {
+    "centroid_minus_atomic_gap": 2.548057230958691e-07,
+    "dominant_harmonic_at_L": 25,
+    "dominant_harmonic_probability_at_L": 0.4672248400726544,
+    "emitted_spectral_centroid": 0.00039919241967858375,
+    "emitted_spectral_width": 5.6034071024326915e-05,
+    "field_probability_at_L": 0.9986093079469734,
+    "first_global_peak_probability_in_0_to_2M": 0.9986573812233767,
+    "first_global_peak_q_advance": 393750.0,
+    "harmonic25_coupling": 7.204663681393554e-06,
+    "initial_2p_probability_at_L": 7.114955885757013e-05,
+    "initial_field_probability": 0.0,
+    "mode_range": [
+      1,
+      64
+    ],
+    "other_p_probability_at_L": 0.001319542494167703,
+    "peak_relative_to_L": 535.0
+  },
+  "recurrence": {
+    "causal_index_at_L16": 1919210,
+    "domain16_q_budget": 393215,
+    "l_events": [
+      15,
+      45,
+      103,
+      220,
+      455,
+      923,
+      1860,
+      3735,
+      7483,
+      14980,
+      29974,
+      59962,
+      119938,
+      239889,
+      479792,
+      959598,
+      1919210
+    ],
+    "total_B_events_through_L16": 1132784,
+    "u_bit_length_from_fibonacci_index": 786426,
+    "v_bit_length_from_fibonacci_index": 786427
+  },
+  "study": "Native multimode spontaneous atomic emission under retained B/Q/L custody"
+}
+{
+  "all_pass": true,
+  "multimode_star_hamiltonian_hermitian": true,
+  "s_to_pz_x_polarization_exact_zero": true,
+  "s_to_pz_z_angular_factor": "sqrt(3)/3",
+  "s_to_pz_z_is_sqrt3_over_3": true,
+  "s_to_s_z_dipole_exact_zero": true,
+  "single_mode_exchange_square_identity": true
+}
+test_exact_envelope_reconstruction (test_native_multimode_atomic_emission.NativeMultimodeAtomicEmissionTests.test_exact_envelope_reconstruction) ... ok
+test_exchange_hamiltonian_is_hermitian (test_native_multimode_atomic_emission.NativeMultimodeAtomicEmissionTests.test_exchange_hamiltonian_is_hermitian) ... ok
+test_zero_field_initial_state_is_normalized (test_native_multimode_atomic_emission.NativeMultimodeAtomicEmissionTests.test_zero_field_initial_state_is_normalized) ... ok
+test_all_research_gates_pass (test_package_results.PackageResultTests.test_all_research_gates_pass) ... ok
+test_conservation_residuals (test_package_results.PackageResultTests.test_conservation_residuals) ... ok
+test_required_figures_exist (test_package_results.PackageResultTests.test_required_figures_exist) ... ok
+test_spontaneous_emission_is_near_complete_at_L (test_package_results.PackageResultTests.test_spontaneous_emission_is_near_complete_at_L) ... ok
+test_symbolic_audit (test_package_results.PackageResultTests.test_symbolic_audit) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.074s
+
+OK
+PASS: 7/7 code cells each contain a figure, numeric output, and PASS; no filesystem I/O in claim cells.
+PASS: package manifest verified

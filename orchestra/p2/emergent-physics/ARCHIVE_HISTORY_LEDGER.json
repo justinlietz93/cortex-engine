@@ -27,6 +27,13 @@
     "native_baryon_transport_hydrogen_20260721T005517Z": "Stage 13 hydrogen structural binding, baryon custody, leading spectrum, and packet resonance",
     "native_multimode_atomic_emission_20260721T043115Z": "current atom-field continuation"
   },
+  "autonomous_gravity_jm": {
+    "first_defect_factor": "10233665/3908808",
+    "first_defect_tick": 22,
+    "jm_limit": 1.4404200904125564,
+    "package": "autonomous_gravity_jm_observatory_20260721T092853Z",
+    "timestamp": "20260721T092853Z"
+  },
   "current_stage": "native_multimode_atomic_emission_20260721T043115Z",
   "custody_rule": "Synchronize all top-level ledgers and pointers with every accepted package; package bodies remain evidence authority; completed results remain represented.",
   "entries": [
@@ -133,6 +140,7 @@
       "status": "accepted-current"
     }
   ],
+  "latest_package": "autonomous_gravity_jm_observatory_20260721T092853Z",
   "recovered_completed_surfaces": [
     "automatic complete cross-layer relations and dual-chart transfer under one primitive tick",
     "exact relation-energy and packet-energy custody through accepted L handoffs",

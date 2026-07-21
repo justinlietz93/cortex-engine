@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="32" text-anchor="middle" font-family="sans-serif" font-size="20">Native hierarchy handoff branch</text>
+<line x1="90" y1="475" x2="870" y2="475" stroke="black"/>
+<line x1="90" y1="65" x2="90" y2="475" stroke="black"/>
+<text x="90.0" y="499" text-anchor="middle" font-family="monospace" font-size="12">3.052e-05</text>
+<text x="80" y="479.0" text-anchor="end" font-family="monospace" font-size="12">-0.01599</text>
+<line x1="90" y1="475.0" x2="870" y2="475.0" stroke="#dddddd"/>
+<text x="246.0" y="499" text-anchor="middle" font-family="monospace" font-size="12">0.2</text>
+<text x="80" y="397.0" text-anchor="end" font-family="monospace" font-size="12">0.0304</text>
+<line x1="90" y1="393.0" x2="870" y2="393.0" stroke="#dddddd"/>
+<text x="402.0" y="499" text-anchor="middle" font-family="monospace" font-size="12">0.4</text>
+<text x="80" y="315.0" text-anchor="end" font-family="monospace" font-size="12">0.0768</text>
+<line x1="90" y1="311.0" x2="870" y2="311.0" stroke="#dddddd"/>
+<text x="558.0" y="499" text-anchor="middle" font-family="monospace" font-size="12">0.6</text>
+<text x="80" y="232.99999999999997" text-anchor="end" font-family="monospace" font-size="12">0.1232</text>
+<line x1="90" y1="228.99999999999997" x2="870" y2="228.99999999999997" stroke="#dddddd"/>
+<text x="714.0" y="499" text-anchor="middle" font-family="monospace" font-size="12">0.8</text>
+<text x="80" y="151.0" text-anchor="end" font-family="monospace" font-size="12">0.1696</text>
+<line x1="90" y1="147.0" x2="870" y2="147.0" stroke="#dddddd"/>
+<text x="870.0" y="499" text-anchor="middle" font-family="monospace" font-size="12">1</text>
+<text x="80" y="68.99999999999989" text-anchor="end" font-family="monospace" font-size="12">0.216</text>
+<line x1="90" y1="64.99999999999989" x2="870" y2="64.99999999999989" stroke="#dddddd"/>
+<text x="450.0" y="538" text-anchor="middle" font-family="sans-serif" font-size="15">k = 2^-domain</text>
+<text x="24" y="280.0" text-anchor="middle" transform="rotate(-90 24 280.0)" font-family="sans-serif" font-size="15">omega = 1/(6*2^domain - 1)</text>
+<polyline fill="none" stroke="#111111" stroke-width="2.2" points="870.000,93.276 479.988,286.071 284.982,369.895 187.479,409.131 138.728,428.130 114.352,437.480 102.164,442.119 96.070,444.429 93.023,445.582 91.500,446.158 90.738,446.445 90.357,446.589 90.167,446.661 90.071,446.697 90.024,446.715 90.000,446.724"/>
+<circle cx="870.000" cy="93.276" r="3" fill="#111111"/>
+<circle cx="479.988" cy="286.071" r="3" fill="#111111"/>
+<circle cx="284.982" cy="369.895" r="3" fill="#111111"/>
+<circle cx="187.479" cy="409.131" r="3" fill="#111111"/>
+<circle cx="138.728" cy="428.130" r="3" fill="#111111"/>
+<circle cx="114.352" cy="437.480" r="3" fill="#111111"/>
+<circle cx="102.164" cy="442.119" r="3" fill="#111111"/>
+<circle cx="96.070" cy="444.429" r="3" fill="#111111"/>
+<circle cx="93.023" cy="445.582" r="3" fill="#111111"/>
+<circle cx="91.500" cy="446.158" r="3" fill="#111111"/>
+<circle cx="90.738" cy="446.445" r="3" fill="#111111"/>
+<circle cx="90.357" cy="446.589" r="3" fill="#111111"/>
+<circle cx="90.167" cy="446.661" r="3" fill="#111111"/>
+<circle cx="90.071" cy="446.697" r="3" fill="#111111"/>
+<circle cx="90.024" cy="446.715" r="3" fill="#111111"/>
+<circle cx="90.000" cy="446.724" r="3" fill="#111111"/>
+<text x="860" y="85" text-anchor="end" font-family="sans-serif" font-size="13" fill="#111111">exact native branch</text>
+</svg>

@@ -1,0 +1,21 @@
+{
+  "H0_dimension": 1,
+  "H1_dimension": 0,
+  "H2_dimension": 0,
+  "boundary_1_rank": 12,
+  "boundary_2_rank": 65,
+  "boundary_of_boundary_max_abs": 0,
+  "post_L15": {
+    "cycle_rank": 65,
+    "nonzero_area_faces": 65,
+    "nonzero_edges": 77,
+    "vertices": 13
+  },
+  "pre_L14": {
+    "cycle_rank": 45,
+    "nonzero_area_faces": 0,
+    "nonzero_edges": 55,
+    "vertices": 11
+  },
+  "theorem": "At L15 the nonzero relation complex is a cone over the retained axis with the active endpoint as apex. Every non-tree edge has one nonzero triangle face, so all 65 cycles are filled."
+}

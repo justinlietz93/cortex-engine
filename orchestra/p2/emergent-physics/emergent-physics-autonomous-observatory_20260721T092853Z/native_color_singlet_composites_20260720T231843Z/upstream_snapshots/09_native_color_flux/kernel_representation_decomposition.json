@@ -1,0 +1,29 @@
+{
+  "cf16_doublet_charge_spectrum": {
+    "(2,1)_X=-1": [
+      "0",
+      "-1"
+    ],
+    "(2,3)_X=1/3": [
+      "2/3",
+      "-1/3"
+    ]
+  },
+  "index_bundle": [
+    "(1,1)",
+    "(1,3)"
+  ],
+  "note": "The doublet spectrum follows after using the already-derived CF16 recognition formula Q=T3+X/2. The weak-singlet charges require an additional native generator or representation weight and are not fixed by this package.",
+  "source_bundle_under_SU2xSU3": [
+    "(2,1)",
+    "(2,3)"
+  ],
+  "source_kernel_per_endpoint_mode": "2 transported pole modes",
+  "target_bundle_under_SU2xSU3": [
+    "(2,1)",
+    "(2,3)",
+    "(1,1)",
+    "(1,3)"
+  ],
+  "target_kernel_per_endpoint_mode": "2 transported pole modes plus 1 excess chiral index mode"
+}

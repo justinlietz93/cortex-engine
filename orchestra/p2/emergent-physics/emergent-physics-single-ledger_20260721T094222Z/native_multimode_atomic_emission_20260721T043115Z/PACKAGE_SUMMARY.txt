@@ -1,0 +1,26 @@
+PACKAGE: native_multimode_atomic_emission_20260721T043115Z
+
+RESULT:
+An initially excited generated 2p_z atom with zero incoming packet occupation transfers 0.9986093079469734 of its one-excitation burden into 64 exact domain-16 packet harmonics by the exact L handoff.
+
+DOMINANT MODE:
+harmonic 25
+probability at L: 0.4672248400726544
+
+FIRST FIELD MAXIMUM:
+Q advance: 393750
+relative to L: 535 Q
+probability: 0.9986573812233767
+
+SPECTRUM:
+centroid: 0.00039919241967858375
+centroid minus generated atomic gap: 2.548057230958691e-7
+width: 5.6034071024326915e-5
+
+VALIDATION:
+11/11 research gates PASS
+8/8 tests PASS
+7/7 notebook claim cells PASS
+SymPy audit PASS
+exact envelope hash PASS
+fresh reproduction PASS

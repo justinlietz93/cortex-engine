@@ -1,0 +1,1 @@
+{"all_gates_pass": true, "package": "native_color_singlet_composites_20260720T231843Z"}

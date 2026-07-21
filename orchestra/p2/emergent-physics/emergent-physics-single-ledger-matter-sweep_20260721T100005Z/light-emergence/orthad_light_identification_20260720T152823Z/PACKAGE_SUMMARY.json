@@ -1,0 +1,22 @@
+{
+  "all_gates_pass": true,
+  "first_light_cell": {
+    "amplitude_coordinate_loaded_by_B_at_causal_index": 16,
+    "c": 0.3819444444444444,
+    "c_exact": "55/144",
+    "completed_norm_sq": 1.2829553847103135,
+    "field_energy": 0.027598790754611767,
+    "g_cc": 0.38699085670367994,
+    "g_cphi": 0.0,
+    "g_phiphi": 0.24920374465801415,
+    "gauge_rephase_max_phase_error": 3.0531133177191805e-16,
+    "omega_cphi": -0.16612883781755583,
+    "opened_by_L_at_causal_index": 15,
+    "phase_edge_closed_by_Q_at_causal_index": 17,
+    "plaquette_bargmann_phase": 0.06693751808656355,
+    "plaquette_overlap_modulus": 0.47431841979489586
+  },
+  "package": "orthad_light_identification_20260720T152823Z",
+  "validation": "Orthad light identification validation: PASS",
+  "verdict": "YES: the post-L B-Q curvature cell is the first electromagnetic light cell; Q is its phase-polarization advance, B supplies the refinement direction, and L retains and hands the packet to the next interface."
+}

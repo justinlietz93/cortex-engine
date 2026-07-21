@@ -1,0 +1,79 @@
+{
+  "all_pass": true,
+  "gates": [
+    {
+      "evidence": "X_L=-1, X_Q=1/3, X_Phi=1 are carried from accepted native packages and archived in upstream snapshots.",
+      "gate": "G1_upstream_native_inputs",
+      "status": "PASS"
+    },
+    {
+      "evidence": {
+        "X_dR": "-2/3",
+        "X_eR": "-2",
+        "X_nuR": "0",
+        "X_uR": "4/3"
+      },
+      "gate": "G2_unique_right_singlet_weights",
+      "status": "PASS"
+    },
+    {
+      "evidence": {
+        "d_L": "-1/3",
+        "d_R": "-1/3",
+        "e_L": "-1",
+        "e_R": "-1",
+        "nu_L": "0",
+        "nu_R_optional": "0",
+        "u_L": "2/3",
+        "u_R": "2/3"
+      },
+      "gate": "G3_complete_charge_spectrum",
+      "status": "PASS"
+    },
+    {
+      "evidence": {
+        "bar_L_Phi_eR": "0",
+        "bar_L_tildePhi_nuR_optional": "0",
+        "bar_Q_Phi_dR": "0",
+        "bar_Q_tildePhi_uR": "0"
+      },
+      "gate": "G4_all_scalar_couplings_neutral",
+      "status": "PASS"
+    },
+    {
+      "evidence": {
+        "SU2^2_U1": "0",
+        "SU3^2_U1": "0",
+        "SU3^3": "0",
+        "U1^3": "0",
+        "gravity^2_U1": "0"
+      },
+      "gate": "G5_local_anomaly_cancellation",
+      "status": "PASS"
+    },
+    {
+      "evidence": {
+        "doublet_count": 4,
+        "parity": 0
+      },
+      "gate": "G6_global_SU2_parity",
+      "status": "PASS"
+    },
+    {
+      "evidence": {
+        "y_d": "3*sqrt(130)/130",
+        "y_e": "3*sqrt(130)/130",
+        "y_u": "3*sqrt(130)/130"
+      },
+      "gate": "G7_native_unit_normal_coupling_baseline",
+      "status": "PASS"
+    },
+    {
+      "evidence": "CURRENT_CANON.md, RESEARCH_HISTORY_LEDGER.md, SUPERSESSION_LEDGER.md, and machine-readable history ledger are included.",
+      "gate": "G8_history_and_supersession_custody",
+      "status": "PASS"
+    }
+  ],
+  "passed": 8,
+  "total": 8
+}

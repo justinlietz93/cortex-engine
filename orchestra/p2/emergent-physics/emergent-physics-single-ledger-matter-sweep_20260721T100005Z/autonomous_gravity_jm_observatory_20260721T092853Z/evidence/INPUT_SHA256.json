@@ -1,0 +1,11 @@
+{
+  "engine_release_zip": "ad1f9d9b0c17b4e720d4546fab24c0aa6834142de66e3cc1de6640c41d16f770",
+  "base_archive_zip": "2e3e616fc5ee7179227760d7fd4688c7dadfe5d77482fc1c5fa1e99ceb484138",
+  "plaquette_query": "b90ccaa8273c0c4229141f7840bdceeee5e218dbd701afa71c113c6a0011caab",
+  "defect_query": "1b5341cc56a9455fe6b2ef676891eb5768df7535ed1c2c0ab7faaeb25165f975",
+  "kernel_asm": "4b09ba67f0422ea08a6aec3afc332c15c4132207672ec0c6cc93272cdf8e8d3b",
+  "kernel_header": "2fa4fc2faba292c1a111197d8f7261b28d2d10cb9dbc766e9830158d08161e68",
+  "light_summary": "0261eea5b1339d951147e38e5d00ac27ba834a8615316c58cadbc12bd4385f55",
+  "operator_summary": "d3b1bad8e8a7559e4c965167a75cb5646a0305e219a2704e69cf7c43d9ece4da",
+  "pre_large_scale_summary": "2c0df71216456eaf4fb0cf3ce794bf6d97144ed88fa157f68b98f5b4de4a8eab"
+}

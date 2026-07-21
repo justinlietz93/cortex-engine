@@ -1,0 +1,105 @@
+{
+  "epsilon": {
+    "casimir_expectation": -2.2662332591841976e-17,
+    "generator_action_max_residual": 0.0,
+    "norm_residual": 2.220446049250313e-16
+  },
+  "handoffs": [
+    {
+      "causal_index": 15,
+      "color_casimir": 0.0,
+      "completed_domain": 0,
+      "electric_charge": 1.0,
+      "endpoint_phase_im": 1.0,
+      "endpoint_phase_re": 0.0,
+      "epsilon_internal_fidelity": 1.0,
+      "handoff_number": 1,
+      "q_phase_budget": 5,
+      "spin_flavor_internal_fidelity": 1.0
+    },
+    {
+      "causal_index": 45,
+      "color_casimir": 0.0,
+      "completed_domain": 1,
+      "electric_charge": 1.0,
+      "endpoint_phase_im": -1.0,
+      "endpoint_phase_re": -0.0,
+      "epsilon_internal_fidelity": 1.0,
+      "handoff_number": 2,
+      "q_phase_budget": 11,
+      "spin_flavor_internal_fidelity": 1.0
+    },
+    {
+      "causal_index": 103,
+      "color_casimir": 0.0,
+      "completed_domain": 2,
+      "electric_charge": 1.0,
+      "endpoint_phase_im": -1.0,
+      "endpoint_phase_re": -0.0,
+      "epsilon_internal_fidelity": 1.0,
+      "handoff_number": 3,
+      "q_phase_budget": 23,
+      "spin_flavor_internal_fidelity": 1.0
+    },
+    {
+      "causal_index": 220,
+      "color_casimir": 0.0,
+      "completed_domain": 3,
+      "electric_charge": 1.0,
+      "endpoint_phase_im": -1.0,
+      "endpoint_phase_re": -0.0,
+      "epsilon_internal_fidelity": 1.0,
+      "handoff_number": 4,
+      "q_phase_budget": 47,
+      "spin_flavor_internal_fidelity": 1.0
+    },
+    {
+      "causal_index": 455,
+      "color_casimir": 0.0,
+      "completed_domain": 4,
+      "electric_charge": 1.0,
+      "endpoint_phase_im": -1.0,
+      "endpoint_phase_re": -0.0,
+      "epsilon_internal_fidelity": 1.0,
+      "handoff_number": 5,
+      "q_phase_budget": 95,
+      "spin_flavor_internal_fidelity": 1.0
+    },
+    {
+      "causal_index": 923,
+      "color_casimir": 0.0,
+      "completed_domain": 5,
+      "electric_charge": 1.0,
+      "endpoint_phase_im": -1.0,
+      "endpoint_phase_re": -0.0,
+      "epsilon_internal_fidelity": 1.0,
+      "handoff_number": 6,
+      "q_phase_budget": 191,
+      "spin_flavor_internal_fidelity": 1.0
+    },
+    {
+      "causal_index": 1860,
+      "color_casimir": 0.0,
+      "completed_domain": 6,
+      "electric_charge": 1.0,
+      "endpoint_phase_im": -1.0,
+      "endpoint_phase_re": -0.0,
+      "epsilon_internal_fidelity": 1.0,
+      "handoff_number": 7,
+      "q_phase_budget": 383,
+      "spin_flavor_internal_fidelity": 1.0
+    },
+    {
+      "causal_index": 3735,
+      "color_casimir": 0.0,
+      "completed_domain": 7,
+      "electric_charge": 1.0,
+      "endpoint_phase_im": -1.0,
+      "endpoint_phase_re": -0.0,
+      "epsilon_internal_fidelity": 1.0,
+      "handoff_number": 8,
+      "q_phase_budget": 767,
+      "spin_flavor_internal_fidelity": 1.0
+    }
+  ]
+}

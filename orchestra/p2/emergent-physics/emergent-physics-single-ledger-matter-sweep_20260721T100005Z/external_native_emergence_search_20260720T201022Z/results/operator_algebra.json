@@ -1,0 +1,54 @@
+{
+  "B_is_strictly_norm_increasing": true,
+  "L_norm_increment_exact_values": [
+    "1"
+  ],
+  "Q_fourth_power": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "Q_is_norm_preserving": true,
+  "Q_real_matrix": [
+    [
+      0,
+      -1
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "Q_square": [
+    [
+      -1,
+      0
+    ],
+    [
+      0,
+      -1
+    ]
+  ],
+  "continuous_Q_generator_complex_weights": [
+    -1,
+    1
+  ],
+  "interpretation": "Q supplies a compact U(1) isometry. The chart-refinement defect supplies a graded Dirac-like operator with one net chiral zero mode and exact U(1) covariance.",
+  "selected_B_chart_defect_n10_c34_over_89": {
+    "Q_commutator_residual": 0.0,
+    "chiral_anticommutator_residual": 0.0,
+    "chiral_index": 1,
+    "largest_singular": 1.9637589354168625,
+    "left_endpoint_residual": 0.0,
+    "rank": 8,
+    "right_endpoint_residual": 0.0,
+    "smallest_nonzero_singular": 0.26364946355842417,
+    "source_kernel": 2,
+    "target_kernel": 3
+  }
+}

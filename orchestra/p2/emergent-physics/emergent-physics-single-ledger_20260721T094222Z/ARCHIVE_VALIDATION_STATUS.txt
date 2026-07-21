@@ -1,0 +1,6 @@
+Archive validation: PASS
+Single research authority: RESEARCH_LEDGER.md
+Competing top-level authority files: removed
+Package-local canon scope: package only
+Machine mirrors regenerated: PASS
+Latest package synchronized: autonomous_gravity_jm_observatory_20260721T092853Z

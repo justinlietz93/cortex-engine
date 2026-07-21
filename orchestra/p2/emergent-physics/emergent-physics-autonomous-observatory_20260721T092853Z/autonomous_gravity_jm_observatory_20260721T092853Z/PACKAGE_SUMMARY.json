@@ -1,0 +1,8 @@
+{
+  "package": "autonomous_gravity_jm_observatory_20260721T092853Z",
+  "result": "PASS",
+  "first_gravity_defect_tick": 22,
+  "first_defect_factor": "10233665/3908808",
+  "jm_limit": 1.4404200904125564,
+  "all_gates_pass": true
+}

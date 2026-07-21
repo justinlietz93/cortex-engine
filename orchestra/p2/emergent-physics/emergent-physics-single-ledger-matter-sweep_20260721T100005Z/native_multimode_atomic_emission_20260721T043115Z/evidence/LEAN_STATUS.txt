@@ -1,0 +1,4 @@
+Lean 4 theorem surface included: formal/NativeMultimodeAtomicEmission.lean
+Lean 4 compiler available in construction environment: no
+Compilation claim: not made
+Finite arithmetic statements use native_decide and rfl; conservation statements expose the exact assumptions used by the executable calculation.

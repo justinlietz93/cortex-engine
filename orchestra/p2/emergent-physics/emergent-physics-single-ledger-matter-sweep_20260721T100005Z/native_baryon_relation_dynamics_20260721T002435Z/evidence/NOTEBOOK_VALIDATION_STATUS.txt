@@ -1,0 +1,3 @@
+PASS executed 6 claim cells
+No file I/O occurs inside the notebook.
+Every code cell emits one inline figure, numeric values, a threshold where applicable, and PASS.

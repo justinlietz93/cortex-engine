@@ -1,0 +1,7 @@
+Archive validation: PASS
+Latest package: autonomous_gravity_jm_observatory_20260721T092853Z
+Package gates: 11/11 PASS
+Notebook claims: 6/6 PASS
+Exact L replay: PASS
+First gravity defect Q22: PASS
+Ledger synchronization: PASS

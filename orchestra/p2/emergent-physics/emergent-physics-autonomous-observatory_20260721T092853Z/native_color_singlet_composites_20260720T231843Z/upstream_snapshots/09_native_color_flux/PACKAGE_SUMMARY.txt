@@ -1,0 +1,15 @@
+Native Color Representation and Flux-Tube Search
+
+Result: PASS
+Research gates: 7/7
+Independent tests: 8/8
+
+Main findings:
+- L220 index bundle = SU(3) singlet plus fundamental triplet.
+- The earlier endpoint SU(2) is nested inside SU(3).
+- The B/chart pole-pair kernel supplies an independent commuting SU(2).
+- Native zero bundles contain (2,1), (2,3), (1,1), and (1,3).
+- CF16 readout gives exact doublet charges (0,-1) and (2/3,-1/3).
+- Compensating triplet burdens form a connected width-one Gauss-closed filament.
+- Native relation density converges to 1/(1-phi^-4).
+- Fundamental-color tension converges to (4/3)/(1-phi^-4).

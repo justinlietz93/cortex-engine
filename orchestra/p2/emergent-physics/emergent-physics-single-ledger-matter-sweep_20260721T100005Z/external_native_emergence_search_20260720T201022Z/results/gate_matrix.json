@@ -1,0 +1,67 @@
+[
+  {
+    "gate": "G1_exact_runtime_reproduction",
+    "metrics": {
+      "L_indices": [
+        15,
+        45,
+        103,
+        220,
+        455
+      ]
+    },
+    "status": "PASS"
+  },
+  {
+    "gate": "G2_first_L_cone_closure",
+    "metrics": {
+      "H1": 0,
+      "H2": 0,
+      "boundary_residual": 0,
+      "rank_B2": 65
+    },
+    "status": "PASS"
+  },
+  {
+    "gate": "G3_QBL_native_norm_split",
+    "metrics": {
+      "L_deltas": [
+        "1"
+      ],
+      "max_Q_norm_delta": 0.0,
+      "min_B_norm_delta": 6.35143738520472e-117
+    },
+    "status": "PASS"
+  },
+  {
+    "gate": "G4_native_chiral_B_chart_operator",
+    "metrics": {
+      "events_checked": 264,
+      "gap_loglog_slope": -0.9589515268967094,
+      "max_Q_commutator": 0.0,
+      "max_chiral_residual": 0.0
+    },
+    "status": "PASS"
+  },
+  {
+    "gate": "G5_endpoint_phase_nonabelian_tower",
+    "metrics": {
+      "generator_counts": [
+        0,
+        0,
+        3,
+        8,
+        15
+      ],
+      "max_closure_residual": 1.1588139791610847e-15
+    },
+    "status": "PASS"
+  },
+  {
+    "gate": "G6_L220_unique_commuting_fractional_generator",
+    "metrics": {
+      "generator": "-1;0.333333333333;0.333333333333;0.333333333333"
+    },
+    "status": "PASS"
+  }
+]

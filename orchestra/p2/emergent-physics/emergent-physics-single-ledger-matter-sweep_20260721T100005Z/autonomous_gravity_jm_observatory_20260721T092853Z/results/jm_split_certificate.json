@@ -1,0 +1,55 @@
+{
+  "operator_identification": {
+    "J": "Q",
+    "M": "B+L"
+  },
+  "completed_domains": [
+    {
+      "domain": 0,
+      "B": 9,
+      "Q": 5,
+      "L": 1,
+      "M": 10,
+      "M_over_J": 2.0,
+      "absolute_error_to_log_phi_2": 0.5595799095874436
+    },
+    {
+      "domain": 1,
+      "B": 18,
+      "Q": 11,
+      "L": 1,
+      "M": 19,
+      "M_over_J": 1.7272727272727273,
+      "absolute_error_to_log_phi_2": 0.28685263686017093
+    },
+    {
+      "domain": 2,
+      "B": 34,
+      "Q": 23,
+      "L": 1,
+      "M": 35,
+      "M_over_J": 1.5217391304347827,
+      "absolute_error_to_log_phi_2": 0.08131904002222634
+    },
+    {
+      "domain": 3,
+      "B": 69,
+      "Q": 47,
+      "L": 1,
+      "M": 70,
+      "M_over_J": 1.4893617021276595,
+      "absolute_error_to_log_phi_2": 0.04894161171510314
+    },
+    {
+      "domain": 4,
+      "B": 139,
+      "Q": 95,
+      "L": 1,
+      "M": 140,
+      "M_over_J": 1.4736842105263157,
+      "absolute_error_to_log_phi_2": 0.03326412011375934
+    }
+  ],
+  "limit_log_phi_2": 1.4404200904125564,
+  "errors_strictly_decrease": true
+}

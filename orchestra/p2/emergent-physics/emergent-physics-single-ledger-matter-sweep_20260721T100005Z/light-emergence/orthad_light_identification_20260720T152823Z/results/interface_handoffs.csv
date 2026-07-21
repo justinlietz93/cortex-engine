@@ -1,0 +1,6 @@
+l_causal_index,completed_domain,new_domain,q_advances_in_completed_domain,expected_q_advances,q_cadence_exact,completed_layer_points,completed_stack_points,terminal_quarter_turn_mod4,terminal_phase,dyadic_span,span_per_q_advance
+15,0,1,5,5,True,11,11,1,+i,1,0.2
+45,1,2,11,11,True,20,31,3,-i,2,0.18181818181818182
+103,2,3,23,23,True,36,67,3,-i,4,0.17391304347826086
+220,3,4,47,47,True,71,138,3,-i,8,0.1702127659574468
+455,4,5,95,95,True,141,279,3,-i,16,0.16842105263157894

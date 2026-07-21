@@ -1,0 +1,1 @@
+Orthad light identification validation: PASS
