@@ -1,0 +1,79 @@
+{
+  "G10_no_forgetting_history_custody": {
+    "mismatched": [],
+    "missing": [],
+    "snapshot_count": 31,
+    "status": true
+  },
+  "G1_exact_recurrence_and_baryon_custody": {
+    "custody_failures": 0,
+    "l_events": [
+      15,
+      45,
+      103,
+      220,
+      455,
+      923,
+      1860,
+      3735
+    ],
+    "pass": true,
+    "ticks_checked": 3515
+  },
+  "G2_exact_whole_state_L_handoff": {
+    "handoffs": [
+      455,
+      923,
+      1860,
+      3735
+    ],
+    "pass": true
+  },
+  "G3_native_baryon_rest_mass_from_existing_sectors": {
+    "confinement_energy": 0.15374135872860759,
+    "expected_span": 0.0984830975880014,
+    "pass": true,
+    "rest_mass": 0.9430935761049339
+  },
+  "G4_exact_whole_particle_dispersion": {
+    "anticommutator_residual": 0.0,
+    "max_mass_shell_residual": 2.220446049250313e-16,
+    "pass": true
+  },
+  "G5_native_hydrogen_bound_ground": {
+    "ground_energy": -0.0005319169801259247,
+    "mean_radius": 101.39437263774049,
+    "pass": true,
+    "probability_within_4a0": 0.9862627039360958
+  },
+  "G6_discrete_excited_and_dipole_active_spectrum": {
+    "dipole": 50.35488366343287,
+    "pass": true,
+    "transition_gap": 0.00039893761399323704,
+    "two_p": -0.00013297936613268765,
+    "two_s": -0.0001329793248835565
+  },
+  "G7_charge_and_force_negative_controls": {
+    "neutral_ground": 5.996925765213149e-06,
+    "pass": true,
+    "same_sign_ground": 6.627064215798887e-05
+  },
+  "G8_numerical_convergence_and_relativistic_control": {
+    "one_s_relative_error": 8.549036171371851e-07,
+    "pass": true,
+    "relativistic_correction_fraction": 0.0031566611382226714
+  },
+  "G9_native_packet_resonance_exists": {
+    "best_resonance": {
+      "detuning": -9.758128165096927e-11,
+      "dipole_matrix_element": 50.35488366343287,
+      "domain": 32,
+      "harmonic": 1636199,
+      "packet_angular_frequency": 0.0003989375164119554,
+      "q_budget": 25769803775,
+      "relative_detuning": -2.446028607686602e-07,
+      "transition_gap": 0.00039893761399323704
+    },
+    "pass": true
+  }
+}

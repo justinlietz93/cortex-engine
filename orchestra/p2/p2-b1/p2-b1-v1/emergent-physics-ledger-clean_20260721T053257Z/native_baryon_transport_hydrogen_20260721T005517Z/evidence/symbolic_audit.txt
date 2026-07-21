@@ -1,0 +1,84 @@
+{
+  "all_bchart_indices_one": true,
+  "all_bchart_residuals_zero": true,
+  "baryon_electron_charge_product": "-1",
+  "bchart_family": [
+    {
+      "generic_rank_at_c_2_5": 1,
+      "n": 3,
+      "residual_zero": true,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "generic_rank_at_c_2_5": 2,
+      "n": 4,
+      "residual_zero": true,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "generic_rank_at_c_2_5": 3,
+      "n": 5,
+      "residual_zero": true,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "generic_rank_at_c_2_5": 4,
+      "n": 6,
+      "residual_zero": true,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "generic_rank_at_c_2_5": 5,
+      "n": 7,
+      "residual_zero": true,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "generic_rank_at_c_2_5": 6,
+      "n": 8,
+      "residual_zero": true,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "generic_rank_at_c_2_5": 7,
+      "n": 9,
+      "residual_zero": true,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "generic_rank_at_c_2_5": 8,
+      "n": 10,
+      "residual_zero": true,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "generic_rank_at_c_2_5": 9,
+      "n": 11,
+      "residual_zero": true,
+      "source_nullity": 2,
+      "target_nullity": 3
+    },
+    {
+      "generic_rank_at_c_2_5": 10,
+      "n": 12,
+      "residual_zero": true,
+      "source_nullity": 2,
+      "target_nullity": 3
+    }
+  ],
+  "coulomb_1s_energy": "-alpha**2*m_B*m_e/(2*m_B + 2*m_e)",
+  "coulomb_1s_to_n2_gap": "3*alpha**2*m_B*m_e/(8*(m_B + m_e))",
+  "coulomb_n2_energy": "-alpha**2*m_B*m_e/(8*m_B + 8*m_e)",
+  "gamma_normal_anticommutator_exact_zero": true,
+  "reduced_mass": "m_B*m_e/(m_B + m_e)",
+  "uud_plus_e_charge_exact": "0",
+  "whole_particle_mass_shell_exact_zero": true
+}

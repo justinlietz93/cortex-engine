@@ -1,0 +1,17 @@
+{
+  "direct_L45_wall_Q_weight_is_zero": true,
+  "direct_L45_wall_weight_under_primitive_Q_generator": 4.5034126361985865e-33,
+  "l103_orthonormalized_host_residual": 4.914616061301387e-24,
+  "l103_raw_layer_overlap_abs": 2.053031022770693e-07,
+  "matter_charge_reason": "CF16 fixes the residual generator normalization from the order parameter, but a specific lepton hypercharge representation is additional matter-sector data and is not fixed by the first-L relation geometry alone.",
+  "matter_hypercharge_fixed_by_first_L_geometry": false,
+  "order_parameter_Qem_eigenvalues": [
+    0.0,
+    1.0
+  ],
+  "order_parameter_charge_interpretation": [
+    "neutral condensed component",
+    "charged companion component"
+  ],
+  "su2_commutator_residual": 0.0
+}

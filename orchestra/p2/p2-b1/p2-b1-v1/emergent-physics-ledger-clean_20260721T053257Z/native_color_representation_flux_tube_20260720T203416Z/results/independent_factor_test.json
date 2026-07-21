@@ -1,0 +1,16 @@
+{
+  "earlier_endpoint_SU2": {
+    "conclusion": "The L103 endpoint SU(2) is a subgroup of the growing endpoint SU(3), not an independent direct-product factor.",
+    "full_SU3_commutant_complex_dimension": 2,
+    "max_commutator_with_full_SU3": 0.7071067811865476,
+    "nested_in_L220_SU3_span_residual": 1.5738294735923462e-16
+  },
+  "paired_pole_SU2": {
+    "commutator_with_color_SU3": 0.0,
+    "conclusion": "The native chart complex supplies an independent SU(2)_pole that commutes exactly with SU(3)_color.",
+    "joint_representation": "(2,3) on paired pole x color modes",
+    "origin": "the two source-kernel pole modes transported identically into the target kernel of every B/chart defect",
+    "su2_closure_residual": 2.951445088891812e-16,
+    "su3_closure_residual": 2.225860458774576e-16
+  }
+}

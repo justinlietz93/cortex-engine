@@ -1,0 +1,9 @@
+{
+  "baryon_middle_position_flat": true,
+  "baryon_outer_span_confined": true,
+  "compact_color_neutral_support": true,
+  "finite_radius_ground_state_selected_by_current_terms_alone": false,
+  "meson_cost_monotone_with_separation": true,
+  "positive_linear_confinement": true,
+  "reason": "The current package has the exact color tensor and static positive-tension support. It has no same-unit composite kinetic operator, short-distance core, or three-body spin-flavor term. Linear tension alone favors minimum span and leaves a one-dimensional baryon middle-position flat direction."
+}

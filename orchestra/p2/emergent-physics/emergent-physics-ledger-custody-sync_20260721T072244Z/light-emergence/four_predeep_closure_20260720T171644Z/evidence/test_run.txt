@@ -1,0 +1,17 @@
+test_charge_and_coulomb (test_four_predeep_closure.FourClosureTests.test_charge_and_coulomb) ... ok
+test_doublet_and_mass (test_four_predeep_closure.FourClosureTests.test_doublet_and_mass) ... ok
+test_every_gate_passes (test_four_predeep_closure.FourClosureTests.test_every_gate_passes) ... ok
+test_exchange_and_photon (test_four_predeep_closure.FourClosureTests.test_exchange_and_photon) ... ok
+test_runtime_anchor_is_exact (test_four_predeep_closure.FourClosureTests.test_runtime_anchor_is_exact) ... ok
+test_CF16_charge_and_mass_rows (test_independent_results.IndependentResultAudit.test_CF16_charge_and_mass_rows) ... ok
+test_charge_and_static_field (test_independent_results.IndependentResultAudit.test_charge_and_static_field) ... ok
+test_every_L_handoff_is_exact (test_independent_results.IndependentResultAudit.test_every_L_handoff_is_exact) ... ok
+test_fermion_exchange_and_Pauli (test_independent_results.IndependentResultAudit.test_fermion_exchange_and_Pauli) ... ok
+test_photon_channel_exists_and_approaches_resonance (test_independent_results.IndependentResultAudit.test_photon_channel_exists_and_approaches_resonance) ... ok
+test_symbolic_maxwell_identities_are_exact (test_independent_results.IndependentResultAudit.test_symbolic_maxwell_identities_are_exact) ... ok
+test_two_mode_host_closes (test_independent_results.IndependentResultAudit.test_two_mode_host_closes) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.003s
+
+OK

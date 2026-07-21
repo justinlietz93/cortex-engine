@@ -1,0 +1,49 @@
+{
+  "all_gates_pass": true,
+  "exact_structural_results": {
+    "coherent": "for every Q, the directed cross-interface displacement is Delta C_oa = (i-1)a, independent of completed point o; the complex cross-front matrix is an outer product and has rank one exactly",
+    "finite_handoff": "one layer is crossed only after exactly 6*2^d-1 internal Q phase advances",
+    "handed": "Q always advances by +i and every post-first completed layer terminates at -i, preserving one quarter-turn orientation",
+    "massless": "the gauge phase is a zero-cost cyclic coordinate and the native handoff branch obeys omega = k/(6-k), so omega -> k/6 with zero infrared intercept",
+    "radiative_dilution": "for fixed first-cell amplitude c and retained norm R, |F|=2Rc/(R+W)^2 ~ 2c/R and F^2 ~ 4c^2/R^2",
+    "transverse": "g_cphi = 0 exactly while Omega_cphi != 0"
+  },
+  "first_light_cell": {
+    "amplitude_coordinate_loaded_by_B_at_causal_index": 16,
+    "c": 0.3819444444444444,
+    "c_exact": "55/144",
+    "completed_norm_sq": 1.2829553847103135,
+    "field_energy": 0.027598790754611767,
+    "g_cc": 0.38699085670367994,
+    "g_cphi": 0.0,
+    "g_phiphi": 0.24920374465801415,
+    "gauge_rephase_max_phase_error": 3.0531133177191805e-16,
+    "omega_cphi": -0.16612883781755583,
+    "opened_by_L_at_causal_index": 15,
+    "phase_edge_closed_by_Q_at_causal_index": 17,
+    "plaquette_bargmann_phase": 0.06693751808656355,
+    "plaquette_overlap_modulus": 0.47431841979489586
+  },
+  "gates": {
+    "all_observed_l_handoffs_match_q_cadence": true,
+    "bianchi_closure_exact": true,
+    "cross_interface_q_front_exact_rank_one": true,
+    "electromagnetic_curvature_nonzero": true,
+    "fixed_post_first_l_terminal_handedness": true,
+    "infrared_mass_intercept_converges_to_zero": true,
+    "infrared_speed_converges_to_one_sixth": true,
+    "oi7_first_cell_exact_c": true,
+    "plaquette_gauge_invariant": true,
+    "plaquette_holonomy_nonzero": true,
+    "positive_polarization_metric": true,
+    "transverse_metric_cross_term_zero": true
+  },
+  "infrared_limit": {
+    "c_eff": 0.16666666666666666,
+    "mass_intercept_sq": 0.0,
+    "native_relation": "k_d=2^-d, omega_d=1/(6*2^d-1)=k_d/(6-k_d)",
+    "series": "omega_d = k_d/6 + k_d^2/36 + O(k_d^3)"
+  },
+  "study": "Orthad light identification under the unified Cortex Engine / Phase Calculus / CF stack",
+  "verdict": "YES: the post-L B-Q curvature cell is the first electromagnetic light cell; Q is its phase-polarization advance, B supplies the refinement direction, and L retains and hands the packet to the next interface."
+}

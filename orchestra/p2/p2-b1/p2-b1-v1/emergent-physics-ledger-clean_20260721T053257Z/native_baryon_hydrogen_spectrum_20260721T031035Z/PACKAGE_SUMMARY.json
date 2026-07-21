@@ -1,0 +1,10 @@
+{
+  "package": "native_baryon_hydrogen_spectrum_20260721T031035Z",
+  "status": "PASS",
+  "research_gates": "9/9",
+  "tests": "19/19",
+  "notebook_claim_cells": "8/8",
+  "engine_mutation": false,
+  "main_result": "A propagating native uud color singlet and charge -1 wall electron form the first same-unit 1s/2s/2p hydrogen-like spectrum and a nonzero 2p-to-1s radiative channel.",
+  "exact_boundary": "The present native Hamiltonian is spin-flavor blind and does not split the exact spin-1/2 and spin-3/2 baryon channels."
+}

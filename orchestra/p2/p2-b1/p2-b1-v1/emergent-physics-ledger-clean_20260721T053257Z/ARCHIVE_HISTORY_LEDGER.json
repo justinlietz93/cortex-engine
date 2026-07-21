@@ -1,0 +1,107 @@
+{
+  "authority_scopes": {
+    "native_baryon_hydrogen_spectrum_20260721T031035Z": "spin-flavor representation audit",
+    "native_multimode_atomic_emission_20260721T043115Z": "current atom-field continuation"
+  },
+  "current_stage": "native_multimode_atomic_emission_20260721T043115Z",
+  "custody_rule": "Synchronize all top-level ledgers and pointers with every accepted package; package bodies remain evidence authority; completed results remain represented.",
+  "entries": [
+    {
+      "accepted_result": "First post-L B/Q electromagnetic curvature cell; transverse metric split; gauge-invariant holonomy; zero infrared mass intercept.",
+      "order": 1,
+      "stage": "01_light_identification",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "First-L area bi-form; 65 independent closed currents; exact Gauss closure; Q converts static area support into holonomy.",
+      "order": 2,
+      "stage": "02_area_biform",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "CF00-CF09 emergence cascade; QGT/contact host; retained records; first completed kink and chiral wall readout.",
+      "order": 3,
+      "stage": "03_first_L_cascade",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Exact packet frequency ladder and propagation; radiation requires open L interface plus B then Q; first matter wall at L45.",
+      "order": 4,
+      "stage": "04_pre_large_scale",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Exact Maxwell transfer, Coulomb branch, neutral mixing, and emission/absorption exchange.",
+      "order": 5,
+      "stage": "05_four_predeep",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Q=J, B metric-gradient, B+L degenerate positive M; native Clifford/domain-wall kernel and L103 scalar operator.",
+      "order": 6,
+      "stage": "native_operator_closure_20260720T174114Z",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Minimal lepton charges and unit-normal scalar coupling.",
+      "order": 7,
+      "stage": "native_lepton_hypercharge_yukawa_20260720T191459Z",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Index-one B/chart operator and endpoint SU(2)->SU(3)->SU(4) tower; L220 central singlet-triplet generator.",
+      "order": 8,
+      "stage": "external_native_emergence_search_20260720T201022Z",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Independent pole and color groups, fractional quark charges, connected positive-tension color filament.",
+      "order": 9,
+      "stage": "native_color_representation_flux_tube_20260720T203416Z",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Complete first-generation charge representation and exact anomaly cancellation.",
+      "order": 10,
+      "stage": "native_first_generation_closure_20260720T211406Z",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Unique exact meson and epsilon-baryon singlets, triality, compact flux, uud:+1 and udd:0.",
+      "order": 11,
+      "stage": "native_color_singlet_composites_20260720T231843Z",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Unique relation-localized epsilon baryon ground, finite radius, nonzero internal gap.",
+      "order": 12,
+      "stage": "native_baryon_relation_dynamics_20260721T002435Z",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Exact whole-baryon custody, mass shell, neutral hydrogen-like spectrum, dipole-active line.",
+      "order": 13,
+      "stage": "native_baryon_transport_hydrogen_20260721T005517Z",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Exact nucleon/Delta spin-flavor representation channels, Casimirs, orthogonality, permutation symmetry, and total fermionic antisymmetry.",
+      "order": 14,
+      "stage": "native_baryon_hydrogen_spectrum_20260721T031035Z",
+      "status": "accepted-supplemental"
+    },
+    {
+      "accepted_result": "Near-complete one-packet absorption, exact L custody, complete re-emission, norm and autonomous-energy conservation.",
+      "order": 15,
+      "stage": "13_atomic_absorption_emission",
+      "status": "accepted"
+    },
+    {
+      "accepted_result": "Zero-input excited atom populates 64 generated harmonics; dominant mode, centroid, width, convergence, repeated maxima, conserved norm and energy.",
+      "order": 16,
+      "stage": "native_multimode_atomic_emission_20260721T043115Z",
+      "status": "accepted-current"
+    }
+  ],
+  "schema": "native-emergence-history-ledger-v2"
+}

@@ -1,0 +1,121 @@
+{
+  "basis": [
+    {
+      "casimir_norm_sq": 1.3333333333333335,
+      "color": "r",
+      "components": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5773502691896258
+      ],
+      "matrix": [
+        [
+          0.6666666666666667,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.3333333333333333,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "casimir_norm_sq": 1.3333333333333335,
+      "color": "g",
+      "components": [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5773502691896258
+      ],
+      "matrix": [
+        [
+          -0.3333333333333333,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.6666666666666667,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -0.3333333333333333
+        ]
+      ]
+    },
+    {
+      "casimir_norm_sq": 1.3333333333333337,
+      "color": "b",
+      "components": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.1547005383792517
+      ],
+      "matrix": [
+        [
+          -0.3333333333333333,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.3333333333333333,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.6666666666666667
+        ]
+      ]
+    }
+  ],
+  "fundamental_casimir": 1.3333333333333335,
+  "native_sigma0": 1.1708203932499368,
+  "native_sigmaC": 1.5610938576665823,
+  "negative_controls": [
+    {
+      "compact_closure_possible": false,
+      "control": "single_quark",
+      "minimum_compact_gauss_residual": 0.5163977794943222,
+      "total_source_norm": 1.1547005383792517
+    },
+    {
+      "compact_closure_possible": false,
+      "control": "two_quarks",
+      "minimum_compact_gauss_residual": 0.5163977794943223,
+      "total_source_norm": 1.1547005383792517
+    },
+    {
+      "compact_closure_possible": false,
+      "control": "three_same_color",
+      "minimum_compact_gauss_residual": 1.5491933384829668,
+      "total_source_norm": 3.464101615137755
+    }
+  ],
+  "sum_residual": 0.0
+}

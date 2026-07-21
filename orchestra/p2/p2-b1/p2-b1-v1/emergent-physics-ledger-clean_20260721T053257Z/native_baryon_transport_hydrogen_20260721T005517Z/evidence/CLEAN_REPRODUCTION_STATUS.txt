@@ -1,0 +1,17 @@
+Clean standalone reproduction: PASS
+
+Procedure:
+1. Copied the complete package to a fresh directory.
+2. Verified every pre-run manifest entry.
+3. Ran ./REPRODUCE.sh from the fresh copy.
+4. Re-verified every manifest entry after reproduction.
+
+Results:
+- pre-run manifest: PASS (83 entries)
+- full source execution: PASS
+- independent SymPy audit: PASS
+- tests: PASS (16/16)
+- executed notebook: PASS
+- post-run manifest: PASS (83 entries)
+
+The notebook builder/executor uses deterministic cell identifiers and removes execution timestamps, so full reproduction is byte-stable.

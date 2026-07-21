@@ -1,0 +1,27 @@
+{
+  "casimir_residual": 2.220446049250313e-16,
+  "central_commutator_residual": 0.0,
+  "central_generator": [
+    -1.0,
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "conclusion": "The native index-one bundle is exactly a central-charge singleton plus the fundamental SU(3) triplet.",
+  "endpoint_decomposition": "1 (+i singleton) direct-sum 3 (-i triplet)",
+  "index_bundle_dimension": 4,
+  "su3_closure_residual": 2.026980648162706e-16,
+  "su3_expected_casimir": [
+    0.0,
+    1.3333333333333333,
+    1.3333333333333333,
+    1.3333333333333333
+  ],
+  "su3_quadratic_casimir": [
+    0.0,
+    1.3333333333333333,
+    1.3333333333333333,
+    1.3333333333333335
+  ],
+  "su3_singlet_action_residual": 0.0
+}

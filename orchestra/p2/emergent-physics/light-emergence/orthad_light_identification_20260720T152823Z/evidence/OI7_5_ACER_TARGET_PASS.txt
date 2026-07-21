@@ -1,0 +1,217 @@
+(base) justin@justin-Aspire-A315-24P:/media/justin/IronWolf/Downloads/cortex_OI-7.5_20260720T141533Z/orthad-engine$ ./validate_oi7_5_target.sh
+
+==> Confirming the pinned Rust toolchain
+cargo 1.77.0 (3fe68eabf 2024-02-29)
+clippy 0.1.77 (aedd173 2024-03-17)
+rustfmt 1.7.0-stable (aedd173 2024-03-17)
+
+==> Confirming the zero-external-dependency lock
+Cargo.toml: OK
+Cargo.lock: OK
+crates/cortex-port/Cargo.toml: OK
+crates/cortex-world-admission/Cargo.toml: OK
+crates/orthad-arithmetic/Cargo.toml: OK
+crates/orthad-core/Cargo.toml: OK
+crates/orthad-read-contract/Cargo.toml: OK
+
+==> Checking Rust formatting
+
+==> Running strict workspace Clippy
+    Checking orthad-arithmetic v0.1.0 (/media/justin/IronWolf/Downloads/cortex_OI-7.5_20260720T141533Z/orthad-engine/crates/orthad-arithmetic)
+    Checking orthad-read-contract v0.1.0 (/media/justin/IronWolf/Downloads/cortex_OI-7.5_20260720T141533Z/orthad-engine/crates/orthad-read-contract)
+    Checking cortex-port v0.1.0 (/media/justin/IronWolf/Downloads/cortex_OI-7.5_20260720T141533Z/orthad-engine/crates/cortex-port)
+    Checking orthad-core v0.1.0 (/media/justin/IronWolf/Downloads/cortex_OI-7.5_20260720T141533Z/orthad-engine/crates/orthad-core)
+    Checking cortex-world-admission v0.1.0 (/media/justin/IronWolf/Downloads/cortex_OI-7.5_20260720T141533Z/orthad-engine/crates/cortex-world-admission)
+    Finished dev [unoptimized + debuginfo] target(s) in 4.13s
+
+==> Running every Rust target
+   Compiling orthad-arithmetic v0.1.0 (/media/justin/IronWolf/Downloads/cortex_OI-7.5_20260720T141533Z/orthad-engine/crates/orthad-arithmetic)
+   Compiling orthad-read-contract v0.1.0 (/media/justin/IronWolf/Downloads/cortex_OI-7.5_20260720T141533Z/orthad-engine/crates/orthad-read-contract)
+   Compiling cortex-port v0.1.0 (/media/justin/IronWolf/Downloads/cortex_OI-7.5_20260720T141533Z/orthad-engine/crates/cortex-port)
+   Compiling orthad-core v0.1.0 (/media/justin/IronWolf/Downloads/cortex_OI-7.5_20260720T141533Z/orthad-engine/crates/orthad-core)
+   Compiling cortex-world-admission v0.1.0 (/media/justin/IronWolf/Downloads/cortex_OI-7.5_20260720T141533Z/orthad-engine/crates/cortex-world-admission)
+    Finished test [unoptimized + debuginfo] target(s) in 3.61s
+     Running unittests src/lib.rs (target/debug/deps/cortex_port-41904c07f5b02550)
+
+running 3 tests
+test tests::bind_and_observe_preserve_the_exact_binding ... ok
+test tests::bind_at_rejects_stale_version_and_fingerprint ... ok
+test tests::source_substitution_fails_closed ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/cortex_world_admission-251de0aad2bff012)
+
+running 8 tests
+test tests::empty_production_registry_rejects_before_any_query_or_world_stage ... ok
+test tests::deterministic_replay_produces_identical_world_and_receipt ... ok
+test tests::participant_guards_fail_before_queries_or_world_stage ... ok
+test tests::malformed_policy_declarations_fail_closed ... ok
+test tests::policy_version_and_cause_registration_fail_before_queries ... ok
+test tests::stale_orthad_identity_fails_before_queries ... ok
+test tests::provisioning_policy_and_world_failures_publish_nothing ... ok
+test tests::synthetic_test_policy_commits_one_staged_world_candidate ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/orthad_arithmetic-44bcaa75c3663606)
+
+running 4 tests
+test tests::arbitrary_width_add_mul_and_divide ... ok
+test tests::big_endian_encoding_has_no_layout_leakage ... ok
+test tests::binary_gcd_and_exact_division_are_canonical ... ok
+test tests::gaussian_rational_normalizes_and_rotates_exactly ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/orthad_core-86df81f3b7277c5c)
+
+running 41 tests
+test cortex_port_tests::cortex_port_dependency_graph_has_no_execution_or_persistence_crate ... ok
+test persistence::tests::cold_snapshot_constructor_validates_before_publication ... ok
+test cortex_port_tests::cortex_port_exposes_every_exact_oi2_query_at_one_binding ... ok
+test persistence::tests::dirty_word_padding_is_rejected_even_after_rehash ... ok
+test persistence::tests::corrupt_restore_is_atomic_and_retry_succeeds ... ok
+test persistence::tests::malformed_versions_lengths_fingerprints_and_components_are_rejected ... ok
+test persistence::tests::independent_residency_does_not_create_shared_cadence ... ok
+test persistence::tests::recomputed_hashes_cannot_admit_semantic_word_corruption ... ok
+test cortex_port_tests::cortex_queries_publish_no_state_and_execute_no_tick ... ok
+test persistence::tests::cp12_prefix_is_unchanged_and_legacy_only_is_explicit ... ok
+test sha256::tests::standard_vectors ... ok
+test persistence::tests::corrupt_and_cross_cell_snapshots_fail_closed ... ok
+test tests::all_six_components_publish_one_committed_tick ... ok
+test cortex_port_tests::cortex_bind_at_rejects_stale_version_and_fingerprint ... ok
+test tests::completed_layers_remain_exact_across_active_b_and_q ... ok
+test persistence::tests::residency_evict_restore_executes_no_tick ... ok
+test persistence::tests::restore_preserves_every_exact_query_surface ... ok
+test tests::canonical_checkpoint_fingerprints_match_the_independent_reference ... ok
+test tests::failure_after_every_candidate_stage_publishes_nothing ... ok
+test tests::first_b_uses_the_immutable_pre_tick_pair ... ok
+test tests::first_l_and_post_l_updates_match_v19_v21 ... ok
+test tests::first_q_rotates_the_complete_active_axis ... ok
+test tests::initial_canonical_encoding_is_locked ... ok
+test tests::negative_view_substitutes_are_observably_wrong ... ok
+test tests::provisioning_failure_consumes_nothing_and_retry_self_emits_the_same_b ... ok
+test tests::queries_are_order_independent_and_publish_no_state ... ok
+test tests::chart_and_transfer_queries_are_exact_typed_inverses ... ok
+test tests::query_errors_never_collapse_into_false_membership ... ok
+test tests::repeated_coordinates_retain_distinct_layer_identity ... ok
+test persistence::tests::snapshot_golden_roundtrips_are_locked ... ok
+test persistence::tests::destroy_load_continue_matches_uninterrupted_execution ... ok
+test tests::stale_observations_and_corrupted_points_are_rejected ... ok
+test word::tests::cp4_packing_is_retained_exactly ... ok
+test tests::second_l_preserves_the_ordered_completed_stack ... ok
+test world_admission_tests::real_exact_port_admission_changes_world_only_after_staging ... ok
+test tests::runner_batching_changes_no_executed_prefix ... ok
+test tests::exact_word_storage_has_no_zero_codes_in_the_live_prefix ... ok
+test cortex_port_tests::query_cadence_cannot_change_an_explicitly_advanced_prefix ... ok
+test tests::exact_point_and_relation_queries_exhaust_finite_checkpoints ... ok
+test tests::relation_images_map_every_endpoint_factorwise ... ok
+test tests::exact_custody_matches_the_accepted_10000_tick_oracle ... ok
+
+test result: ok. 41 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 5.15s
+
+     Running unittests examples/oi6_characterize.rs (target/debug/examples/oi6_characterize-287e71a670506251)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests examples/oi7_first_l_qgt_probe.rs (target/debug/examples/oi7_first_l_qgt_probe-61f385b5d7160db1)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/orthad_read_contract-88f1cfff54a3d4a0)
+
+running 3 tests
+test tests::binding_clone_retains_exact_identity ... ok
+test tests::observation_rejects_query_value_substitution ... ok
+test tests::plus_and_minus_sources_remain_type_distinct ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+==> Running Rust doctests
+    Finished test [unoptimized + debuginfo] target(s) in 0.00s
+   Doc-tests cortex-port
+
+running 3 tests
+test crates/cortex-port/src/lib.rs - (line 14) - compile fail ... ok
+test crates/cortex-port/src/lib.rs - (line 23) - compile fail ... ok
+test crates/cortex-port/src/lib.rs - (line 7) - compile fail ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+
+   Doc-tests cortex-world-admission
+
+running 2 tests
+test crates/cortex-world-admission/src/lib.rs - (line 7) - compile fail ... ok
+test crates/cortex-world-admission/src/lib.rs - (line 14) - compile fail ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+
+   Doc-tests orthad-arithmetic
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests orthad-core
+
+running 2 tests
+test crates/orthad-core/src/lib.rs - (line 7) - compile fail ... ok
+test crates/orthad-core/src/lib.rs - (line 16) - compile fail ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+   Doc-tests orthad-read-contract
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+==> Running the release first-L geometry/QGT probe
+   Compiling orthad-arithmetic v0.1.0 (/media/justin/IronWolf/Downloads/cortex_OI-7.5_20260720T141533Z/orthad-engine/crates/orthad-arithmetic)
+   Compiling orthad-read-contract v0.1.0 (/media/justin/IronWolf/Downloads/cortex_OI-7.5_20260720T141533Z/orthad-engine/crates/orthad-read-contract)
+   Compiling cortex-port v0.1.0 (/media/justin/IronWolf/Downloads/cortex_OI-7.5_20260720T141533Z/orthad-engine/crates/cortex-port)
+   Compiling orthad-core v0.1.0 (/media/justin/IronWolf/Downloads/cortex_OI-7.5_20260720T141533Z/orthad-engine/crates/orthad-core)
+   Compiling cortex-world-admission v0.1.0 (/media/justin/IronWolf/Downloads/cortex_OI-7.5_20260720T141533Z/orthad-engine/crates/cortex-world-admission)
+    Finished release [optimized] target(s) in 3.70s
+     Running `target/release/examples/oi7_first_l_qgt_probe 103 /media/justin/IronWolf/Downloads/cortex_OI-7.5_20260720T141533Z/orthad-engine/../research/first-l-qgt-probe/results/rust-engine`
+{
+  "probe": "actual Orthad engine first-L relation/QGT probe",
+  "causal_index_is_not_physical_time": true,
+  "ticks_executed": 103,
+  "first_l_causal_index": 15,
+  "pre_l_relation_lambda_max": 0.12201360157687895,
+  "pre_l_relation_lambda_min": 0.00000000000000000,
+  "pre_l_relation_rank": 1,
+  "first_l_relation_lambda_max": 0.24290125554801764,
+  "first_l_relation_lambda_min": 0.12457449382698574,
+  "first_l_relation_rank": 2,
+  "first_l_nonzero_triangle_count": 65,
+  "first_l_max_abs_doubled_area": 1.00000000000000000,
+  "pre_l_q_max_chordal_distance": 0.00000000000000000,
+  "first_post_l_q_fidelity": 0.41218418597040285,
+  "first_post_l_q_chordal_distance": 0.58781581402959715,
+  "first_post_l_q_aligned_residual_ratio": 0.36270552247806637,
+  "first_post_l_q_cross_fraction": 0.63548373667863056,
+  "old_layer_norm_sq": 1.28295538471031345,
+  "post_l_b_c": 0.38194444444444442,
+  "g_cc": 0.38699085670368000,
+  "g_phiphi": 0.24920374465801412,
+  "omega_cphi": -0.16612883781755580,
+  "final_fingerprint": "d5ffc5daffb55e5e629667195da572e1877052b5edc4b6f9d7d20cc6389659f1",
+  "all_gates_pass": true
+}
+
+
+==> Checking the first-L/QGT gate verdict
+
+==> Checking the exact final state fingerprint
+
+OI-7.5 Rust target validation: PASS
+(base) justin@justin-Aspire-A315-24P:/media/justin/IronWolf/Downloads/cortex_OI-7.5_20260720T141533Z/orthad-engine$ 

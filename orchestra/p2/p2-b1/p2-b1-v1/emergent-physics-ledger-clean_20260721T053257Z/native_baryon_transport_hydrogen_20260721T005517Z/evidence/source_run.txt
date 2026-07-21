@@ -1,0 +1,61 @@
+{
+  "baryon_confinement_rest_energy": 0.15374135872860759,
+  "baryon_expected_span": 0.0984830975880014,
+  "baryon_internal_gap": 0.0018917271634913992,
+  "baryon_rest_mass": 0.9430935761049339,
+  "baryon_transport": {
+    "all_cross_interface_energy_drifts_exact_zero": true,
+    "all_internal_states_byte_exact": true,
+    "baryon_formed_at": 220,
+    "completed_support_hash": "28b4407de97a9fcaa67bc183c4440f5d82007547cd96352cf60defa97cc3600d",
+    "handoffs_checked": 4,
+    "internal_custody_failures": 0,
+    "meaning": "The complete epsilon-times-relation state remains an exact completed-layer record under every later B/Q/L event. At each L, its full weighted relation field to the active host is retained exactly when that host becomes completed.",
+    "recurrence_L_events": [
+      15,
+      45,
+      103,
+      220,
+      455,
+      923,
+      1860,
+      3735
+    ],
+    "ticks_checked_after_formation": 3515
+  },
+  "cortex_engine_modified": false,
+  "gates_passed": 10,
+  "gates_total": 10,
+  "hydrogen": {
+    "best_native_packet_resonance": {
+      "detuning": -9.758128165096927e-11,
+      "dipole_matrix_element": 50.35488366343287,
+      "domain": 32,
+      "harmonic": 1636199,
+      "packet_angular_frequency": 0.0003989375164119554,
+      "q_budget": 25769803775,
+      "relative_detuning": -2.446028607686602e-07,
+      "transition_gap": 0.00039893761399323704
+    },
+    "bohr_radius": 67.59620989855105,
+    "dipole_1s_2p": 50.35488366343287,
+    "ground_energy": -0.0005319169801259247,
+    "mean_radius": 101.39437263774049,
+    "native_alpha": 0.07191120514956423,
+    "reduced_mass": 0.2057221654321777,
+    "rms_radius": 117.08013667335219,
+    "transition_gap_1s_2p": 0.00039893761399323704
+  },
+  "l_events": [
+    15,
+    45,
+    103,
+    220,
+    455,
+    923,
+    1860,
+    3735
+  ],
+  "main_result": "The complete epsilon-times-relation baryon is an exact retained record through 3515 later B/Q/L transitions and four deeper L handoffs, with zero internal or cross-interface relation-energy loss. Projecting the already-derived wall transport and normal mass axes onto its unique internal ground gives an exact massive whole-particle dispersion. Coupling the resulting +1 uud state to the accepted -1 electron through the existing massless U(1) Coulomb geometry produces a normalizable neutral bound ground state, discrete 2s/2p levels, a nonzero 1s-to-2p dipole, and a near-resonant native light-packet harmonic.",
+  "title": "Native baryon transport and first hydrogen-like bound state"
+}

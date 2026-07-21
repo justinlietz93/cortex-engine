@@ -1,0 +1,45 @@
+{
+  "constituents": {
+    "baryon_charge": 1,
+    "baryon_rest_mass": 0.9430935761049339,
+    "charge_product": -1,
+    "electron_charge": -1,
+    "electron_rest_mass": 0.2631174057921088,
+    "reduced_mass": 0.2057221654321777,
+    "total_charge": 0
+  },
+  "grid_spacing": 0.125,
+  "leading_relativistic_correction_fraction_estimate": 0.0031566611382226714,
+  "main_result": "The already-derived +1 baryon, -1 electron, native kinetic mass shell, and massless U(1) Coulomb geometry produce a normalizable neutral bound ground state and a discrete dipole-active spectrum without adding a new force or particle rule.",
+  "native_bohr_radius": 67.59620989855105,
+  "native_coulomb": {
+    "alpha_from_unit_charge_fit": 0.07191120514956423,
+    "potential": "V(r)=-alpha_native/r",
+    "source": "accepted CF09/four-predeep massless Coulomb branch"
+  },
+  "neutral_coupling_ground_energy": 5.996925765213149e-06,
+  "one_s_binding_energy": -0.0005319169801259247,
+  "one_s_coulomb_recognition": -0.0005319174348494477,
+  "one_s_mean_radius": 101.39437263774049,
+  "one_s_relative_error": 8.548761391488556e-07,
+  "one_s_rms_radius": 117.08013667335219,
+  "one_s_to_two_p_gap": 0.00039893761399323704,
+  "one_s_to_two_p_radial_dipole": 87.21721691428577,
+  "one_s_to_two_p_z_dipole": 50.35488366343287,
+  "outer_radius": 2000.0,
+  "p_levels": [
+    -0.00013297936613268765,
+    -5.899494722307828e-05,
+    -2.7056669053296922e-05
+  ],
+  "probability_within_four_bohr_radii": 0.9862627039360958,
+  "radial_operator": "s-wave and p-wave separation-coordinate quotient of the same CF09 lattice Gauss/Laplacian geometry",
+  "s_levels": [
+    -0.0005319169801259247,
+    -0.0001329793248835565,
+    -5.8935134342205895e-05,
+    -2.5588021847872076e-05
+  ],
+  "same_sign_ground_energy": 6.627064215798887e-05,
+  "two_s_two_p_splitting": 4.1249131145287485e-11
+}

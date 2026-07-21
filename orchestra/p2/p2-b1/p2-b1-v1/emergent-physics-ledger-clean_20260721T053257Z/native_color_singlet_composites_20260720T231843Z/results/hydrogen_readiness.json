@@ -1,0 +1,16 @@
+{
+  "atom_found": false,
+  "color_singlet_positive_baryon_channel": true,
+  "conditional_continuum_spectrum": "E_n = -mu alpha_native^2/(2 n^2), provided the accepted Coulomb readout and a positive same-unit reduced mass are coupled to the completed baryon propagator",
+  "coulomb_charge_product": "-1",
+  "coulomb_interaction_sign": "attractive",
+  "negative_unit_electron_channel_in_accepted_upstream": true,
+  "next_required_measurements": [
+    "construct a propagating localized uud color-singlet packet",
+    "derive its rest mass and spin in the same native units as the electron",
+    "measure alpha_native from the same U(1) readout",
+    "solve the coupled baryon-electron spectrum and verify radiative transitions"
+  ],
+  "structural_prerequisites_present": true,
+  "total_electric_charge": "0"
+}

@@ -1,0 +1,6 @@
+L_causal_index,completed_layers,completed_point_counts,endpoint_orientations,vertices,nonzero_edges,cycle_rank,nonzero_area_faces,faces_equal_cycle_rank,first_homology_dimension
+15,1,11,+1,13,77,65,65,True,0
+45,2,11;20,+1;-1,33,525,493,493,True,0
+103,3,11;20;36,+1;-1;-1,69,2339,2271,2271,True,0
+220,4,11;20;36;71,+1;-1;-1;-1,140,9717,9578,9578,True,0
+455,5,11;20;36;71;141,+1;-1;-1;-1;-1,281,39319,39039,39039,True,0

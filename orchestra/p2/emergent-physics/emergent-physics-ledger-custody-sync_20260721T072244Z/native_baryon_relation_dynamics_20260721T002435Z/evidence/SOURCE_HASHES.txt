@@ -1,0 +1,14 @@
+Upstream full archive:
+dc6de8c7e8a0336773986ff7d5476ad5202e845c7fa9991ddc35946f30283143  /mnt/data/emergent-physics_color-singlet-composites_20260720T231843Z.zip
+Upstream standalone composite package:
+53cf608d05e1102c78f4ddb3cb8616de9e80e7de461a1a5a7020aa44bdf42fda  /mnt/data/native_color_singlet_composites_20260720T231843Z.zip
+Cortex OI-6 archive:
+ad1f9d9b0c17b4e720d4546fab24c0aa6834142de66e3cc1de6640c41d16f770  /mnt/data/latest-cortex_OI-6_20260718T221744Z.zip
+Cortex core state source:
+4122ef6994494e2fba7ebc67c0a3d748cd775e08c38afd6653ad57f4a7787278  /mnt/data/research_next/cortex/cortex_OI-6_20260718T221744Z/orthad-engine/crates/orthad-core/src/state.rs
+Cortex core query source:
+5dd88838f4fd76d8bf45e37720767ccc5568f00b95a268cd2ac0e598997a785a  /mnt/data/research_next/cortex/cortex_OI-6_20260718T221744Z/orthad-engine/crates/orthad-core/src/query.rs
+Accepted native operator source:
+aa5a65ebc2361e8244d8a3d6931444dcd80e882de6cc136fd298bee7e6cff6f6  /mnt/data/research_next/full/native_operator_closure_20260720T174114Z/source/native_operator_closure.py
+Accepted color-singlet source:
+f0b0fc200fd5aab0038020ac4aa6aca1b9dbfdba38a46335e331db7a86270e31  /mnt/data/research_next/full/native_color_singlet_composites_20260720T231843Z/source/native_color_singlet_composites.py

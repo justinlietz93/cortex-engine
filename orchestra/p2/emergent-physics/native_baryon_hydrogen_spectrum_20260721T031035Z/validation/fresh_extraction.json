@@ -1,0 +1,11 @@
+{
+  "archive_extracted": true,
+  "manifest_sha256_after": "38c9cc753663c957f2645a15e879fb1abdc4a324516fd30e04d7d9a7fa61334d",
+  "manifest_sha256_before": "38c9cc753663c957f2645a15e879fb1abdc4a324516fd30e04d7d9a7fa61334d",
+  "manifest_unchanged_after_reproduction": true,
+  "notebook_output_cells": "8/8 PASS with figures",
+  "pytest": "19/19 PASS",
+  "reproduce_exit_code": 0,
+  "research_gates": "9/9 PASS",
+  "status": "PASS"
+}

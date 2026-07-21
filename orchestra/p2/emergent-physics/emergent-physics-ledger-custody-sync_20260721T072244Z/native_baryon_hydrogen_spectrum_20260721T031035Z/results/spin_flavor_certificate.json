@@ -1,0 +1,49 @@
+{
+  "channels": [
+    {
+      "I2": 0.7499999999999998,
+      "Iz": 0.49999999999999983,
+      "S2": 0.7499999999999998,
+      "Sz": 0.49999999999999983,
+      "channel": "proton",
+      "norm_residual": 3.3306690738754696e-16,
+      "permutation_symmetry_max_residual": 0.0,
+      "spin_flavor_branch": "nucleon"
+    },
+    {
+      "I2": 3.749999999999999,
+      "Iz": 0.5,
+      "S2": 3.75,
+      "Sz": 0.5,
+      "channel": "proton",
+      "norm_residual": 0.0,
+      "permutation_symmetry_max_residual": 0.0,
+      "spin_flavor_branch": "delta"
+    },
+    {
+      "I2": 0.7499999999999998,
+      "Iz": -0.49999999999999983,
+      "S2": 0.7499999999999998,
+      "Sz": 0.49999999999999983,
+      "channel": "neutron",
+      "norm_residual": 3.3306690738754696e-16,
+      "permutation_symmetry_max_residual": 0.0,
+      "spin_flavor_branch": "nucleon"
+    },
+    {
+      "I2": 3.75,
+      "Iz": -0.5,
+      "S2": 3.75,
+      "Sz": 0.5,
+      "channel": "neutron",
+      "norm_residual": 0.0,
+      "permutation_symmetry_max_residual": 0.0,
+      "spin_flavor_branch": "delta"
+    }
+  ],
+  "mass_split_from_current_operator": 0.0,
+  "meaning": "The current native scalar, kinetic, and color-tension operators separate spin-1/2 and spin-3/2 by exact Casimir projectors but are spin-flavor blind, so the two branches remain rest-mass degenerate at this stage.",
+  "neutron_nucleon_delta_overlap": 1.3877787807814457e-17,
+  "proton_nucleon_delta_overlap": 1.3877787807814457e-17,
+  "total_fermion_antisymmetry": "epsilon color is antisymmetric; ground spatial and selected spin-flavor states are symmetric; product is antisymmetric"
+}

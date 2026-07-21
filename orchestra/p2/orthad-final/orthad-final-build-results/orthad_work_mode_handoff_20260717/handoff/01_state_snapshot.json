@@ -1,0 +1,133 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Session State Object",
+  "timestamp": "2026-07-17T19:47:58Z",
+  "domain": "Orthad/QBL retained-state engine architecture and Work-mode migration",
+  "status": "stable",
+  "focus": {
+    "primary_topic": "Transfer the validated CP0-CP20 engine, active Orthad rule authority, retrospective findings, and unresolved status boundary into Work mode without semantic drift.",
+    "active_files": [
+      "source_material/validated_packages/qbl-engine-cp20.zip",
+      "source_material/validated_packages/orthad_qbl_cp0_cp20_retrospective_package.zip",
+      "source_material/controls/ORTHAD_RATIFIED_RULES_v1.2.md",
+      "source_material/controls/CANONICAL_RESEARCH_TRUNK_v6.3_RULE_LOCKED.md",
+      "source_material/controls/QBL_PRIMITIVE_CUSTODY_AND_ORTHAD_LAW_v2.3_RULE_LOCKED.md",
+      "source_material/validated_packages/Pasted text(19).txt"
+    ],
+    "cursor_position": "Architectural review boundary after CP20 target acceptance; before any CP21 or semantic expansion."
+  },
+  "entities": [
+    {
+      "name": "ORTHAD_RATIFIED_RULES_v1.2.md",
+      "type": "semantic authority",
+      "state": "active",
+      "definition": "User-ratified rule lock; SHA-256 b0a6a4a389c9a90f335c6da90e2b7314773c78b7d85c5f48e7a603d4255bf1d1"
+    },
+    {
+      "name": "QBL primitive state X_t",
+      "type": "autonomous retained state",
+      "state": "implemented and validated",
+      "definition": "Self-selects exactly one B, Q, or L under strict B > Q > L."
+    },
+    {
+      "name": "Recovered local active-axis Orthad kernel",
+      "type": "implemented retained component",
+      "state": "validated",
+      "definition": "B: a -> a*u/(u+v); Q: a -> i*a; local historical L latch/open behavior retained with modern structural limits."
+    },
+    {
+      "name": "Complete dual-chart Orthad recurrence",
+      "type": "mathematical construction",
+      "state": "status ambiguity",
+      "definition": "Active v1.2/v6.3 documents list exact primary pairing, opposed charts, transfers, and L block values as the upstream target; user now reports the research as fully operational."
+    },
+    {
+      "name": "QBL Engine CP0-CP20",
+      "type": "validated software package",
+      "state": "complete roadmap",
+      "definition": "Assembly primitive kernel, Rust/native orchestration, persistence, causal world graph, streaming boundaries, and bounded multi-traveler occupancy."
+    },
+    {
+      "name": "CP20 Acer target validation",
+      "type": "execution evidence",
+      "state": "passed",
+      "definition": "Native, sanitizer, Rust, CLI, replay, corruption, provisioning, conflict, and benchmark surfaces passed."
+    },
+    {
+      "name": "Retrospective package",
+      "type": "review artifact",
+      "state": "complete",
+      "definition": "Architecture, ADR, ABI/snapshot, test-gap, consolidation, and benchmark review."
+    },
+    {
+      "name": "Work-mode migration",
+      "type": "session transition",
+      "state": "ready",
+      "definition": "New agent should read the rule intake, active context, decision log, and next actions before touching code."
+    }
+  ],
+  "knowledge_graph": {
+    "ORTHAD_RATIFIED_RULES_v1.2.md": [
+      "QBL custody law",
+      "canonical trunk",
+      "research compliance",
+      "Work-mode constraints"
+    ],
+    "QBL primitive state X_t": [
+      "B > Q > L",
+      "assembly kernel",
+      "transient primitive receipt",
+      "local Orthad mutation"
+    ],
+    "QBL Engine CP0-CP20": [
+      "world-core",
+      "phase-wide",
+      "phase-cell-persistence",
+      "effects",
+      "completions",
+      "worldgraph scenarios"
+    ],
+    "worldgraph scenarios": [
+      "streamed slice",
+      "traversal",
+      "return",
+      "route",
+      "graph",
+      "multi-traveler occupancy"
+    ],
+    "retrospective": [
+      "ADR normalization",
+      "snapshot v1 freeze",
+      "crate consolidation",
+      "test gaps",
+      "next roadmap gate"
+    ],
+    "status ambiguity": [
+      "user says fully operational",
+      "trunk says dual-chart recurrence remains target",
+      "requires exact artifact identification"
+    ]
+  },
+  "sentiment": {
+    "tone": "relieved, exacting, transition-focused, and strongly intolerant of drift or shallow approximations",
+    "frustration_level": 0.12,
+    "historical_frustration_peak": 0.95
+  },
+  "evidence_policy": {
+    "active_classes": [
+      "RULE",
+      "CURRENT-CANON RESULT",
+      "RECOVERED",
+      "PROVISIONAL",
+      "CONDITIONAL DOWNSTREAM"
+    ],
+    "new_retained_state_claimed": false,
+    "orthad_013_effect": "The handoff records existing results and source artifacts only; it does not seed, generate, alter, select, or repair retained state."
+  },
+  "stop_condition": {
+    "checkpoint_roadmap": "complete through target-validated CP20",
+    "cp21": "not specified and must not be invented",
+    "next_gate": "owner choice between productization/hardening and renewed mathematics, plus exact scope resolution of fully operational"
+  },
+  "top_risk": "The phrase 'Orthad research is fully operational' may refer to the validated primitive/local-active-axis engine or to a newer complete dual-chart recurrence not present in the supplied CP20 and v1.2/v6.3 artifacts."
+}

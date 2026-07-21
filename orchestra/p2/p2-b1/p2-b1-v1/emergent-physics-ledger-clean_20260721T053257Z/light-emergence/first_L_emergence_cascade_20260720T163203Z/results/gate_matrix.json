@@ -1,0 +1,42 @@
+{
+  "CF00_induced_geometry": {
+    "evidence": "first L rank 1->2, 65 nonzero oriented areas, exact horizontal B/Q QGT",
+    "pass": true
+  },
+  "CF01_J_M_split": {
+    "evidence": "Q is exact norm-preserving fourfold phase continuation; B is strict positive refinement insertion; B and Q are the c and phi QGT directions",
+    "pass": true
+  },
+  "CF02_contact_host": {
+    "evidence": "alpha wedge d alpha coefficient equals nonzero Omega_cphi",
+    "pass": true
+  },
+  "CF03_interface_localization": {
+    "evidence": "all 65 first-L area cells and 100% of area energy cross the completed/active boundary",
+    "pass": true
+  },
+  "CF04_finite_causal_handoff": {
+    "evidence": "inherited exact internal Q budgets 6*2^d-1 between L handoffs",
+    "pass": true
+  },
+  "CF06_information_metric": {
+    "evidence": "pure-state quantum Fisher matrix 4g is positive definite",
+    "pass": true
+  },
+  "CF07_pointer_records": {
+    "evidence": "completed-layer projectors remain exact under every later B and Q",
+    "pass": true
+  },
+  "CF08_domain_wall_spinor": {
+    "evidence": "L15 opens the auxiliary direction; L45 completes the new domain at the exact antipode, creating one permanent sign kink; the CF08 Wilson readout has one wall-localized chiral zero mode and a separated far-boundary partner",
+    "pass": true
+  },
+  "CF09_electromagnetic_sector": {
+    "evidence": "nonzero Omega_cphi is the already-validated CF09 light curvature",
+    "pass": true
+  },
+  "CF13_chirality_half_turn": {
+    "evidence": "completed endpoints are +i and -i, an exact half-turn boundary with topological index magnitude one",
+    "pass": true
+  }
+}

@@ -1,0 +1,3 @@
+Lean 4 executable was not available in the construction environment.
+The Mathlib theorem surface is included at formal/BaryonRelationDynamics.lean.
+No compiled-Lean claim is made. Exact matrix identities were independently checked by SymPy.

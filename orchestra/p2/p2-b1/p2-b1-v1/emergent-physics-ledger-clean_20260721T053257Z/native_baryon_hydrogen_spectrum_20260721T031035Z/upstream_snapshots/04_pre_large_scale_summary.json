@@ -1,0 +1,110 @@
+{
+  "all_gates_pass": true,
+  "gates": {
+    "B_L_source_modulation_converges_to_log_phi_2_minus_1": true,
+    "carrier_is_quarter_turn_period_four": true,
+    "exact_L_handoff_cadence": true,
+    "first_fermion_wall_is_second_L": true,
+    "group_speed_converges_to_one_sixth": true,
+    "light_requires_open_L_interface": true,
+    "packet_frequency_ladder_exact": true,
+    "phase_speed_converges_to_one_sixth": true,
+    "radiation_is_B_then_Q": true,
+    "terminal_B_then_L_is_nonradiative_locking": true,
+    "wall_Q_orientation_is_negative_unit_quarter_turn": true
+  },
+  "matter_staging": [
+    {
+      "causal_index": 15,
+      "completed_phases": "+i",
+      "matter_status": "wall opened but no completed sign kink",
+      "native_event": "rank-two interface and first U(1) light host",
+      "stage": "first_L"
+    },
+    {
+      "causal_index": 45,
+      "completed_phases": "+i|-i",
+      "matter_status": "first localized chiral fermion zero mode; this is the first electron-like matter stage",
+      "native_event": "exact half-turn sign wall closes",
+      "stage": "second_L"
+    },
+    {
+      "causal_index": 103,
+      "completed_phases": "+i|-i|-i",
+      "matter_status": "first larger electroweak/family replication stage, not the first fermion",
+      "native_event": "same-chirality retained sector repeats while the original wall persists",
+      "stage": "third_L"
+    }
+  ],
+  "native_speed_limit": {
+    "exact_infrared_group_velocity": "1/6",
+    "exact_infrared_phase_velocity": "1/6",
+    "units": "generated dyadic scale per internal Q phase advance"
+  },
+  "source_modulation": {
+    "derivation": "capacity multiplies by 4 per Q; Fibonacci refinement product multiplies asymptotically by phi^2 per B; therefore mean B/Q=log_phi(2), and the fraction of two-B bursts is log_phi(2)-1",
+    "domain_10_observed_dominant_frequency": 0.4405013836887514,
+    "double_B_burst_fraction_limit": 0.44042009041255636,
+    "mean_B_cells_per_Q_limit": 1.4404200904125564
+  },
+  "source_partition": [
+    {
+      "domain": 1,
+      "pure_Q_transports": 0,
+      "q_budget": 11,
+      "radiative_B_cells": 15,
+      "radiative_Q_bursts": 11,
+      "radiative_coherent_energy": 0.6107566286121513,
+      "terminal_B_cells_locked_by_L": 3,
+      "terminal_norm_gain": 4.9192054415925946e-14,
+      "total_B_cells": 18
+    },
+    {
+      "domain": 2,
+      "pure_Q_transports": 1,
+      "q_budget": 23,
+      "radiative_B_cells": 32,
+      "radiative_Q_bursts": 22,
+      "radiative_coherent_energy": 1.059394736488904,
+      "terminal_B_cells_locked_by_L": 2,
+      "terminal_norm_gain": 2.9701436971176165e-28,
+      "total_B_cells": 34
+    },
+    {
+      "domain": 3,
+      "pure_Q_transports": 0,
+      "q_budget": 47,
+      "radiative_B_cells": 67,
+      "radiative_Q_bursts": 47,
+      "radiative_coherent_energy": 1.5517064258915139,
+      "terminal_B_cells_locked_by_L": 2,
+      "terminal_norm_gain": 1.6387315918633818e-57,
+      "total_B_cells": 69
+    },
+    {
+      "domain": 4,
+      "pure_Q_transports": 0,
+      "q_budget": 95,
+      "radiative_B_cells": 136,
+      "radiative_Q_bursts": 95,
+      "radiative_coherent_energy": 2.309185197521679,
+      "terminal_B_cells_locked_by_L": 3,
+      "terminal_norm_gain": 3.4826719576354734e-115,
+      "total_B_cells": 139
+    }
+  ],
+  "study": "pre-large-scale native light spectrum, propagation, production, and matter staging",
+  "verdict": {
+    "electron_timing": "The first L creates light. The next L at 45 closes +i|-i and creates the first localized chiral fermion. That is the first electron-like matter stage; L103 enlarges/replicates the matter hosting structure rather than creating the first fermion.",
+    "frequencies": "The engine has three exact native frequency scales: a polarization carrier of one full U(1) turn per four Q advances; an L-bounded packet fundamental nu_d=1/(6*2^d-1) with harmonics; and a B/L amplitude-modulation line converging to log_phi(2)-1 = 0.4404200904 cycles per Q advance.",
+    "production": "Light is produced only when B loads a refinement amplitude on an open L interface and a later Q rotates it. B followed by L without Q is retained interface/matter loading, not radiation.",
+    "propagation": "A packet crosses dyadic span 2^d in exactly 6*2^d-1 internal Q phase advances. Phase and group velocities both converge to 1/6 in native scale-per-phase units."
+  },
+  "wall_mode_Q_eigenvalue": {
+    "Q_phase_imag": -1.0,
+    "Q_phase_real": 2.0596337842826493e-15,
+    "interpretation": "the first wall mode carries the negative unit orientation under the native quarter-turn action",
+    "quarter_turn_winding": -0.9999999999999988,
+    "wall_chirality": -0.9999999999999988
+  }
+}

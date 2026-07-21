@@ -1,0 +1,176 @@
+[
+  {
+    "gate": "G1_native_meson_singlet",
+    "metrics": {
+      "action_residual": 0.0,
+      "casimir_spectrum": {
+        "0": 1,
+        "3": 8
+      },
+      "nullity": 1,
+      "pair_correlation": -1.3333333333333337
+    },
+    "status": "PASS"
+  },
+  {
+    "gate": "G2_native_baryon_singlet",
+    "metrics": {
+      "action_residual": 0.0,
+      "casimir_spectrum": {
+        "0": 1,
+        "3": 16,
+        "6": 10
+      },
+      "nullity": 1,
+      "pair_correlations": [
+        -0.6666666666666669,
+        -0.6666666666666669,
+        -0.6666666666666667
+      ]
+    },
+    "status": "PASS"
+  },
+  {
+    "gate": "G3_native_Z3_center_and_triality",
+    "metrics": {
+      "antitriplet_phase": [
+        -0.5,
+        -0.8660254037844386
+      ],
+      "baryon_phase_residual_from_one": 2.482534153247273e-16,
+      "meson_phase_residual_from_one": 1.1102230246251565e-16,
+      "negative_control": "Center neutrality is necessary but not sufficient: the symmetric RGB state has triality zero yet total Casimir 6, while the antisymmetric epsilon state has Casimir 0.",
+      "omega": [
+        -0.5,
+        0.8660254037844386
+      ],
+      "omega_cubed_residual": 2.482534153247273e-16,
+      "triality": {
+        "3": 1,
+        "3bar": 2,
+        "3x3bar": 0,
+        "3x3x3": 0,
+        "single_quark": 1,
+        "two_quarks": 2
+      },
+      "triplet_phase": [
+        -0.5,
+        0.8660254037844386
+      ]
+    },
+    "status": "PASS"
+  },
+  {
+    "gate": "G4_compact_Gauss_closed_composite_flux",
+    "metrics": {
+      "baryon_max_residual": 0.0,
+      "meson_max_residual": 0.0,
+      "negative_controls": [
+        {
+          "compact_closure_possible": false,
+          "control": "single_quark",
+          "minimum_compact_gauss_residual": 0.5163977794943222,
+          "total_source_norm": 1.1547005383792517
+        },
+        {
+          "compact_closure_possible": false,
+          "control": "two_quarks",
+          "minimum_compact_gauss_residual": 0.5163977794943223,
+          "total_source_norm": 1.1547005383792517
+        },
+        {
+          "compact_closure_possible": false,
+          "control": "three_same_color",
+          "minimum_compact_gauss_residual": 1.5491933384829668,
+          "total_source_norm": 3.464101615137755
+        }
+      ]
+    },
+    "status": "PASS"
+  },
+  {
+    "gate": "G5_exact_first_generation_composite_charges",
+    "metrics": {
+      "baryons": {
+        "ddd": "-1",
+        "udd": "0",
+        "uud": "1",
+        "uuu": "2"
+      },
+      "mesons": {
+        "d_dbar": "0",
+        "d_ubar": "-1",
+        "u_dbar": "1",
+        "u_ubar": "0"
+      }
+    },
+    "status": "PASS"
+  },
+  {
+    "gate": "G6_static_localization_boundary_identified",
+    "metrics": {
+      "baryon_middle_position_flat": true,
+      "baryon_outer_span_confined": true,
+      "compact_color_neutral_support": true,
+      "finite_radius_ground_state_selected_by_current_terms_alone": false,
+      "meson_cost_monotone_with_separation": true,
+      "positive_linear_confinement": true,
+      "reason": "The current package has the exact color tensor and static positive-tension support. It has no same-unit composite kinetic operator, short-distance core, or three-body spin-flavor term. Linear tension alone favors minimum span and leaves a one-dimensional baryon middle-position flat direction."
+    },
+    "status": "PASS"
+  },
+  {
+    "gate": "G7_hydrogen_structural_readiness",
+    "metrics": {
+      "atom_found": false,
+      "color_singlet_positive_baryon_channel": true,
+      "conditional_continuum_spectrum": "E_n = -mu alpha_native^2/(2 n^2), provided the accepted Coulomb readout and a positive same-unit reduced mass are coupled to the completed baryon propagator",
+      "coulomb_charge_product": "-1",
+      "coulomb_interaction_sign": "attractive",
+      "negative_unit_electron_channel_in_accepted_upstream": true,
+      "next_required_measurements": [
+        "construct a propagating localized uud color-singlet packet",
+        "derive its rest mass and spin in the same native units as the electron",
+        "measure alpha_native from the same U(1) readout",
+        "solve the coupled baryon-electron spectrum and verify radiative transitions"
+      ],
+      "structural_prerequisites_present": true,
+      "total_electric_charge": "0"
+    },
+    "status": "PASS"
+  },
+  {
+    "gate": "G8_no_forgetting_history_custody",
+    "metrics": {
+      "actual": {
+        "upstream_snapshots/01_light_identification/summary.json": "0261eea5b1339d951147e38e5d00ac27ba834a8615316c58cadbc12bd4385f55",
+        "upstream_snapshots/02_area_biform/summary.json": "ad6d284a917ac6fd0c5823429c11e700d0ab33cd4f2b85a26ea22204a32737c1",
+        "upstream_snapshots/03_first_L_cascade/summary.json": "cbe8c924876efe8716f2201266afe5074f8c3b17fedbb81c576ecba6bd866b59",
+        "upstream_snapshots/04_pre_large_scale/summary.json": "2c0df71216456eaf4fb0cf3ce794bf6d97144ed88fa157f68b98f5b4de4a8eab",
+        "upstream_snapshots/05_four_predeep/PACKAGE_SUMMARY.txt": "811a0e52c438932204271e305c61957fc4259f769fe99e15f9a1fb23e241c8dd",
+        "upstream_snapshots/05_four_predeep/summary.json": "9fab6ee19b6430fe00cf3d7bf11fa122c24d502373c5ac532cfa31fc12b30393",
+        "upstream_snapshots/06_native_operator/PACKAGE_SUMMARY.txt": "8fa332f389c5889516bb46b8f306ab80362b70d084ed843f58758a9a13a92c49",
+        "upstream_snapshots/06_native_operator/summary.json": "d3b1bad8e8a7559e4c965167a75cb5646a0305e219a2704e69cf7c43d9ece4da",
+        "upstream_snapshots/07_native_lepton/PACKAGE_SUMMARY.txt": "b6f2c38de4d01a1b1cf1ee50984a27c40f16c4c16f394c48366b812230b2c3ce",
+        "upstream_snapshots/07_native_lepton/hypercharge_representation.json": "9c3292c30954e2fcb73b4907bea1de61928a4781fed946d34c8761ad645f06a1",
+        "upstream_snapshots/07_native_lepton/summary.json": "54b2f09ff9634079f3c79143d04d8fc3f106dfa61f93ecf22a4681f39876f7c3",
+        "upstream_snapshots/07_native_lepton/yukawa_coefficient.json": "81f9858748de8cd728c25822d1c930b7f77b35ed1b4f641915325380ac79fd65",
+        "upstream_snapshots/08_endpoint_symmetry_search/PACKAGE_SUMMARY.txt": "21831ebbaa4d96de948eda6834686405c1a650bbc5a14e7f5813d8e648ab165f",
+        "upstream_snapshots/08_endpoint_symmetry_search/summary.json": "4604f8b953dafd949ef6eff55a3a803a1ef149c69223c4418f205f39c170d818",
+        "upstream_snapshots/09_native_color_flux/PACKAGE_SUMMARY.txt": "1b7a52f575d3b4742db4a23c77c219a289006ffb08969e784b41a354ec395e98",
+        "upstream_snapshots/09_native_color_flux/kernel_representation_decomposition.json": "08037a72c5820fcd3e45c981a4638f7abd892c7262c01a9eec454d345cdcdf20",
+        "upstream_snapshots/09_native_color_flux/l220_index_representation.json": "6e3ee00627493788d0c020bee93f9abcbff00faaa44f0c6be8c8e04345a6cc99",
+        "upstream_snapshots/09_native_color_flux/summary.json": "3cc8d46c3781bcbf20a2f7ca6c5779fca3b6d01a68a35163033edd1c3e120f38",
+        "upstream_snapshots/10_first_generation_closure/PACKAGE_SUMMARY.txt": "8e33d522ee292397e6d2145127cb457d6226961ee32a1c617d62cb7fe4a50f71",
+        "upstream_snapshots/10_first_generation_closure/anomaly_certificate.json": "98e274518e024f7f747f5eb06860c8829288a278f7e52718424ebe608c615435",
+        "upstream_snapshots/10_first_generation_closure/first_generation_representation.json": "7f7d67e2f88f3050c0bf7cfcaf9611f1e73f1d9c7b5d77f7efcd18b5303ce919",
+        "upstream_snapshots/10_first_generation_closure/summary.json": "3799f93c9a8224b4e6917528c6ddf72c720b405b3a3243f1bea25e1f793357de"
+      },
+      "mismatched": [],
+      "missing": [],
+      "snapshot_count": 22,
+      "status": true
+    },
+    "status": "PASS"
+  }
+]

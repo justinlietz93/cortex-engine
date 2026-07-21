@@ -1,0 +1,186 @@
+{
+  "all_pass": true,
+  "gates": {
+    "G10_conservation": {
+      "max_energy_residual": 1.951563910473908e-18,
+      "max_norm_residual": 3.219646771412954e-15,
+      "pass": true
+    },
+    "G11_retained_repeated_emission": {
+      "emission_peaks_above_0_95": 4,
+      "pass": true,
+      "peak_rows": [
+        {
+          "field_probability": 0.9986573812233767,
+          "initial_2p_probability": 8.91380881717626e-05,
+          "other_p_probability": 0.00125348068845041,
+          "q_advance": 393750.0,
+          "rank": 1,
+          "relative_to_L": 535.0
+        },
+        {
+          "field_probability": 0.9922850330117999,
+          "initial_2p_probability": 0.0005679192253646037,
+          "other_p_probability": 0.0071470477628334484,
+          "q_advance": 890250.0,
+          "rank": 2,
+          "relative_to_L": 497035.0
+        },
+        {
+          "field_probability": 0.9955921473560839,
+          "initial_2p_probability": 0.0028274819466702896,
+          "other_p_probability": 0.0015803706972446123,
+          "q_advance": 1420250.0,
+          "rank": 3,
+          "relative_to_L": 1027035.0
+        },
+        {
+          "field_probability": 0.9950336193164776,
+          "initial_2p_probability": 0.000259793916128519,
+          "other_p_probability": 0.004706586767391869,
+          "q_advance": 1983750.0,
+          "rank": 4,
+          "relative_to_L": 1590535.0
+        }
+      ]
+    },
+    "G1_exact_domain16_envelope_hash": {
+      "actual": "b5dd34b21d8a989ebef29c229cd8f470fd6adbec7075d9c8b1904df65bf32cd5",
+      "expected": "b5dd34b21d8a989ebef29c229cd8f470fd6adbec7075d9c8b1904df65bf32cd5",
+      "pass": true
+    },
+    "G2_exact_L_schedule_and_q_budget": {
+      "l_events": [
+        15,
+        45,
+        103,
+        220,
+        455,
+        923,
+        1860,
+        3735,
+        7483,
+        14980,
+        29974,
+        59962,
+        119938,
+        239889,
+        479792,
+        959598,
+        1919210
+      ],
+      "pass": true,
+      "q_budget": 393215
+    },
+    "G3_preserved_atomic_transition": {
+      "dipole": 50.35488366261283,
+      "gap": 0.0003989376139554879,
+      "pass": true
+    },
+    "G4_native_harmonic25_reproduction": {
+      "amplitude": 1.4307775447692726e-07,
+      "coupling": 7.204663681393554e-06,
+      "pass": true
+    },
+    "G5_zero_input_spontaneous_packet_production": {
+      "field_probability_at_L": 0.9986093079469734,
+      "initial_field_probability": 0.0,
+      "p_2p_at_L": 7.114955885757013e-05,
+      "pass": true
+    },
+    "G6_multimode_peak_near_L": {
+      "pass": true,
+      "peak_field_probability": 0.9986573812233767,
+      "peak_q_advance": 393750.0,
+      "relative_to_L": 535.0
+    },
+    "G7_generated_line_selected": {
+      "atomic_gap": 0.0003989376139554879,
+      "emitted_centroid": 0.00039919241967858375,
+      "pass": true,
+      "top_harmonic": 25,
+      "top_probability": 0.4672248400726544
+    },
+    "G8_mode_and_atomic_basis_convergence": {
+      "atomic_bases": [
+        {
+          "field_probability_at_L": 0.9998377310866748,
+          "initial_2p_probability_at_L": 0.00016226891332280616,
+          "other_p_probability_at_L": 0.0,
+          "p_state_count": 1
+        },
+        {
+          "field_probability_at_L": 0.9991695729654981,
+          "initial_2p_probability_at_L": 9.80794723287129e-05,
+          "other_p_probability_at_L": 0.0007323475621731483,
+          "p_state_count": 2
+        },
+        {
+          "field_probability_at_L": 0.9988430142243568,
+          "initial_2p_probability_at_L": 7.825332912476333e-05,
+          "other_p_probability_at_L": 0.0010787324465201527,
+          "p_state_count": 3
+        },
+        {
+          "field_probability_at_L": 0.9986093079469734,
+          "initial_2p_probability_at_L": 7.114955885757013e-05,
+          "other_p_probability_at_L": 0.001319542494167703,
+          "p_state_count": 4
+        }
+      ],
+      "mode_windows": [
+        {
+          "field_probability_at_L": 0.9588699456607288,
+          "first_harmonic": 23,
+          "initial_2p_probability_at_L": 0.03276424226577423,
+          "last_harmonic": 27,
+          "mode_count": 5,
+          "other_p_probability_at_L": 0.008365812073498355
+        },
+        {
+          "field_probability_at_L": 0.98901594803189,
+          "first_harmonic": 20,
+          "initial_2p_probability_at_L": 0.004140852159846724,
+          "last_harmonic": 30,
+          "mode_count": 11,
+          "other_p_probability_at_L": 0.006843199808263853
+        },
+        {
+          "field_probability_at_L": 0.9961290668621109,
+          "first_harmonic": 16,
+          "initial_2p_probability_at_L": 0.0008511330528530497,
+          "last_harmonic": 34,
+          "mode_count": 19,
+          "other_p_probability_at_L": 0.0030198000850356153
+        },
+        {
+          "field_probability_at_L": 0.9985729405268725,
+          "first_harmonic": 8,
+          "initial_2p_probability_at_L": 3.220154183919467e-05,
+          "last_harmonic": 42,
+          "mode_count": 35,
+          "other_p_probability_at_L": 0.0013948579312867751
+        },
+        {
+          "field_probability_at_L": 0.9986093079469734,
+          "first_harmonic": 1,
+          "initial_2p_probability_at_L": 7.114955885757013e-05,
+          "last_harmonic": 64,
+          "mode_count": 64,
+          "other_p_probability_at_L": 0.001319542494167703
+        }
+      ],
+      "pass": true
+    },
+    "G9_polarization_and_parity_selection": {
+      "normal_2p_z_dipole": 50.35488366261283,
+      "pass": true,
+      "s_sector_dipoles": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

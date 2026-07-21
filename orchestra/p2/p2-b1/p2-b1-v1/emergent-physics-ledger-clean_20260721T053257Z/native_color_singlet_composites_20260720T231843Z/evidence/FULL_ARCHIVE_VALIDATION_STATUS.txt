@@ -1,0 +1,5 @@
+PASS
+Updated emergent-physics archive extracted freshly.
+Top-level ARCHIVE_MANIFEST_SHA256.txt verified.
+LATEST_PACKAGE.txt resolved to this package.
+The latest package reproduced fully and its manifest verified after reproduction.

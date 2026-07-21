@@ -1,0 +1,58 @@
+{
+  "G1_exact_native_recurrence": {
+    "expected": [
+      15,
+      45,
+      103,
+      220,
+      455
+    ],
+    "measured": [
+      15,
+      45,
+      103,
+      220,
+      455
+    ],
+    "pass": true
+  },
+  "G2_unique_chiral_profile_per_color_line": {
+    "max_residual": 1.1469129078281237e-17,
+    "pass": true
+  },
+  "G3_relation_operator_lifts_flatness": {
+    "flattened_kernel_dimension_without_operator": 42228,
+    "native_composite_kernel_dimension": 1,
+    "pass": true
+  },
+  "G4_unique_gapped_baryon_relation_ground": {
+    "gap": 0.0018917271634913992,
+    "pass": true
+  },
+  "G5_exact_native_color_singlet": {
+    "kernel_dimension": 1,
+    "pass": true,
+    "residual": 0.0
+  },
+  "G6_finite_native_baryon_radius": {
+    "pass": true,
+    "rms_internal_radius": 0.10294554438931273
+  },
+  "G7_relation_localization_scaling": {
+    "deepest_n_squared_gap": 9.561730128859505,
+    "deepest_sqrt_n_rms": 0.6328441758416008,
+    "gap_loglog_intercept": 1.8314134949223855,
+    "gap_loglog_slope": -1.9105778192072487,
+    "interpretation": "The native relation gap follows the discrete second-difference scale and the geometric profile narrows under retained refinement. These are measured consequences of the exact B/chart operator and exact layer coordinates.",
+    "pass": true,
+    "relative_distance_to_pi_squared": 0.031194185675352017,
+    "rms_loglog_intercept": -0.5694968910880184,
+    "rms_loglog_slope": -0.4764652386198812
+  },
+  "G8_no_forgetting_history_custody": {
+    "mismatched": [],
+    "missing": [],
+    "snapshot_count": 26,
+    "status": true
+  }
+}

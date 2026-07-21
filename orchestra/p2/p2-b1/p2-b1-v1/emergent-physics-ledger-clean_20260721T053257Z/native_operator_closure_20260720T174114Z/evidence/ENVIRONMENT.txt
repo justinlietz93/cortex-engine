@@ -1,0 +1,6 @@
+Generated UTC: 2026-07-20T17:51:14Z
+Python: Python 3.13.5
+NumPy: 2.3.5
+Matplotlib: 3.10.8
+SymPy: 1.14.0
+Pytest: 9.0.2

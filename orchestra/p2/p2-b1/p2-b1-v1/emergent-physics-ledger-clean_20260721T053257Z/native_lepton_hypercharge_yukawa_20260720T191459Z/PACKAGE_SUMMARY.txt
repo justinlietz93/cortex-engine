@@ -1,0 +1,14 @@
+Native lepton hypercharge and Yukawa closure
+
+Hypercharge:
+  Y(L_left) = -1
+  Y(e_right) = -2
+  Q(nu_left, e_left, e_right) = (0, -1, -1)
+
+Native Yukawa:
+  y_e = 3/sqrt(130)
+  y_e^2 = 9/130
+  y_e = 0.2631174057921088
+  m_e = y_e * nu_EW
+
+The coefficient is the exact matrix element of the native CF08 chirality-flipping mass vertex against the normalized L103 physical interface-normal mode.

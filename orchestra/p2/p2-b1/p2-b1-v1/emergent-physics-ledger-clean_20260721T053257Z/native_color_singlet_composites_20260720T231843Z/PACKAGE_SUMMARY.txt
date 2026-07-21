@@ -1,0 +1,14 @@
+NATIVE COLOR-SINGLET COMPOSITES
+
+PASS: unique meson singlet in 3 x 3bar, total Casimir spectrum 0x1 + 3x8
+PASS: unique baryon singlet in 3 x 3 x 3, total Casimir spectrum 0x1 + 3x16 + 6x10
+PASS: exact delta meson tensor and epsilon baryon tensor
+PASS: exact pair correlations -4/3 (meson) and -2/3 per baryon pair
+PASS: native Z3 center and triality closure
+PASS: compact Gauss-closed width-one meson and baryon flux networks
+PASS: nonzero-triality negative controls cannot close compactly
+PASS: exact color-singlet charge channels uud=+1 and udd=0
+PASS: neutral attractive uud+electron atomic-ready channel
+BOUNDARY: a finite-radius propagating baryon and hydrogen spectrum are not yet closed
+HISTORY: all accepted upstream snapshots embedded and hash-verified
+ENGINE SOURCE: unchanged

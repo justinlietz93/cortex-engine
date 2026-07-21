@@ -1,0 +1,6 @@
+PASS
+The updated full emergent-physics archive was extracted to a clean directory.
+ARCHIVE_MANIFEST_SHA256.txt verified before reproduction.
+The package named by LATEST_PACKAGE.txt reproduced fully.
+The latest package MANIFEST_SHA256.txt verified after reproduction.
+The full archive manifest verified after latest-package reproduction.

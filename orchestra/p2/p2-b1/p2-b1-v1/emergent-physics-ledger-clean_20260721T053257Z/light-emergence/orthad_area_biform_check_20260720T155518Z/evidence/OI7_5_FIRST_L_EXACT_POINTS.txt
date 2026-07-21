@@ -1,0 +1,23 @@
+completed_layer_0
+0	0
+1	1/4895i
+2	1/1870i
+3	1/714i
+4	1/273i
+5	1/104i
+6	1/40i
+7	1/15i
+8	1/6i
+9	1/2i
+10	1i
+active_layer_1
+0	0
+1	1
+post_l_b_active_layer_1
+0	0
+1	55/144
+2	1
+post_l_q_active_layer_1
+0	0
+1	55/144i
+2	1i

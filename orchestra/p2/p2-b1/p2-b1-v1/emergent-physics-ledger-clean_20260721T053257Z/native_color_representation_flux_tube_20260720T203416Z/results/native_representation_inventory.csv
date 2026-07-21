@@ -1,0 +1,5 @@
+sector,representation,X_hypercharge,T3_upper,T3_lower,Q_upper=T3+X/2,Q_lower=T3+X/2,multiplicity
+paired pole x endpoint singleton,"(2,1)",-1,1/2,-1/2,0,-1,1
+paired pole x endpoint triplet,"(2,3)",1/3,1/2,-1/2,2/3,-1/3,3
+excess chiral index x endpoint singleton,"(1,1)",-1,0,,-1/2,,1
+excess chiral index x endpoint triplet,"(1,3)",1/3,0,,1/6,,3

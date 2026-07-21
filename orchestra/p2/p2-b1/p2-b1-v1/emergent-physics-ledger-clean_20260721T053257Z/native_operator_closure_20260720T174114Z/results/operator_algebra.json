@@ -1,0 +1,33 @@
+{
+  "first_cell_BL_M_degeneracy_residual": 0.0,
+  "first_cell_BL_M_min_eigenvalue": 0.0,
+  "first_cell_BL_M_symmetry_residual": 0.0,
+  "first_cell_J_antisymmetry_residual": 0.0,
+  "first_cell_phase_generator_eigenvalues": [
+    0,
+    1
+  ],
+  "first_cell_phase_generator_one_multiplicity": 3,
+  "first_cell_phase_generator_zero_multiplicity": 11,
+  "gamma5_derivative_anticommutator": 0.0,
+  "gamma5_mass_anticommutator": 0.0,
+  "gamma5_square_residual": 0.0,
+  "gamma_derivative_square_residual": 0.0,
+  "gamma_mass_square_residual": 0.0,
+  "l103_interface_normal_eigenvalues": [
+    0.0,
+    120.65862977454688
+  ],
+  "l103_interface_normal_vectors": [
+    [
+      -0.7071067811865475,
+      -0.7071067811865475
+    ],
+    [
+      -0.7071067811865475,
+      0.7071067811865475
+    ]
+  ],
+  "mass_derivative_anticommutator": 0.0,
+  "ors_square_residual": 0.0
+}
